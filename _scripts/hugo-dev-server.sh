@@ -9,7 +9,7 @@ if [[ ! -x "$HUGO" ]]; then
 fi
 cd "$ROOT"
 exec "$HUGO" server -D \
-  --bind 0.0.0.0 \
+  --bind 127.0.0.1 \
   --baseURL "http://127.0.0.1:1313/" \
   --port 1313 \
   >> "$LOG" 2>&1
