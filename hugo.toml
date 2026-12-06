@@ -28,6 +28,10 @@ disabled = true
 [menu]
   # Liens légaux (bas de page)
   [[menu.footer]]
+    name = "Boutique"
+    pageRef = "boutique"
+    weight = 5
+  [[menu.footer]]
     name = "Mentions légales"
     pageRef = "mentions-legales"
     weight = 10
