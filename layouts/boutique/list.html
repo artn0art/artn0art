@@ -1,0 +1,38 @@
+{{ define "main" }}
+  <article class="boutique-page" id="boutique">
+    {{ if .Params.showBreadcrumbs | default true }}
+      <nav class="projet-breadcrumbs" aria-label="Fil d'Ariane">
+        <ol class="projet-breadcrumbs__list">
+          <li class="projet-breadcrumbs__item">
+            <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+            <span class="projet-breadcrumbs__sep" aria-hidden="true">/</span>
+          </li>
+          <li class="projet-breadcrumbs__item projet-breadcrumbs__item--current" aria-current="page">
+            <span>{{ .Params.heroTitle | default .Title }}</span>
+          </li>
+        </ol>
+      </nav>
+    {{ end }}
+
+    <header class="boutique-header">
+      <p class="boutique-brand">artn0art</p>
+      <h1 class="boutique-title">{{ .Params.heroTitle | default .Title }}</h1>
+      {{ with .Content }}
+        <div class="boutique-lead prose">{{ . }}</div>
+      {{ end }}
+    </header>
+
+    <div class="boutique-grid">
+      {{ range .Pages.ByDate.Reverse }}
+        <a class="boutique-card" href="{{ .RelPermalink }}">
+          <span class="boutique-card__status">{{ .Params.status | default "" }}</span>
+          <h2 class="boutique-card__title">{{ .Title }}</h2>
+          <p class="boutique-card__desc">{{ .Params.description }}</p>
+          {{ with .Params.price }}
+            <p class="boutique-card__price">{{ . }}</p>
+          {{ end }}
+        </a>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}
