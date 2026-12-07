@@ -22,7 +22,7 @@ featured:
 
   - id: mao
     href: /mao/
-    title: "Production"
+    title: "Prod"
     hideTitle: true
     image: /images/logo_production.webp
     status: "Plaquette"

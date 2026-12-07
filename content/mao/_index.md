@@ -5,9 +5,9 @@ cta:
   devisLabel: Contacter / Réserver un cours
   devisHref: mailto:artn0art@proton.me?subject=Demande de cours ou formation Production
 showBreadcrumbs: false
-title: Production
+title: Prod
 description: "Production & création sonore cinématique, coaching et prise en main : Ableton Live, Push, Move, Max for Live."
-heroTitle: Production
+heroTitle: Prod
 hideHero: true
 hideHeroImage: true
 aliases:
