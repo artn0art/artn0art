@@ -142,6 +142,7 @@ aliases:
   </p>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="/downloads/Prod2Live-v1-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/prod2live/manuel/">📖 Manuel d’utilisation</a>
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Live%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
   </div>
   <div class="p2l-meta">
