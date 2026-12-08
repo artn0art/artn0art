@@ -1,15 +1,14 @@
 ---
 title: Prod2Live
 description: "De la production à la scène : console tactile 100 % locale pour Ableton Live 11, 12 & 13 sur iPad, iPhone et navigateur."
-date: 2026-12-06
+date: 2026-12-08
 showBreadcrumbs: true
 hideCTA: true
 price: "19 € (Early Bird · au lieu de 29 €)"
-status: "Bêta fermée · Sortie 18 déc."
+status: "Bêta ouverte · Sortie 18 déc."
 gumroad: ""
 aliases:
   - /prod2live/
-  - /boutique/able2play/
 ---
 
 <style>
@@ -136,48 +135,48 @@ aliases:
 </style>
 
 <div class="p2l-hero">
-  <span class="p2l-badge">Bêta fermée ouverte · Early Bird le 18 déc. 2026</span>
+  <span class="p2l-badge">Bêta ouverte · Fondé par artn0art · Early Bird le 18 déc. 2026</span>
   <h2>Pilote Ableton Live au doigt — de la production à la scène.</h2>
   <p>
-    <strong>Prod2Live</strong> transforme ton iPad, ton iPhone ou n’importe quelle tablette en véritable console tactile <strong>100 % locale, zéro latence, sans App Store et sans abonnement</strong>. Une seule licence sur ton Mac = tous tes écrans connectés en même temps.
+    <strong>Prod2Live</strong> transforme ton iPad, ton iPhone ou ton navigateur Mac en véritable console tactile <strong>100 % locale, zéro latence, sans App Store, sans Max for Live et sans abonnement</strong>. Une seule licence sur ton Mac = tous tes écrans synchronisés en temps réel.
   </p>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="/downloads/Prod2Live-v1-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20Didier%2C%0A%0AJe%20souhaite%20tester%20Prod2Live%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Live%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
   </div>
   <div class="p2l-meta">
-    macOS 12+ (Universal Intel &amp; Apple Silicon) · Ableton Live 11, 12 &amp; 13 · Early Bird <strong>19 €</strong> <s>29 €</s> (achat unique, écrans illimités, mises à jour V2 incluses · offert aux bêta-testeurs actifs)
+    macOS 12+ (Universal Intel &amp; Apple Silicon) · Ableton Live 11, 12 &amp; 13 · iPad / iPhone / Mac · Mode Sombre &amp; Clair · Early Bird <strong>19 €</strong> <s>29 €</s> (offert aux bêta-testeurs actifs)
   </div>
 </div>
 
 <img class="p2l-shot" src="/images/prod2live-ipad.png" alt="Interface tactile Prod2Live en Split Screen iPad (Clips en haut, Arrangement en bas)" />
 
-## 7 modules pensés pour créer et jouer sans toucher la souris
+## 8 modules pensés pour créer et jouer sans toucher la souris
 
 <div class="p2l-grid">
   <div class="p2l-card">
-    <h3>🎛️ Split Screen libre</h3>
-    <p>Combine deux vues indépendantes sur ton iPad (ex. Clips en haut + Arrangement ou Mixer Multi en bas) et passe en plein écran PWA natif.</p>
+    <h3>🎛️ Mode Prod &amp; Mode ⚡ Perf</h3>
+    <p>Split Screen libre (1 à 4 volets), 3 Workspaces personnalisables avec logos musicaux, Mode Sombre / Mode Clair dans Préférences, et priorité temps réel absolue en mode Perf.</p>
+  </div>
+  <div class="p2l-card">
+    <h3>🎹 Surface dédiée Drift 100 %</h3>
+    <p>Tous les paramètres d’Ableton Drift accessibles au doigt sans Max for Live : Filter XY, Enveloppes ADSR/Cycling, Oscillateurs, LFO et Mod Matrix en 8 onglets.</p>
+  </div>
+  <div class="p2l-card">
+    <h3>🎤 Prompteur &amp; Coms Drum Rack</h3>
+    <p>Chaque pad d’un Drum Rack Live devient une com ou un top activable instantanément (texte seul muet ou texte + voix routée dans les In-Ears), avec bandeau scène flottant.</p>
   </div>
   <div class="p2l-card">
     <h3>🎼 Vraie vue Arrangement</h3>
-    <p>Timeline tactile 60 fps : déplacer/étirer/créer des clips, zoom 2 doigts fluide, pistes Groupes pliables, boucle, repères instantanés et tête de lecture relative.</p>
+    <p>Timeline tactile 60 fps : déplacer/étirer/créer des clips, zoom 2 doigts + 2-tap zoom sur la boucle, pistes Groupes pliables, repères instantanés et synchro multi-écrans.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎹 Clip Editor (Piano Roll &amp; Drum Pad)</h3>
-    <p>Dessin direct, sélection lasso tactile, déplacement par flèches, piste graphique Velocity / Release Velocity / Chance, Scale, Fold et outils MIDI Live.</p>
+    <h3>🎚️ Mixer, Clip Editor &amp; Browser</h3>
+    <p>Faders absolus/relatifs, Pan, Sends A–D, Piano Roll &amp; Drum Pad, et parcours complet de ta bibliothèque &amp; Collections Ableton Live.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎚️ Mixer Multi &amp; Sends</h3>
-    <p>Faders absolus ou relatifs, Pan, Sends A–D, Retours et Master épinglés à droite, réorganisation tactile des devices en glisser-déposer.</p>
-  </div>
-  <div class="p2l-card">
-    <h3>📂 Browser &amp; Collections</h3>
-    <p>Parcours ta bibliothèque et tes 7 Collections Ableton Live directement depuis le canapé ou la scène pour charger instruments et effets sur n’importe quelle piste.</p>
-  </div>
-  <div class="p2l-card">
-    <h3>⚡ Keys, Devices &amp; Studio</h3>
-    <p>Clavier ISO/Piano avec accords (Triade / 7e) en CoreMIDI natif, inspection complète des Devices &amp; Racks, et surfaces de contrôle Studio personnalisables.</p>
+    <h3>🎸 Mode Jam Collectif (5–20 écrans)</h3>
+    <p>Idéal en atelier, formation ou concert : connexion par QR Code 100 % hors-ligne, droits par pupitre (Clips, Mix, Keys, FX) et Gel global.</p>
   </div>
 </div>
 
@@ -203,7 +202,7 @@ aliases:
 <div class="p2l-faq">
   <details>
     <summary>Quels Mac, tablettes et versions d’Ableton Live sont compatibles ?</summary>
-    <p><strong>Mac :</strong> macOS 12 ou plus récent, binaire natif Universal (Intel et Apple Silicon M1/M2/M3/M4).<br><strong>Ableton Live :</strong> Live 11, Live 12 et Live 13.<br><strong>Écrans :</strong> iPad (Safari plein écran), iPhone (recommandé en mode Paysage), tablettes Android, ou tout navigateur moderne.</p>
+    <p><strong>Mac :</strong> macOS 12 ou plus récent, binaire natif Universal (Intel et Apple Silicon M1/M2/M3/M4).<br><strong>Ableton Live :</strong> Live 11, Live 12 et Live 13.<br><strong>Écrans (V1) :</strong> iPad (Safari plein écran), iPhone (mode Paysage) et navigateur Mac (Chrome / Firefox / Safari). <em>Windows (PC) et Android sont prévus en V3.</em></p>
   </details>
   <details>
     <summary>macOS affiche « développeur non identifié » lors de la bêta : que faire ?</summary>
@@ -215,10 +214,10 @@ aliases:
   </details>
   <details>
     <summary>Comment signaler un bug pendant la bêta ?</summary>
-    <p>Touche le voyant Wi‑Fi en haut à droite → <strong>Copier diagnostic</strong> (la Boîte Noire intègre automatiquement les dernières erreurs techniques) et envoie-le par mail à <a href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Retour%20B%C3%AAta">artn0art@proton.me</a>.</p>
+    <p>Touche le voyant Wi‑Fi en haut à droite (<strong>Préférences</strong>) → <strong>Copier diagnostic</strong> (la Boîte Noire intègre automatiquement les dernières erreurs techniques) et envoie-le par mail à <a href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Retour%20B%C3%AAta">artn0art@proton.me</a>.</p>
   </details>
   <details>
-    <summary>Et la suite (Roadmap V2) ?</summary>
-    <p>Mode <strong>Perf sur mesure</strong> multi-pages, <strong>Galerie communautaire</strong> de partage de pages Perf entre musiciens, XY Surround circulaire, Automations et Keys MPE — mis à jour gratuitement pour les Early Birds.</p>
+    <summary>Et la suite (Roadmap V2 &amp; V3) ?</summary>
+    <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
   </details>
 </div>
