@@ -4,9 +4,9 @@ description: "De la production à la scène : console tactile 100 % locale pour 
 date: 2026-12-08
 showBreadcrumbs: true
 hideCTA: true
-price: "19 € (Early Bird · au lieu de 29 €)"
+price: "9 € (Early Bird · au lieu de 15 €)"
 status: "Bêta ouverte · Sortie 18 déc."
-gumroad: ""
+gumroad: "https://artn0art.gumroad.com/l/prod2live"
 aliases:
   - /prod2live/
 ---
@@ -132,6 +132,38 @@ aliases:
     font-size: 0.92rem;
     line-height: 1.5;
   }
+  .p2l-demo-wrap {
+    margin: 14px 0 28px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    background: #0c0c0e;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.24);
+  }
+  .p2l-demo-iframe {
+    width: 100%;
+    height: 520px;
+    border: 0;
+    display: block;
+    background: #0c0c0e;
+  }
+  .p2l-demo-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 14px;
+    background: #101014;
+    border-top: 1px solid #2a2a36;
+    font-size: 0.84rem;
+    color: #94a3b8;
+  }
+  .p2l-demo-bar a {
+    color: #5eead4 !important;
+    font-weight: 800;
+    text-decoration: none !important;
+  }
 </style>
 
 <div class="p2l-hero">
@@ -141,16 +173,28 @@ aliases:
     <strong>Prod2Live</strong> transforme ton iPad, ton iPhone ou ton navigateur Mac en véritable console tactile <strong>100 % locale, zéro latence, sans App Store, sans Max for Live et sans abonnement</strong>. Une seule licence sur ton Mac = tous tes écrans synchronisés en temps réel.
   </p>
   <div class="p2l-actions">
-    <a class="p2l-btn p2l-btn--primary" href="/downloads/Prod2Live-v1-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2live" target="_blank" rel="noopener">🛒 Acheter Early Bird — 9 € (Gumroad)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="#demo">🎮 Essayer la démo interactive</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Live-v1-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
     <a class="p2l-btn p2l-btn--ghost" href="/prod2live/manuel/">📖 Manuel d’utilisation</a>
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Live%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Live%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
   </div>
   <div class="p2l-meta">
-    macOS 12+ (Universal Intel &amp; Apple Silicon) · Ableton Live 11, 12 &amp; 13 · iPad / iPhone / Mac · Mode Sombre &amp; Clair · Early Bird <strong>19 €</strong> <s>29 €</s> (offert aux bêta-testeurs actifs)
+    macOS 12+ (Universal Intel &amp; Apple Silicon) · Ableton Live 11, 12 &amp; 13 · iPad / iPhone / Mac · Mode Sombre &amp; Clair · Early Bird <strong>9 €</strong> <s>15 €</s> (offert aux bêta-testeurs actifs)
   </div>
 </div>
 
 <img class="p2l-shot" src="/images/prod2live-ipad.png" alt="Interface tactile Prod2Live en Split Screen iPad (Clips en haut, Arrangement en bas)" />
+
+## Essaie Prod2Live directement ici {#demo}
+
+<div class="p2l-demo-wrap">
+  <iframe class="p2l-demo-iframe" src="/prod2live-demo/?embed=1" title="Démo interactive Prod2Live" loading="lazy"></iframe>
+  <div class="p2l-demo-bar">
+    <span>Teste les Clips, le Mixer, le XY 4 balles (Snap) et l’EQ Eight — active le son démo en haut à droite.</span>
+    <a href="/prod2live-demo/" target="_blank" rel="noopener">Ouvrir la démo en plein écran ↗</a>
+  </div>
+</div>
 
 ## 8 modules pensés pour créer et jouer sans toucher la souris
 
