@@ -12,7 +12,9 @@ gumroad: "https://artn0art.gumroad.com/l/rumbleton"
 
 ## Les basses façon Rumble — sans UVI
 
-**Rumbleton** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese et UK bass avec les instruments natifs Live 13.
+![Rumbleton — Rack multibande Ableton Live 13 + Max for Live](/images/rumbleton-couverture.png)
+
+**Rumbleton** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese et UK bass avec les instruments natifs Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Live](/prod2live/).)*
 
 ### Tu reçois
 
@@ -31,7 +33,7 @@ Ableton **Live 13 Suite** (recommandé) + Max for Live.
 
 <a class="boutique-cta" href="https://artn0art.gumroad.com/l/rumbleton" rel="noopener noreferrer">Acheter sur Gumroad</a>
 
-<p class="boutique-note">Le lien Gumroad s’active dès que le produit est publié chez toi. En attendant : pack prêt dans <code>_produits/rumbleton/</code> + texte à coller dans <code>GUMROAD.md</code>.</p>
+<p class="boutique-note">Mise en ligne Gumroad imminente — lancement prévu à 24 € (puis 29 €).</p>
 
 ### Pas affilié
 

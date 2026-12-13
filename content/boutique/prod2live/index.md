@@ -251,7 +251,7 @@ aliases:
   </details>
   <details>
     <summary>macOS affiche « développeur non identifié » lors de la bêta : que faire ?</summary>
-    <p>Pendant la bêta fermée, fais simplement <strong>clic droit → Ouvrir</strong> sur <code>Prod2Live-v1-Installer.pkg</code> (ou ouvre <em>Réglages Système → Confidentialité et sécurité → « Ouvrir quand même »</em>). La signature et notarisation Apple Developer arrivent pour la sortie officielle.</p>
+    <p>Pendant la V1 / Early Bird, fais simplement <strong>clic droit → Ouvrir</strong> sur <code>Prod2Live-v1-Installer.pkg</code> (ou ouvre <em>Réglages Système → Confidentialité et sécurité → « Ouvrir quand même »</em>). La signature et notarisation Apple Developer sont prévues pour la V1.1.</p>
   </details>
   <details>
     <summary>Est-ce que Prod2Live a besoin d’Internet sur scène ?</summary>
