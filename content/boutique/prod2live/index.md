@@ -170,7 +170,7 @@ aliases:
   <span class="p2l-badge">Bêta ouverte · Fondé par artn0art · Early Bird le 18 déc. 2026</span>
   <h2>Pilote Ableton Live au doigt — de la production à la scène.</h2>
   <p>
-    <strong>Prod2Live</strong> transforme ton iPad, ton iPhone ou ton navigateur Mac en véritable console tactile <strong>100 % locale, zéro latence, sans App Store, sans Max for Live et sans abonnement</strong>. Une seule licence sur ton Mac = tous tes écrans synchronisés en temps réel.
+    <strong>Prod2Live</strong> transforme ton iPad, ton iPhone ou ton navigateur Mac en console tactile <strong>100 % locale, très faible latence, sans App Store, sans Max for Live et sans abonnement</strong>. Une seule licence sur ton Mac = tes écrans synchronisés en temps réel.
   </p>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2live" target="_blank" rel="noopener">🛒 Acheter Early Bird — 9 € (Gumroad)</a>
@@ -213,15 +213,15 @@ aliases:
   </div>
   <div class="p2l-card">
     <h3>🎼 Vraie vue Arrangement</h3>
-    <p>Timeline tactile 60 fps : déplacer/étirer/créer des clips, zoom 2 doigts + 2-tap zoom sur la boucle, pistes Groupes pliables, repères instantanés et synchro multi-écrans.</p>
+    <p>Timeline tactile fluide : déplacer/étirer/créer des clips, zoom 2 doigts + 2-tap zoom sur la boucle, pistes Groupes pliables, repères instantanés et synchro multi-écrans.</p>
   </div>
   <div class="p2l-card">
     <h3>🎚️ Mixer, Clip Editor &amp; Browser</h3>
     <p>Faders absolus/relatifs, Pan, Sends A–D, Piano Roll &amp; Drum Pad, et parcours complet de ta bibliothèque &amp; Collections Ableton Live.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎸 Mode Jam Collectif (5–20 écrans)</h3>
-    <p>Idéal en atelier, formation ou concert : connexion par QR Code 100 % hors-ligne, droits par pupitre (Clips, Mix, Keys, FX) et Gel global.</p>
+    <h3>🎸 Mode Jam Collectif (jusqu’à 5 écrans)</h3>
+    <p>Idéal en atelier, répétition ou petit collectif (jusqu’à 5 appareils en bêta) : connexion par QR Code hors-ligne, droits par pupitre (Clips, Mix, Keys, FX) et Gel global.</p>
   </div>
 </div>
 
