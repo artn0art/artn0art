@@ -1,20 +1,21 @@
 ---
-title: "Manuel d’utilisation — Prod2Live V1"
-description: "Guide complet de prise en main de Prod2Live (V1) pour Ableton Live 11, 12 & 13 sur iPad, iPhone et Mac — mis à jour en continu."
+title: "Manuel d’utilisation — Prod2Perf V1"
+description: "Guide complet de prise en main de Prod2Perf (V1) pour Ableton Live 11, 12 & 13 sur iPad, iPhone et Mac — mis à jour en continu."
 date: 2026-12-08
 showBreadcrumbs: true
 hideCTA: true
 aliases:
+  - /prod2perf/manuel/
   - /prod2live/manuel/
 ---
 
-> **Manuel en ligne (en cours d’enrichissement pendant la bêta)** · [← Retour à la page Prod2Live](/prod2live/) · [⬇ Télécharger l’installeur macOS (.pkg)](/downloads/Prod2Live-v1-Installer.pkg)
+> **Manuel en ligne (en cours d’enrichissement pendant la bêta)** · [← Retour à la page Prod2Perf](/prod2perf/) · [⬇ Télécharger l’installeur macOS (.pkg)](/downloads/Prod2Perf-v1-Installer.pkg)
 
 > **Fondateur** : **artn0art**
-> Mis à jour le 08/12/2026 — pont natif `prod2live-bridge` + Remote Script `Prod2Live`.
-> Les images ont été prises en direct sur une copie d'essai de Prod2Live (faux Live, morceau de démonstration), sur iPad et iPhone.
+> Mis à jour le 08/12/2026 — pont natif `prod2perf-bridge` + Remote Script `Prod2Perf`.
+> Les images ont été prises en direct sur une copie d'essai de Prod2Perf (faux Live, morceau de démonstration), sur iPad et iPhone.
 
-![L'écran de Prod2Live sur iPad : la barre du haut, le module Clips au centre, le rail des modules à droite](/images/prod2live-manuel/clips.png)
+![L'écran de Prod2Perf sur iPad : la barre du haut, le module Clips au centre, le rail des modules à droite](/images/prod2perf-manuel/clips.png)
 
 ## En un coup d'œil
 
@@ -25,7 +26,7 @@ aliases:
 
 ## La philosophie : 4 gestes, partout les mêmes
 
-Prod2Live est un cockpit musical fait pour les doigts, pas une télécommande de souris. Un même geste fait toujours le même genre de chose, dans tous les modules.
+Prod2Perf est un cockpit musical fait pour les doigts, pas une télécommande de souris. Un même geste fait toujours le même genre de chose, dans tous les modules.
 
 | Geste | Ce qu'il fait | Exemples |
 |---|---|---|
@@ -48,23 +49,23 @@ Seules ces configurations sont testées et prises en charge en V1 :
 
 ## 2. Démarrer
 
-1. Double-cliquer sur **`Installer-Prod2Live.command`** : il installe le Remote Script **`Prod2Live`** dans `~/Music/Ableton/User Library/Remote Scripts/` et lance le pont `prod2live-bridge`.
+1. Double-cliquer sur **`Installer-Prod2Perf.command`** : il installe le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et lance le pont `prod2perf-bridge`.
    - **Si macOS bloque l'ouverture** (« développeur non identifié ») — *une seule fois* :
      1. Clique sur **OK** (ou **Terminé**).
      2. Ouvre **Réglages Système → Confidentialité et sécurité**, tout en bas, section **Sécurité**.
-     3. Clique sur **« Ouvrir quand même »** à côté de `Installer-Prod2Live.command` (et de `prod2live-bridge` si demandé), puis confirme (mot de passe ou Touch ID).
+     3. Clique sur **« Ouvrir quand même »** à côté de `Installer-Prod2Perf.command` (et de `prod2perf-bridge` si demandé), puis confirme (mot de passe ou Touch ID).
      4. *Sur macOS 12 à 14, **clic droit → Ouvrir** sur le fichier marche aussi.*
-2. Dans **Ableton Live** : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Live`**.
-3. Sur l'iPad, l'iPhone ou dans Chrome / Firefox, ouvrir l'adresse affichée dans le Terminal (ex. `http://prod2live.local:8899` ou `http://192.168.x.x:8899`).
+2. Dans **Ableton Live** : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Perf`**.
+3. Sur l'iPad, l'iPhone ou dans Chrome / Firefox, ouvrir l'adresse affichée dans le Terminal (ex. `http://prod2perf.local:8899` ou `http://192.168.x.x:8899`).
    - *iPad / iPhone* : dans Safari, **Partager → Sur l'écran d'accueil** donne le vrai plein écran, sans barre d'adresse.
-4. Si Prod2Live affiche **🔑 Activation**, colle ta clé personnelle (`P2L1-…`). L'activation se fait hors ligne, une seule fois sur le Mac, et vaut pour tes iPad.
+4. Si Prod2Perf affiche **🔑 Activation**, colle ta clé personnelle (`P2P1-…`). L'activation se fait hors ligne, une seule fois sur le Mac, et vaut pour tes iPad.
 5. Wi-Fi ou câble USB-C : les deux marchent. Si la liaison coupe, l'appli se reconnecte seule et recale les faders sur Live.
 
-Code d'accès Wi-Fi : l'installeur crée un jeton dans `~/.prod2live_token` (`?token=...`).
+Code d'accès Wi-Fi : l'installeur crée un jeton dans `~/.prod2perf_token` (`?token=...`).
 
 ## 3. La barre du haut
 
-![La barre du haut, de Play à la connexion](/images/prod2live-manuel/barre-du-haut.png)
+![La barre du haut, de Play à la connexion](/images/prod2perf-manuel/barre-du-haut.png)
 
 | Bouton | 1 appui | Appui long |
 |---|---|---|
@@ -93,7 +94,7 @@ Code d'accès Wi-Fi : l'installeur crée un jeton dans `~/.prod2live_token` (`?t
 
 ### Tiroir Tempo
 
-![Le tiroir Tempo : chiffres, − / +, Nudge et TAP](/images/prod2live-manuel/tiroir-tempo.png)
+![Le tiroir Tempo : chiffres, − / +, Nudge et TAP](/images/prod2perf-manuel/tiroir-tempo.png)
 
 - Touche le chiffre à changer (centaines, dizaines, unités, dixièmes), puis **−** ou **+**.
 - **TAP** : au moins 3 appuis en rythme avant que le tempo change.
@@ -101,7 +102,7 @@ Code d'accès Wi-Fi : l'installeur crée un jeton dans `~/.prod2live_token` (`?t
 
 ### Tiroir Snap
 
-![Le tiroir Snap : durée de retour et courbe](/images/prod2live-manuel/tiroir-snap.png)
+![Le tiroir Snap : durée de retour et courbe](/images/prod2perf-manuel/tiroir-snap.png)
 
 Règle le retour des contrôles quand tu lâches le doigt (boutons **Snap** du Mixer, du Device et du Studio).
 - **Snap Length** : None, 4 bar, 2 bar, 1 bar, 1/2, 1/4, 1/8, 1/16.
@@ -120,13 +121,13 @@ Le rail en a huit : **Clips · Arrange · Mixer · Device · Browser · Keys · 
 - **Colonne de droite** : un numéro = la scène (appui long : lancer, Session → Arrangement, ajouter une scène après…). **STOPS** : 1 appui = afficher ou cacher la ligne Stop sous chaque piste · appui long = garder cette colonne toujours visible.
 - **Barre d'options** : Show All, Lock Nav (bloque le défilement pour jouer), Stop Clips, Tracks + / −, Scenes + / −.
 
-![Appui long sur un clip : le menu](/images/prod2live-manuel/clip-menu.png)
+![Appui long sur un clip : le menu](/images/prod2perf-manuel/clip-menu.png)
 
 Menu d'un clip : **Notes MIDI / Courbe Audio** (ouvre l'éditeur) · **Session → Arrangement** · Solo piste · Armer piste · Mute Clip · Double longueur · Dupliquer · Copier · Effacer.
 
 ### L'éditeur de clip
 
-![L'éditeur d'un clip de batterie](/images/prod2live-manuel/clip-editor.png)
+![L'éditeur d'un clip de batterie](/images/prod2perf-manuel/clip-editor.png)
 
 - **En haut** : ← Retour · ● armer la piste · ▶ / ■ lancer ou stopper le clip · ✏️ dessin (glisser pour peindre ou effacer) · ⬚ sélection (glisser un cadre ; ensuite déplacer, monter, descendre, supprimer).
 - **Affichage** : Fold (cache les lignes vides) · Scale (seulement la gamme) · Highlight Scale (surligne la gamme) · Notes / Envelopes / MPE · grille 1/16 ou 1/8 · 🎧 préécoute (appui long = options).
@@ -134,13 +135,13 @@ Menu d'un clip : **Notes MIDI / Courbe Audio** (ouvre l'éditeur) · **Session �
 - **En bas**, les lignes de réglage : Velocity · Repeat · Offset · Length · Pitch · Chance, avec Randomize et Ramp.
 - Un clip de batterie s'affiche par pads (Kick, Snare…), un clip mélodique en piano roll :
 
-![L'éditeur en piano roll](/images/prod2live-manuel/clip-editor-notes.png)
+![L'éditeur en piano roll](/images/prod2perf-manuel/clip-editor-notes.png)
 
 Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂ Recadrer, Gain 0 dB, + Warp Marker.
 
 ### Arrange (vue Arrangement)
 
-![Le module Arrange : boucle, repères, pistes](/images/prod2live-manuel/arrange.png)
+![Le module Arrange : boucle, repères, pistes](/images/prod2perf-manuel/arrange.png)
 
 - **Gestes** : pincer = zoom · glisser un clip = le déplacer · bord droit = l'étirer · appui long = menu · 2 appuis dans le vide = nouveau clip MIDI.
 - **En haut** : Session → Arrangement (coller une scène sur la timeline) · **Zone** (sélectionner plusieurs clips : créer, dupliquer, mute, effacer, boucler) · 🔒 Mode Scène (bloque les gestes accidentels en live) · grille · **→ Follow** (la vue suit la lecture ; glisser à la main le coupe).
@@ -151,7 +152,7 @@ Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂
 
 ### Mixer
 
-![Le module Mixer en vue Volume](/images/prod2live-manuel/mixer.png)
+![Le module Mixer en vue Volume](/images/prod2perf-manuel/mixer.png)
 
 - **Vues** (colonne de droite) : Multi (volume, pan et boutons sur la même tranche) · Volume · Panning · Slots (les devices de chaque piste) · Toggles (M, S, ● en grand) · Send A à D. **Retours** et **Master** les affichent ou les cachent.
 - 2 appuis sur un fader = 0 dB · 2 appuis sur un pan = centre.
@@ -161,7 +162,7 @@ Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂
 
 ### Device
 
-![Le module Device : les devices de chaque piste](/images/prod2live-manuel/device.png)
+![Le module Device : les devices de chaque piste](/images/prod2perf-manuel/device.png)
 
 - **Grid** : les devices de toutes les pistes. Une tuile = un device : 1 appui = l'ouvrir dans son panneau · 2 appuis = l'allumer ou l'éteindre · ⠿ pour le déplacer · ★ pour l'épingler dans le **Combo** (les devices épinglés de toutes les pistes, réunis sur un écran) · **+** pour ajouter un instrument ou un effet · **+ Piste** pour ajouter une piste MIDI ou audio.
 - **Colonne de droite** : Grid · Dev On · 🔓 Auto (suit la piste sélectionnée) / 🔒 Lock (reste sur cette piste) · Combo · Snap · Bank + / −.
@@ -178,15 +179,15 @@ Touche une tuile : le device s'ouvre dans un panneau fait pour lui, rangé par o
 - **Effets** : EQ (EQ Eight, Channel EQ, filtres) · compresseurs (Glue, limiteur, gate, multibande…) · saturations (Saturator, Roar, Amp, Cabinet…) · réverbes · delays (Echo, Beat Repeat…) · modulations (Chorus, Phaser, Utility…) · Transient · effets MIDI (Arpeggiator, Chord, Scale…).
 - Les autres devices (VST, AU, Max for Live) ont un panneau visuel simple.
 
-![Le panneau d'Operator, par onglets](/images/prod2live-manuel/device-operator.png)
+![Le panneau d'Operator, par onglets](/images/prod2perf-manuel/device-operator.png)
 
-![Le panneau d'Electric](/images/prod2live-manuel/device-electric.png)
+![Le panneau d'Electric](/images/prod2perf-manuel/device-electric.png)
 
 *(Images prises sur la copie d'essai : le faux Live ne donne que quelques réglages par device. Avec ton Live, le panneau se remplit.)*
 
 ### Browser
 
-![Le module Browser : piste visée, chaîne, catégories](/images/prod2live-manuel/browser.png)
+![Le module Browser : piste visée, chaîne, catégories](/images/prod2perf-manuel/browser.png)
 
 - **CIBLE** : la piste qui recevra ce que tu charges. **CHAÎNE** : ses devices ; **+ FX** pour en ajouter.
 - **Catégories** : ★ Favoris, Instruments, Audio FX, MIDI FX, Drums, Sounds, Samples, Clips, User Lib, Packs, Plugins · **Récents** · champ **Filtrer ce dossier…**
@@ -195,16 +196,16 @@ Touche une tuile : le device s'ouvre dans un panneau fait pour lui, rangé par o
 
 ### Keys
 
-![Le module Keys en Pads](/images/prod2live-manuel/keys.png)
+![Le module Keys en Pads](/images/prod2perf-manuel/keys.png)
 
 - **Trois surfaces** (colonne de droite) : **ISO** (grille façon Push) · **Keys** (piano) · **Pads** (4×4, ou 2×(4×4) = 32 pads).
 - **En haut** : Oct − / + · gamme du morceau · disposition · In-Key ou Chromatique · Accord (OFF → Triade → 7e : un doigt joue l'accord de la gamme) · Dyn Vel ou Vel 127 · la piste jouée.
 - **Colonne de droite** : canal MIDI (Ch.1 à 16) · Arm · Panic.
-- Les notes sortent sur le port MIDI virtuel **« Prod2Live MIDI »** : dans Live, choisis ce port en entrée MIDI de la piste armée.
+- Les notes sortent sur le port MIDI virtuel **« Prod2Perf MIDI »** : dans Live, choisis ce port en entrée MIDI de la piste armée.
 
 ### Studio (surfaces sur mesure)
 
-![Le module Studio : une page de contrôles](/images/prod2live-manuel/studio.png)
+![Le module Studio : une page de contrôles](/images/prod2perf-manuel/studio.png)
 
 - Des pages de contrôles à toi (1 A…), changées par **Up / Down**.
 - **Edit** : + Bouton, + Toggle, + Fader, + Rotatif, + XY · courbe Lin, Log, Exp, S, Inv · ⤡ pour redimensionner · Vider la page · Modèle par défaut.
@@ -221,7 +222,7 @@ Affiche des messages sur l'écran pendant le morceau (tops, notes de scène).
 
 ## 5. Espaces 1 · 2 · 3
 
-![Un espace à trois zones : Arrange en haut, Clips et Mixer en bas](/images/prod2live-manuel/espace-1.png)
+![Un espace à trois zones : Arrange en haut, Clips et Mixer en bas](/images/prod2perf-manuel/espace-1.png)
 
 - 1 appui sur **1**, **2** ou **3** = passer à cet espace.
 - Appui long = le configurer : son icône, sa disposition, le module de chaque zone.
@@ -229,7 +230,7 @@ Affiche des messages sur l'écran pendant le morceau (tops, notes de scène).
 
 ## 6. Prod ↔ Perf
 
-![Sur iPhone, en Perf : les clips en grand, sans menus](/images/prod2live-manuel/iphone-perf.png)
+![Sur iPhone, en Perf : les clips en grand, sans menus](/images/prod2perf-manuel/iphone-perf.png)
 
 - **Prod** : l'édition complète.
 - **⚡ Perf** : les menus de côté disparaissent, pour la scène.
@@ -237,7 +238,7 @@ Affiche des messages sur l'écran pendant le morceau (tops, notes de scène).
 
 ## 7. Les Préférences (toucher le point vert)
 
-![La fenêtre Préférences](/images/prod2live-manuel/connexion.png)
+![La fenêtre Préférences](/images/prod2perf-manuel/connexion.png)
 
 *(Image prise sur la copie d'essai : chez toi, l'adresse se termine par `:8899`.)*
 
@@ -246,11 +247,11 @@ Affiche des messages sur l'écran pendant le morceau (tops, notes de scène).
 - **Accès & vues** : Prod ou Perf, et les modules visibles dans chaque mode.
 - **↻ Resynchroniser** · **📋 Copier diagnostic** (le rapport, à coller dans un message).
 - **Multi-écrans** : 📱 iPhone Perf · 📟 iPad Arrange · 💻 Mix + Dev.
-- **Modes & outils** : 🎤 Prompteur · 📓 Journal (les événements de la session ; Copier MD, Vider) · 🧠 Quiz Flash (4 thèmes : Prod2Live, raccourcis de Live, interface, notions ; hors ligne).
+- **Modes & outils** : 🎤 Prompteur · 📓 Journal (les événements de la session ; Copier MD, Vider) · 🧠 Quiz Flash (4 thèmes : Prod2Perf, raccourcis de Live, interface, notions ; hors ligne).
 
 ## 8. Le mode Aide (?)
 
-![Le mode Aide : la fiche du bouton Tempo](/images/prod2live-manuel/aide.png)
+![Le mode Aide : la fiche du bouton Tempo](/images/prod2perf-manuel/aide.png)
 
 Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et comment s'en servir. Rien n'est envoyé à Live. **Quitter** pour sortir.
 
@@ -258,11 +259,11 @@ Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et commen
 
 1. Touche le **point vert** : les Préférences montrent le pont, Live, le lissage LOM et l'adresse. **↻ Resynchroniser**, et au besoin **📋 Copier diagnostic**.
 2. Appui long sur **Métronome** → Resynchroniser Live, ou 🩺 Diagnostic.
-3. Pare-feu macOS : autoriser `prod2live-bridge`, et vérifier que le Terminal est activé dans *Réglages Système → Confidentialité et sécurité → Réseau local*.
+3. Pare-feu macOS : autoriser `prod2perf-bridge`, et vérifier que le Terminal est activé dans *Réglages Système → Confidentialité et sécurité → Réseau local*.
 
 ## 10. Comment c'est fait (pour mémoire)
 
-- `prod2live-bridge` tourne sur le Mac (binaire natif C++20 Universal `arm64 + x86_64`, sans dépendance) : serveur web + WebSocket sur le port 8899, annonce Bonjour `prod2live.local`, port MIDI virtuel CoreMIDI **« Prod2Live MIDI »**.
-- Il parle à Live par le Remote Script **Prod2Live** (TCP 9877) ; Live lui pousse les changements en temps réel (UDP 9879).
+- `prod2perf-bridge` tourne sur le Mac (binaire natif C++20 Universal `arm64 + x86_64`, sans dépendance) : serveur web + WebSocket sur le port 8899, annonce Bonjour `prod2perf.local`, port MIDI virtuel CoreMIDI **« Prod2Perf MIDI »**.
+- Il parle à Live par le Remote Script **Prod2Perf** (TCP 9877) ; Live lui pousse les changements en temps réel (UDP 9879).
 - Faders lissés à 44,1 kHz par le device Max for Live `AblePlay-LOM-Smooth.amxd` (OSC sur UDP 9878), s'il est chargé.
 - L'écran est une page web : rien à installer sur l'iPad ou l'iPhone, mais le Mac doit faire tourner le pont.

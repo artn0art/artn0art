@@ -42,6 +42,16 @@ ressources:
   title: "Fiches Techniques & Ressources Apprenants"
   intro: "Supports de cours, mémos techniques et dossier partagé pour les élèves et producteurs."
   items:
+    - title: "Prod2Perf — console tactile Ableton"
+      type: "doc"
+      badge: "Outil"
+      href: "/boutique/prod2perf/"
+      description: "Pilote Live depuis iPad / iPhone / navigateur, 100 % local. Bêta + téléchargement macOS."
+    - title: "Rumbleton — basses Live 13"
+      type: "doc"
+      badge: "Pack"
+      href: "/boutique/rumbleton/"
+      description: "Rack multibande + Max for Live, basses façon Rumble. Pack boutique artn0art."
     - title: "Plaquette Production & Coaching (A4)"
       type: "pdf"
       badge: "PDF"
@@ -92,6 +102,18 @@ bio:
   <p style="margin-top: 1.25rem; font-size: 0.95rem;">
     <a href="https://soundcloud.com/hshitaka" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: #d97706;">Écouter toutes les productions sur soundcloud.com/hshitaka &rarr;</a>
   </p>
+</section>
+
+<hr style="margin: 2rem 0; border: none; border-top: 1px solid var(--border, #e5e5e5);" />
+
+<!-- Outils boutique -->
+<section class="projet-productions" style="margin-bottom: 2.5rem;">
+  <h2 style="font-size: 2.25rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; line-height: 1.15;">Outils Ableton</h2>
+  <p style="margin-bottom: 1.25rem; opacity: 0.85;">Deux outils faits pour le studio et la scène — mêmes pages que la boutique.</p>
+  <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.85rem;">
+    <li><a href="/boutique/prod2perf/" style="font-weight: 700;">Prod2Perf</a> — console tactile iPad / iPhone pour Live (bêta).</li>
+    <li><a href="/boutique/rumbleton/" style="font-weight: 700;">Rumbleton</a> — basses Live 13 façon Rumble (rack + Max for Live).</li>
+  </ul>
 </section>
 
 <hr style="margin: 2rem 0; border: none; border-top: 1px solid var(--border, #e5e5e5);" />

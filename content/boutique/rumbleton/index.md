@@ -14,7 +14,7 @@ gumroad: "https://artn0art.gumroad.com/l/rumbleton"
 
 ![Rumbleton — Rack multibande Ableton Live 13 + Max for Live](/images/rumbleton-couverture.png)
 
-**Rumbleton** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese et UK bass avec les instruments natifs Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Live](/prod2live/).)*
+**Rumbleton** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese et UK bass avec les instruments natifs Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Perf](/prod2perf/).)*
 
 ### Tu reçois
 
