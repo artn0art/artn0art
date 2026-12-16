@@ -4,6 +4,9 @@ description: "Basses façon Rumble, 100 % Ableton Live 13 — rack multibande + 
 date: 2026-12-03
 showBreadcrumbs: true
 hideCTA: true
+weight: 20
+icon: "🔊"
+image: "/images/tellurack-couverture.png"
 price: "2 €"
 status: "Prêt"
 # Remplace par ton URL Gumroad après création du produit :

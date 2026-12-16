@@ -4,6 +4,9 @@ description: "De la production à la scène : console tactile 100 % locale pour 
 date: 2026-12-08
 showBreadcrumbs: true
 hideCTA: true
+weight: 10
+icon: "🎛️"
+image: "/images/prod2perf-ipad.png"
 price: "9 € (Early Bird · au lieu de 15 €)"
 status: "Bêta ouverte · Sortie 18 déc."
 gumroad: "https://artn0art.gumroad.com/l/prod2perf"

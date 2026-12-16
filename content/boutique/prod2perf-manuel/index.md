@@ -4,17 +4,163 @@ description: "Guide complet de prise en main de Prod2Perf (V1.0.5) pour Ableton 
 date: 2026-12-16
 showBreadcrumbs: true
 hideCTA: true
+hideInBoutique: true
 aliases:
   - /prod2perf/manuel/
   - /prod2live/manuel/
 ---
 
-> **Manuel officiel Prod2Perf V1.0.5** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.5-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
+<style>
+  .p2m-hero {
+    background: linear-gradient(145deg, #0d1117 0%, #111b22 60%, #0b2427 100%);
+    color: #f1f5f9;
+    border-radius: 16px;
+    padding: 26px 24px;
+    margin: 8px 0 26px;
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+    text-align: center;
+  }
+  .p2m-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #091314;
+    background: #5eead4;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .p2m-hero p {
+    margin: 0 auto 16px;
+    max-width: 640px;
+    color: #cbd5e1;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  .p2m-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .p2m-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none !important;
+  }
+  .p2m-btn--primary { background: #5eead4; color: #091314 !important; }
+  .p2m-btn--ghost { background: rgba(255,255,255,0.08); color: #f8fafc !important; border: 1px solid rgba(255,255,255,0.2); }
+  .p2m-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 14px 0 6px;
+    font-size: 0.8rem;
+  }
+  .p2m-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    font-weight: 600;
+  }
+  .p2m-dot { width: 9px; height: 9px; border-radius: 999px; display: inline-block; }
 
-> **Fondateur** : **artn0art** · **Version** : **V1.0.5**
-> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.5-Installer.pkg`.
-> Un seul manuel pour tout Prod2Perf : les options avancées portent une pastille **`V1`** *(découverte limitée)* / **`V2`** *(illimité)*.
-> Les images ont été prises en direct sur une copie d'essai de Prod2Perf (faux Live, morceau de démonstration), sur iPad et iPhone.
+  /* Bandeaux titres H2 centrés — esthétique cockpit Prod2Perf */
+  #produit-prod2perf-manuel .boutique-body h2 {
+    --theme-color: #5eead4;
+    text-align: center;
+    background: linear-gradient(135deg, #0d1117 0%, #151e28 100%);
+    color: #f8fafc !important;
+    padding: 15px 22px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 4px solid var(--theme-color);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.16);
+    margin: 42px 0 22px !important;
+    letter-spacing: 0.01em;
+    font-size: 1.32rem;
+    line-height: 1.3;
+  }
+  /* Couleur dédiée par thématique */
+  #produit-prod2perf-manuel p:has(> a#besoins) + h2,
+  #produit-prod2perf-manuel p:has(> a#demarrer) + h2 { --theme-color: #38bdf8; }
+  #produit-prod2perf-manuel p:has(> a#barre) + h2,
+  #produit-prod2perf-manuel p:has(> a#modules) + h2 { --theme-color: #818cf8; }
+  #produit-prod2perf-manuel p:has(> a#clips) + h2,
+  #produit-prod2perf-manuel p:has(> a#arrange) + h2,
+  #produit-prod2perf-manuel p:has(> a#mixer) + h2 { --theme-color: #34d399; }
+  #produit-prod2perf-manuel p:has(> a#device) + h2,
+  #produit-prod2perf-manuel p:has(> a#browser) + h2,
+  #produit-prod2perf-manuel p:has(> a#keys) + h2 { --theme-color: #f59e0b; }
+  #produit-prod2perf-manuel p:has(> a#studio) + h2,
+  #produit-prod2perf-manuel p:has(> a#prompt) + h2,
+  #produit-prod2perf-manuel p:has(> a#espaces) + h2,
+  #produit-prod2perf-manuel p:has(> a#perf) + h2 { --theme-color: #fb7185; }
+  #produit-prod2perf-manuel p:has(> a#preferences) + h2,
+  #produit-prod2perf-manuel p:has(> a#aide) + h2 { --theme-color: #a78bfa; }
+  #produit-prod2perf-manuel p:has(> a#depannage) + h2,
+  #produit-prod2perf-manuel p:has(> a#technique) + h2,
+  #produit-prod2perf-manuel p:has(> a#licence) + h2 { --theme-color: #d4a853; }
+
+  #produit-prod2perf-manuel .boutique-body h3 {
+    margin-top: 26px;
+    padding-left: 12px;
+    border-left: 3px solid #5eead4;
+  }
+  #produit-prod2perf-manuel .boutique-body img {
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+    margin: 14px auto 22px;
+    display: block;
+  }
+  #produit-prod2perf-manuel .boutique-body table {
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.93rem;
+  }
+  #produit-prod2perf-manuel .boutique-body hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(148,163,184,0.35), transparent);
+    margin: 30px 0;
+  }
+</style>
+
+<div class="p2m-hero">
+  <span class="p2m-badge">Manuel officiel · Prod2Perf V1.0.5</span>
+  <p>Guide complet pour Ableton Live 12 &amp; 13 sur iPad, iPhone, Mac et Android Wi‑Fi.<br>Pont natif C++20 <code>prod2perf-bridge</code> (port <code>8899</code>) + Remote Script <code>Prod2Perf</code> · Options avancées repérées par pastille <strong>V1</strong> / <strong>V2</strong>.</p>
+  <div class="p2m-actions">
+    <a class="p2m-btn p2m-btn--ghost" href="/boutique/prod2perf/">← Page Prod2Perf</a>
+    <a class="p2m-btn p2m-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Obtenir Prod2Perf (9 €)</a>
+    <a class="p2m-btn p2m-btn--ghost" href="/prod2perf-demo/">🎮 Démo interactive</a>
+  </div>
+</div>
+
+<div class="p2m-legend" aria-label="Code couleur des thématiques">
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#5eead4"></span>Découverte</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#38bdf8"></span>Installation</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#818cf8"></span>Transport &amp; Rail</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#34d399"></span>Clips · Arrange · Mixer</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#f59e0b"></span>Device · Browser · Keys</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#fb7185"></span>Studio · Scène · Perf</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#a78bfa"></span>Préférences &amp; Aide</span>
+  <span class="p2m-pill"><span class="p2m-dot" style="background:#d4a853"></span>Dépannage &amp; Licence</span>
+</div>
 
 ![L'écran de Prod2Perf sur iPad : la barre du haut, le module Clips au centre, le rail des modules à droite](/images/prod2perf-manuel/clips.png)
 
@@ -30,7 +176,7 @@ aliases:
 
 ## Sommaire
 
-Accès rapide : choisis un **thème**, ou cherche un **mot** page suivante. Chaque lien saute directement au bon chapitre.
+Accès rapide : choisis un **thème**, ou cherche un **mot** ci-dessous. Chaque lien saute directement au bon chapitre.
 
 ### Par thèmes
 
@@ -59,6 +205,7 @@ Accès rapide : choisis un **thème**, ou cherche un **mot** page suivante. Chaq
 | 16 | [Mode Aide (?)](#aide) | Fiches sans toucher Live |
 | 17 | [Si ça ne répond plus](#depannage) | Resync, diagnostic, pare-feu |
 | 18 | [Comment c’est fait](#technique) | Pont, ports, LOM |
+| 19 | [Licence d’utilisation](#licence) | Usage personnel, mises à jour V1.x |
 
 ---
 
@@ -419,10 +566,6 @@ Un seul concept pour tout organiser : **les Vues** (bouton **Vues** en haut à d
 
 ## 15. Les Préférences (icône engrenage ⚙)
 
-![La fenêtre Préférences](/images/prod2perf-manuel/connexion.png)
-
-*(Image prise sur la copie d'essai : chez toi, l'adresse se termine par `:8899`.)*
-
 - **Icône (Mode Logo)** : **`OFF`** (texte + icônes) · **`Modules`** (suit le bouton `Logo` choisi dans chaque module) · **`Général`** (force icônes seules partout).
 - **Disposition** : placement des **Modules** et **Sous-menus** (`Gauche` / `Droite`).
 - **Apparence** : Sombre / Clair · Ambiances (*Obsidienne, Jour, Ardoise, Graphite, Émeraude*) · Skins (*KO-II, Matrix, Gattaca, Rétro*).
@@ -461,7 +604,7 @@ Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et commen
 | **Android (16 / 17+)** | Pop-up *« Modifier les autorisations »* / blocage local | Restriction d’accès au réseau local | Cliquer **Autoriser** l’accès au réseau local (ou utiliser **Chrome**) |
 | **Android** | Reste sur la 5G au lieu du Wi-Fi | Bascule auto données mobiles (surtout sur scène sans internet) | Connecter au **même Wi-Fi** que le Mac (pas le Wi-Fi Invité) · **Mode Avion + Wi-Fi ON** |
 | **Android** | Impossible de joindre `192.168.x.x` | **VPN** actif ou `<nom-du-mac>.local` non résolu | Couper le VPN · utiliser l’**IP directe** `http://192.168.x.x:8899` |
-| **Android (câble USB-C)** | Connexion filaire sans Wi-Fi | Pas de réseau USB automatique comme sur iPad | Activer **Modem USB / Partage de connexion USB** (ou `adb reverse tcp:8899 tcp:8899` → `http://127.0.0.1:8899`) |
+| **Android (câble USB-C)** | Connexion filaire sans Wi-Fi | Pas de réseau USB automatique comme sur iPad | Activer **Modem USB / Partage de connexion USB** *(ou, mode avancé non supporté officiellement en V1 : `adb reverse tcp:8899 tcp:8899` → `http://127.0.0.1:8899`)* |
 
 ---
 
@@ -482,4 +625,4 @@ Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et commen
 - **Usage autorisé** : ta clé nominative (`P2P1-…`) t’accorde une licence personnelle, non transférable, pour installer et utiliser **Prod2Perf** sur tes propres Mac (studio, live, secours) et y connecter tes propres écrans (iPad, iPhone, navigateur).
 - **Mises à jour** : toutes les mises à jour correctives de la V1 (`1.x`) sont incluses.
 - **Interdictions** : revente, redistribution du fichier `.pkg` ou partage public de ta clé personnelle.
-- **Support & contact** : `artn0art@proton.me` — https://artn0art.com/prod2perf/
+- **Support & contact** : `artn0art@proton.me` — https://artn0art.com/boutique/prod2perf/
