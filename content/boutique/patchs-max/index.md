@@ -4,6 +4,10 @@ description: "Devices Max for Live individuels par artn0art pour Ableton Live 12
 date: 2026-12-15
 showBreadcrumbs: true
 hideCTA: true
+weight: 30
+icon: "🧩"
+image: "/images/logo_production.webp"
+imageFit: "contain"
 price: "Devices individuels — à partir de 0 €"
 status: "Sortie 18 déc. 2026"
 aliases:
