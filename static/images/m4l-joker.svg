@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161f2c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <rect x="24" y="24" width="752" height="452" rx="20" fill="none" stroke="#fb7185" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="48" y="46" width="176" height="30" rx="15" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.45"/>
+  <text x="136" y="66" fill="#fb7185" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" text-anchor="middle">MAX FOR LIVE · 1 €</text>
+  
+  <g transform="translate(400,228)">
+    <rect x="-95" y="-92" width="130" height="168" rx="14" transform="rotate(-12)" fill="#1e293b" stroke="#fb7185" stroke-opacity="0.4" stroke-width="2"/>
+    <rect x="-35" y="-92" width="130" height="168" rx="14" transform="rotate(12)" fill="#1e293b" stroke="#fb7185" stroke-opacity="0.4" stroke-width="2"/>
+    <rect x="-68" y="-96" width="136" height="176" rx="16" fill="#111827" stroke="#fb7185" stroke-width="3"/>
+    <path d="M 0,-42 L 13,-10 L 46,-10 L 19,10 L 29,42 L 0,22 L -29,42 L -19,10 L -46,-10 L -13,-10 Z" fill="#fb7185"/>
+  </g>
+
+  <text x="400" y="408" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="30" font-weight="800" text-anchor="middle">Joker</text>
+  <text x="400" y="440" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="500" text-anchor="middle">Déclencheur créatif &amp; variations instantanées live</text>
+</svg>
