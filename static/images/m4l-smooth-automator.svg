@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161f2c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <rect x="24" y="24" width="752" height="452" rx="20" fill="none" stroke="#5eead4" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="48" y="46" width="176" height="30" rx="15" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-opacity="0.45"/>
+  <text x="136" y="66" fill="#5eead4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" text-anchor="middle">MAX FOR LIVE · 0 €</text>
+  
+  <polyline points="130,300 220,300 220,235 340,235 340,170 460,170 460,260 580,260 580,190 670,190" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="7,7" opacity="0.6"/>
+  <path d="M 130,300 C 210,300 230,220 330,195 C 430,170 460,260 560,235 C 620,220 640,190 670,190" fill="none" stroke="#5eead4" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="330" cy="195" r="10" fill="#0d1117" stroke="#5eead4" stroke-width="4"/>
+  <circle cx="560" cy="235" r="10" fill="#0d1117" stroke="#5eead4" stroke-width="4"/>
+
+  <text x="400" y="408" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="30" font-weight="800" text-anchor="middle">Smooth Automator Pro</text>
+  <text x="400" y="440" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="500" text-anchor="middle">Lissage d’automations &amp; transitions fluides</text>
+</svg>

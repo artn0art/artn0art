@@ -4,6 +4,7 @@ description: "Devices Max for Live individuels par artn0art pour Ableton Live 12
 date: 2026-12-15
 showBreadcrumbs: true
 hideCTA: true
+hideInBoutique: true
 weight: 30
 icon: "🧩"
 image: "/images/logo_production.webp"
