@@ -47,10 +47,10 @@ ressources:
       badge: "Outil"
       href: "/boutique/prod2perf/"
       description: "Pilote Live depuis iPad / iPhone / navigateur, 100 % local. Bêta + téléchargement macOS."
-    - title: "Rumbleton — basses Live 13"
+    - title: "Tellurack — basses Live 13"
       type: "doc"
       badge: "Pack"
-      href: "/boutique/rumbleton/"
+      href: "/boutique/tellurack/"
       description: "Rack multibande + Max for Live, basses façon Rumble. Pack boutique artn0art."
     - title: "Plaquette Production & Coaching (A4)"
       type: "pdf"
@@ -112,7 +112,7 @@ bio:
   <p style="margin-bottom: 1.25rem; opacity: 0.85;">Deux outils faits pour le studio et la scène — mêmes pages que la boutique.</p>
   <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.85rem;">
     <li><a href="/boutique/prod2perf/" style="font-weight: 700;">Prod2Perf</a> — console tactile iPad / iPhone pour Live (bêta).</li>
-    <li><a href="/boutique/rumbleton/" style="font-weight: 700;">Rumbleton</a> — basses Live 13 façon Rumble (rack + Max for Live).</li>
+    <li><a href="/boutique/tellurack/" style="font-weight: 700;">Tellurack</a> — basses Live 13 façon Rumble (rack + Max for Live).</li>
   </ul>
 </section>
 

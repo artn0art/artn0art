@@ -6,4 +6,4 @@ showBreadcrumbs: true
 hideCTA: true
 ---
 
-Trois piliers pour Ableton Live : **piloter au doigt ([Prod2Perf](/boutique/prod2perf/))**, **sculpter les basses ([Rumbleton](/boutique/rumbleton/))** et **étendre ton workflow ([Patchs Max for Live](/boutique/patchs-max/))**.
+Trois piliers pour Ableton Live : **piloter au doigt ([Prod2Perf](/boutique/prod2perf/))**, **sculpter les basses ([Tellurack](/boutique/tellurack/))** et **étendre ton workflow ([Patchs Max for Live](/boutique/patchs-max/))**.
