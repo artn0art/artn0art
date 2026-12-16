@@ -26,6 +26,12 @@ disabled = true
 # page active (DJ = booking, projets = devis, autres = prise de contact).
 # Plus d'item "contact" ici : le partial rend l'enveloppe lui-même.
 [menu]
+  # Onglet principal en haut de toutes les pages
+  [[menu.main]]
+    name = "Boutique"
+    pageRef = "boutique"
+    weight = 10
+
   # Liens légaux (bas de page)
   [[menu.footer]]
     name = "Boutique"
