@@ -267,6 +267,6 @@ aliases:
   </details>
   <details>
     <summary>Et la suite (Roadmap V2 &amp; V3) ?</summary>
-    <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
+    <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>Futurs modules issus de la boutique M4L :</strong> une fois mûris individuellement, les 6 devices Max for Live (<a href="/boutique/push3-harmonic-companion/">Push 3 Harmonic</a>, <a href="/boutique/push3-finger-drumming/">Push 3 Finger Drumming</a>, <a href="/boutique/chant-companion/">Chant Companion</a>, <a href="/boutique/smooth-automator-pro/">Smooth Automator Pro</a>, <a href="/boutique/mastering-check/">Mastering Check</a> et <a href="/boutique/joker/">Joker</a>) ont vocation à rejoindre l’écosystème <strong>Prod2Perf</strong>.<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
   </details>
 </div>
