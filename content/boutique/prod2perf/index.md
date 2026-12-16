@@ -8,7 +8,7 @@ weight: 10
 icon: "🎛️"
 image: "/images/prod2perf-ipad.png"
 price: "9 € (Early Bird · au lieu de 15 €)"
-status: "Bêta ouverte · Sortie 18 déc."
+status: "Bêta ouverte · Sortie 31 déc."
 gumroad: "https://artn0art.gumroad.com/l/prod2perf"
 aliases:
   - /prod2perf/
@@ -74,12 +74,167 @@ aliases:
     font-size: 0.85rem;
     color: #94a3b8;
   }
+  .p2l-video-jump {
+    margin: -14px 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .p2l-btn--video {
+    background: #0d1117;
+    color: #5eead4 !important;
+    border: 1px solid rgba(94, 234, 212, 0.45);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+  }
+  .p2l-btn--video:hover {
+    background: #111b22;
+  }
+  .p2l-btn--video-link {
+    background: rgba(15, 23, 42, 0.06);
+    color: #0f172a !important;
+    border: 1px solid rgba(15, 23, 42, 0.16);
+  }
   .p2l-shot {
     width: 100%;
     border-radius: 12px;
     border: 1px solid rgba(148, 163, 184, 0.25);
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
     margin: 10px 0 28px;
+  }
+  .p2l-gallery {
+    margin: 10px 0 28px;
+    background: #0d1117;
+    border: 1px solid rgba(94, 234, 212, 0.24);
+    border-radius: 16px;
+    padding: 14px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  }
+  .p2l-gallery-stage {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #05070a;
+    cursor: zoom-in;
+  }
+  .p2l-gallery-stage img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    background: #05070a;
+  }
+  .p2l-gallery-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(13, 17, 23, 0.78);
+    color: #f8fafc;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .12s ease;
+  }
+  .p2l-gallery-nav:hover { background: rgba(94, 234, 212, 0.92); color: #091314; }
+  .p2l-gallery-nav--prev { left: 10px; }
+  .p2l-gallery-nav--next { right: 10px; }
+  .p2l-gallery-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 4px 12px;
+    color: #e2e8f0;
+    font-size: 0.9rem;
+  }
+  .p2l-gallery-bar strong { color: #5eead4; }
+  .p2l-gallery-hint { font-size: 0.78rem; color: #94a3b8; }
+  .p2l-gallery-thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+    gap: 8px;
+  }
+  .p2l-thumb {
+    appearance: none;
+    border: 2px solid transparent;
+    background: #141a23;
+    border-radius: 9px;
+    padding: 4px;
+    cursor: pointer;
+    text-align: left;
+    color: #cbd5e1;
+    transition: border-color .12s ease, transform .12s ease, background .12s ease;
+  }
+  .p2l-thumb:hover { border-color: rgba(94, 234, 212, 0.5); transform: translateY(-1px); }
+  .p2l-thumb.is-active {
+    border-color: #5eead4;
+    background: rgba(94, 234, 212, 0.14);
+    color: #ffffff;
+  }
+  .p2l-thumb img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    background: #05070a;
+  }
+  .p2l-thumb span {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .p2l-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(5, 8, 12, 0.94);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 12px;
+  }
+  .p2l-lightbox.is-open { display: flex; }
+  .p2l-lightbox img {
+    max-width: 94vw;
+    max-height: 82vh;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid rgba(94, 234, 212, 0.3);
+  }
+  .p2l-lightbox-caption {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+  .p2l-lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(15, 23, 42, 0.85);
+    color: #fff;
+    font-size: 1.25rem;
+    cursor: pointer;
   }
   .p2l-grid {
     display: grid;
@@ -168,36 +323,248 @@ aliases:
     font-weight: 800;
     text-decoration: none !important;
   }
+  .p2l-videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 14px;
+    margin: 14px 0 18px;
+  }
+  .p2l-video-card {
+    background: #0d1117;
+    border: 1px solid rgba(94, 234, 212, 0.22);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  }
+  .p2l-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: #000;
+  }
+  .p2l-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .p2l-video-caption {
+    padding: 10px 12px 12px;
+    font-size: 0.84rem;
+    line-height: 1.38;
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    justify-content: space-between;
+  }
+  .p2l-video-caption a {
+    color: #5eead4 !important;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-decoration: none !important;
+  }
+  .p2l-videos-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 0 0 28px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(15, 118, 110, 0.08);
+    border: 1px solid rgba(15, 118, 110, 0.22);
+    font-size: 0.9rem;
+  }
+  .p2l-videos-cta a {
+    color: #0f766e !important;
+    font-weight: 800;
+    text-decoration: none !important;
+  }
+  .p2l-buy-bottom {
+    margin: 28px 0 8px;
+    padding: 24px 24px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #0d1117 0%, #111b22 60%, #0b2427 100%);
+    color: #f1f5f9;
+    border: 1px solid rgba(94, 234, 212, 0.25);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .p2l-buy-bottom h3 {
+    margin: 0 0 4px !important;
+    font-size: 1.2rem;
+    color: #ffffff !important;
+  }
+  .p2l-buy-bottom p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+  }
 </style>
 
 <div class="p2l-hero">
-  <span class="p2l-badge">Bêta ouverte · Fondé par artn0art · Early Bird le 18 déc. 2026</span>
+  <span class="p2l-badge">Bêta ouverte · Sortie 31 déc. 2026</span>
   <h2>Pilote Ableton Live au doigt — de la production à la scène.</h2>
   <p>
-    <strong>Prod2Perf</strong> transforme ton iPad, ton iPhone ou ton navigateur Mac en console tactile <strong>100 % locale, très faible latence, sans App Store, sans Max for Live et sans abonnement</strong>. Une seule licence sur ton Mac = tes écrans synchronisés en temps réel.
+    Console tactile 100 % locale pour Ableton Live 12 &amp; 13 sur iPad, iPhone et Mac.
   </p>
   <div class="p2l-actions">
-    <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — 9 € (Gumroad)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="#demo">🎮 Essayer la démo interactive</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.5-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel d’utilisation</a>
-    <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
-  </div>
-  <div class="p2l-meta">
-    macOS 12+ (Universal Intel &amp; Apple Silicon) · Ableton Live 12 &amp; 13 *(Live 11 non testé)* · iPad / iPhone / Mac · Mode Sombre &amp; Clair · Early Bird <strong>9 €</strong> <s>15 €</s> (accès complet · offert aux bêta-testeurs actifs)
+    <a class="p2l-btn p2l-btn--primary" href="#demo">🎮 Essayer</a>
+    <a class="p2l-btn p2l-btn--ghost" href="#videos">▶ Vidéos</a>
   </div>
 </div>
 
-<img class="p2l-shot" src="/images/prod2perf-ipad.png" alt="Interface tactile Prod2Perf en Split Screen iPad (Clips en haut, Arrangement en bas)" />
+<div class="p2l-gallery" id="apercu">
+  <div class="p2l-gallery-stage" id="p2l-stage" title="Cliquer pour agrandir">
+    <img id="p2l-main-img" src="/images/prod2perf-ipad.png" alt="Split Screen iPad : Clips en haut, Arrangement en bas" />
+    <button type="button" class="p2l-gallery-nav p2l-gallery-nav--prev" id="p2l-prev" aria-label="Vue précédente">‹</button>
+    <button type="button" class="p2l-gallery-nav p2l-gallery-nav--next" id="p2l-next" aria-label="Vue suivante">›</button>
+  </div>
+  <div class="p2l-gallery-bar">
+    <span id="p2l-caption"><strong>Split Screen</strong> — Clips en haut, Arrangement en bas sur iPad</span>
+    <span class="p2l-gallery-hint">Clique sur une vignette ou sur l’image pour agrandir</span>
+  </div>
+  <div class="p2l-gallery-thumbs" id="p2l-thumbs" role="tablist" aria-label="Vues Prod2Perf">
+    <button type="button" class="p2l-thumb is-active" data-src="/images/prod2perf-ipad.png" data-title="Split Screen" data-desc="Clips en haut, Arrangement en bas sur iPad"><img src="/images/prod2perf-ipad.png" alt="Split Screen" loading="lazy" /><span>Split Screen</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clips.png" data-title="Clips" data-desc="Grille Session tactile pour lancer clips et scènes"><img src="/images/prod2perf-manuel/clips.png" alt="Clips" loading="lazy" /><span>Clips</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/arrange.png" data-title="Arrangement" data-desc="Vraie timeline tactile : boucles, zoom et repères Locators"><img src="/images/prod2perf-manuel/arrange.png" alt="Arrangement" loading="lazy" /><span>Arrangement</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/mixer.png" data-title="Mixer" data-desc="Faders absolus/relatifs, Pan, Mute/Solo et Sends A–D"><img src="/images/prod2perf-manuel/mixer.png" alt="Mixer" loading="lazy" /><span>Mixer</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/device.png" data-title="Devices &amp; FX" data-desc="Contrôle tactile des effets et instruments Live"><img src="/images/prod2perf-manuel/device.png" alt="Devices" loading="lazy" /><span>Devices &amp; FX</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/keys.png" data-title="Keys &amp; Pads" data-desc="Clavier, gammes verrouillées et Drum Pads"><img src="/images/prod2perf-manuel/keys.png" alt="Keys" loading="lazy" /><span>Keys &amp; Pads</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/studio-stock-ipad.png" data-title="Studio &amp; XY" data-desc="Surfaces sur mesure et pavé XY 4 balles"><img src="/images/prod2perf-manuel/studio-stock-ipad.png" alt="Studio XY" loading="lazy" /><span>Studio &amp; XY</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/prompt.png" data-title="Prompteur" data-desc="Tops de scène et coms In-Ears en grand format"><img src="/images/prod2perf-manuel/prompt.png" alt="Prompteur" loading="lazy" /><span>Prompteur</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clip-editor-notes.png" data-title="Piano Roll" data-desc="Édition de notes MIDI directement au doigt"><img src="/images/prod2perf-manuel/clip-editor-notes.png" alt="Piano Roll" loading="lazy" /><span>Piano Roll</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/iphone-perf.png" data-title="Mode Perf" data-desc="Cockpit scène épuré sur iPhone &amp; iPad"><img src="/images/prod2perf-manuel/iphone-perf.png" alt="Mode Perf" loading="lazy" /><span>Mode Perf</span></button>
+  </div>
+</div>
+
+<div class="p2l-lightbox" id="p2l-lightbox" role="dialog" aria-modal="true" aria-label="Aperçu plein écran">
+  <button type="button" class="p2l-lightbox-close" id="p2l-lb-close" aria-label="Fermer">✕</button>
+  <button type="button" class="p2l-gallery-nav p2l-gallery-nav--prev" id="p2l-lb-prev" aria-label="Vue précédente">‹</button>
+  <img id="p2l-lb-img" src="" alt="" />
+  <div class="p2l-lightbox-caption" id="p2l-lb-caption"></div>
+  <button type="button" class="p2l-gallery-nav p2l-gallery-nav--next" id="p2l-lb-next" aria-label="Vue suivante">›</button>
+</div>
+
+<script>
+(function () {
+  var thumbs = Array.prototype.slice.call(document.querySelectorAll('#p2l-thumbs .p2l-thumb'));
+  if (!thumbs.length) return;
+  var mainImg = document.getElementById('p2l-main-img');
+  var caption = document.getElementById('p2l-caption');
+  var lb = document.getElementById('p2l-lightbox');
+  var lbImg = document.getElementById('p2l-lb-img');
+  var lbCap = document.getElementById('p2l-lb-caption');
+  var idx = 0;
+
+  function show(i) {
+    idx = (i + thumbs.length) % thumbs.length;
+    var btn = thumbs[idx];
+    var src = btn.getAttribute('data-src');
+    var title = btn.getAttribute('data-title');
+    var desc = btn.getAttribute('data-desc');
+    mainImg.src = src;
+    mainImg.alt = title + ' — ' + desc;
+    caption.innerHTML = '<strong>' + title + '</strong> — ' + desc;
+    lbImg.src = src;
+    lbImg.alt = mainImg.alt;
+    lbCap.textContent = title + ' — ' + desc;
+    thumbs.forEach(function (t, k) { t.classList.toggle('is-active', k === idx); });
+  }
+
+  thumbs.forEach(function (btn, k) {
+    btn.addEventListener('click', function () { show(k); });
+  });
+  document.getElementById('p2l-prev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+  document.getElementById('p2l-next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+  document.getElementById('p2l-lb-prev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+  document.getElementById('p2l-lb-next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+
+  mainImg.addEventListener('click', function () { lb.classList.add('is-open'); });
+  document.getElementById('p2l-lb-close').addEventListener('click', function () { lb.classList.remove('is-open'); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.classList.remove('is-open'); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') lb.classList.remove('is-open');
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
 
 ## Essaie Prod2Perf directement ici {#demo}
 
 <div class="p2l-demo-wrap">
   <iframe class="p2l-demo-iframe" src="/prod2perf-demo/?embed=1" title="Démo interactive Prod2Perf" loading="lazy"></iframe>
   <div class="p2l-demo-bar">
-    <span>Teste les Clips, le Mixer, le XY 4 balles (Snap) et l’EQ Eight — active le son démo en haut à droite.</span>
+    <span>Teste le Split Screen, les Workspaces 1/2/3, Clips, Arrangement, Mixer, Keys, Studio XY, Prompteur, ⚡ Perf et les 4 ambiances — active 🔊 Son en haut à droite.</span>
     <a href="/prod2perf-demo/" target="_blank" rel="noopener">Ouvrir la démo en plein écran ↗</a>
   </div>
+</div>
+
+## Voir Prod2Perf en action (vidéos YouTube) {#videos}
+
+<div class="p2l-videos-grid">
+  <div class="p2l-video-card">
+    <div class="p2l-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/rZWSeq8BgNw" title="4 fonctions uniques de Prod2Live pour Ableton Live 12 & 13" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="p2l-video-caption">
+      <span>4 fonctions uniques pour Ableton Live 12 &amp; 13</span>
+      <a href="https://www.youtube.com/shorts/rZWSeq8BgNw" target="_blank" rel="noopener">Voir sur YouTube ↗</a>
+    </div>
+  </div>
+  <div class="p2l-video-card">
+    <div class="p2l-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/fcYjnG5GADI" title="4 gestes pour piloter tout Ableton Live au doigt" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="p2l-video-caption">
+      <span>4 gestes pour piloter tout Ableton Live au doigt</span>
+      <a href="https://www.youtube.com/shorts/fcYjnG5GADI" target="_blank" rel="noopener">Voir sur YouTube ↗</a>
+    </div>
+  </div>
+  <div class="p2l-video-card">
+    <div class="p2l-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/JPKouCcN7UA" title="Connecte ton iPad à Ableton Live en 30 secondes (sans App Store)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="p2l-video-caption">
+      <span>Connecte ton iPad à Ableton Live en 30 secondes</span>
+      <a href="https://www.youtube.com/shorts/JPKouCcN7UA" target="_blank" rel="noopener">Voir sur YouTube ↗</a>
+    </div>
+  </div>
+  <div class="p2l-video-card">
+    <div class="p2l-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/WN9TWDunrZE" title="iPad déconnecté d’Ableton Live ? 4 réflexes en 30 secondes" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="p2l-video-caption">
+      <span>iPad déconnecté d’Ableton Live ? 4 réflexes</span>
+      <a href="https://www.youtube.com/shorts/WN9TWDunrZE" target="_blank" rel="noopener">Voir sur YouTube ↗</a>
+    </div>
+  </div>
+  <div class="p2l-video-card">
+    <div class="p2l-video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/ET7DDjICSz0" title="Prod2Perf — Ableton Live, iPad, finger drumming et arrangement au doigt" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="p2l-video-caption">
+      <span>Finger drumming &amp; arrangement au doigt sur iPad</span>
+      <a href="https://www.youtube.com/shorts/ET7DDjICSz0" target="_blank" rel="noopener">Voir sur YouTube ↗</a>
+    </div>
+  </div>
+</div>
+
+<div class="p2l-videos-cta">
+  <span>Toutes les démos et tutos courts sont disponibles sur la chaîne YouTube.</span>
+  <a href="https://www.youtube.com/channel/UC4OWp2pg_20HJYxIcX4W64A" target="_blank" rel="noopener">▶ Ouvrir la chaîne YouTube ↗</a>
 </div>
 
 ## 8 modules pensés pour créer et jouer sans toucher la souris
@@ -269,4 +636,17 @@ aliases:
     <summary>Et la suite (Roadmap V2 &amp; V3) ?</summary>
     <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>Futurs modules issus de la boutique M4L :</strong> une fois mûris individuellement, les 6 devices Max for Live (<a href="/boutique/push3-harmonic-companion/">Push 3 Harmonic</a>, <a href="/boutique/push3-finger-drumming/">Push 3 Finger Drumming</a>, <a href="/boutique/chant-companion/">Chant Companion</a>, <a href="/boutique/smooth-automator-pro/">Smooth Automator Pro</a>, <a href="/boutique/mastering-check/">Mastering Check</a> et <a href="/boutique/joker/">Joker</a>) ont vocation à rejoindre l’écosystème <strong>Prod2Perf</strong>.<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
   </details>
+</div>
+
+<div class="p2l-buy-bottom">
+  <div>
+    <h3>Prêt à passer au tactile ?</h3>
+    <p>Offre Early Bird <strong>9 €</strong> <s>15 €</s> · Sortie 31 déc. 2026 · Sans abonnement.</p>
+  </div>
+  <div class="p2l-actions">
+    <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — 9 € (Gumroad)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.5-Installer.pkg" download>⬇ Installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel</a>
+    <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Clé Bêta (90 j)</a>
+  </div>
 </div>
