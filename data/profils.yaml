@@ -2,19 +2,12 @@
 # Descriptions ≤ 90 caractères (spec 01-composants / 04-pages)
 
 featured:
-  - id: boutique-prod2live
-    href: /boutique/prod2live/
-    title: Prod2Live
+  - id: boutique
+    href: /boutique/
+    title: Boutique
     image: /images/prod2live-ipad.png
-    status: "Bêta"
-    description: "Console tactile Ableton — iPad, iPhone, navigateur. 100 % locale."
-
-  - id: boutique-tellurack
-    href: /boutique/tellurack/
-    title: Tellurack
-    image: /images/logo_production.webp
-    status: "29 €"
-    description: "Basses Live 13 façon Rumble — rack + Max for Live."
+    status: "Prod2Perf · Tellurack · 6 M4L"
+    description: "Outils Ableton Live 12/13 : Prod2Perf, Tellurack et 6 devices Max for Live."
 
   - id: jukbike
     href: /projets/jukbike/

@@ -27,5 +27,18 @@
     <div class="boutique-body prose">
       {{ .Content }}
     </div>
+
+    <nav class="boutique-nav-site" aria-label="Explorer artn0art.com" style="margin-top:40px;padding-top:24px;border-top:1px solid rgba(148,163,184,0.22);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <a href="{{ site.Home.RelPermalink }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:700;text-decoration:none;">← Accueil artn0art</a>
+        <a href="{{ "/boutique/" | relURL }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:600;text-decoration:none;">Toute la boutique</a>
+        <a href="{{ "/mao/" | relURL }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:600;text-decoration:none;">Cours &amp; MAO</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:0.92rem;">
+        <a href="{{ "/boutique/prod2perf/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">Prod2Perf</a>
+        <a href="{{ "/boutique/patchs-max/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">6 Patchs Max</a>
+        <a href="{{ "/boutique/tellurack/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">Tellurack</a>
+      </div>
+    </nav>
   </article>
 {{ end }}
