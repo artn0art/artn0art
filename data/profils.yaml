@@ -2,6 +2,20 @@
 # Descriptions ≤ 90 caractères (spec 01-composants / 04-pages)
 
 featured:
+  - id: boutique-prod2live
+    href: /boutique/prod2live/
+    title: Prod2Live
+    image: /images/prod2live-ipad.png
+    status: "Bêta"
+    description: "Console tactile Ableton — iPad, iPhone, navigateur. 100 % locale."
+
+  - id: boutique-tellurack
+    href: /boutique/tellurack/
+    title: Tellurack
+    image: /images/logo_production.webp
+    status: "29 €"
+    description: "Basses Live 13 façon Rumble — rack + Max for Live."
+
   - id: jukbike
     href: /projets/jukbike/
     title: Jukbike
@@ -39,9 +53,7 @@ featured:
     statusHref: "/documents/bricodage-plaquette-2026.pdf"
     description: "Code, électronique et objets sonores : livre musical, vélo disco, interfaces DIY."
 
-secondary: []
-
-# Masqués pour l'instant — réactiver dans featured/secondary quand le gabarit est validé
+# Masqués pour l'instant — réactiver dans featured quand le gabarit est validé
 pending:
   - id: ateliers
     href: /projets/ateliers/

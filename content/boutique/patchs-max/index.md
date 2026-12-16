@@ -1,44 +1,38 @@
 ---
 title: Patchs Max for Live
-description: "Boîte à outils Max for Live par artn0art pour Ableton Live 12 & 13 : automations lissées, mastering, scène, Push 3 et voix."
-date: 2026-12-14
+description: "Devices Max for Live individuels par artn0art pour Ableton Live 12 & 13 : automations lissées, mastering, scène, Push 3 et voix."
+date: 2026-12-15
 showBreadcrumbs: true
 hideCTA: true
-price: "À partir de 0 € (prix libre) · Pack complet 9 €"
+price: "Devices individuels — à partir de 0 €"
 status: "Sortie 18 déc. 2026"
-gumroad: "https://artn0art.gumroad.com/l/patchs-max-artn0art"
 aliases:
   - /patchs-max/
   - /m4l/
 ---
 
-## Boîte à outils Max for Live — conçue pour le studio, la scène et Push 3
+## Devices Max for Live — à la carte, pour le studio, la scène et Push 3
 
-Une collection de **6 devices Max for Live (`.amxd`)** nés de vrais besoins en studio, en concert et en pédagogie — complémentaires à **[Prod2Perf](/boutique/prod2perf/)** et **[Rumbleton](/boutique/rumbleton/)**.
+Chaque device Max for Live (`.amxd`) est proposé **individuellement** pour répondre à un besoin précis — sans pack imposé. Complémentaires à **[Prod2Perf](/boutique/prod2perf/)** et **[Tellurack](/boutique/tellurack/)**.
 
 ---
 
-### Les 6 devices inclus dans l’écosystème
+### Les 6 devices disponibles séparément
 
-| Device (`.amxd`) | Usage principal | Public idéal |
-| :--- | :--- | :--- |
-| **`Smooth Automator Pro`** | Lissage et contrôle fluide d’automations sans marches d’escalier | Producteurs, Sound Designers, utilisateurs **Prod2Perf** |
-| **`Mastering Check`** | Contrôle rapide en fin de chaîne (mono/stéréo, écoute critique, repères) | Mixage & Mastering dans Live |
-| **`Joker`** | Générateur / variation créative instantanée pour casser la routine en live ou en composition | Performers, Beatmakers, Improvisateurs |
-| **`Chant Companion`** | Compagnon dédié au travail vocal et à la mise en place voix dans Live | Chanteurs, Formateurs, Ateliers |
-| **`Push 3 Harmonic Companion`** | Aide harmonique visuelle et accords adaptés à la grille en quartes de Push 3 | Utilisateurs Ableton Push 3 |
-| **`Push 3 Finger Drumming`** | Grille et accompagnement ergonomique pour progresser en finger drumming sur Push 3 | Beatmakers & Performers Push 3 |
+| Device (`.amxd`) | Usage principal | Public idéal | Lien Gumroad |
+| :--- | :--- | :--- | :--- |
+| **`Smooth Automator Pro`** | Lissage et contrôle fluide d’automations sans marches d’escalier | Producteurs, Sound Designers, **Prod2Perf** | [Gratuit (0 €)](https://artn0art.gumroad.com/l/smooth-automator-pro) |
+| **`Mastering Check`** | Contrôle rapide en fin de chaîne (mono/stéréo, écoute critique, repères) | Mixage & Mastering dans Live | [Découvrir (1 €)](https://artn0art.gumroad.com/l/mastering-check) |
+| **`Joker`** | Déclencheur créatif et variations instantanées pour casser la routine en live | Performers, Beatmakers, Improvisateurs | [Découvrir (1 €)](https://artn0art.gumroad.com/l/joker) |
+| **`Chant Companion`** | Compagnon dédié au travail vocal, aux repères et à la mise en place voix | Chanteurs, Formateurs, Ateliers | [Découvrir (1 €)](https://artn0art.gumroad.com/l/chant-companion) |
+| **`Push 3 Harmonic Companion`** | Aide harmonique visuelle, accords, gammes et LED adaptés à la grille en quartes | Utilisateurs Ableton Push 3 | [Découvrir (1 €)](https://artn0art.gumroad.com/l/push3-harmonic-companion) |
+| **`Push 3 Finger Drumming`** | Grille et accompagnement ergonomique pour progresser en finger drumming | Beatmakers & Performers Push 3 | [Découvrir (1 €)](https://artn0art.gumroad.com/l/push3-finger-drumming) |
 
-*(Et pour la synthèse de basses multibandes avec contrôle XY Max for Live, voir **[Rumbleton](/boutique/rumbleton/)** qui inclut `in-multiband-ctrl.amxd`.)*
+*(Et pour la synthèse de basses multibandes avec contrôle XY Max for Live, voir **[Tellurack](/boutique/tellurack/)** qui inclut `in-multiband-ctrl.amxd`.)*
 
 ---
 
 ### Prérequis
 - **Ableton Live 12 Suite** ou **Live 13 Suite** (ou Standard + Max for Live).
-- macOS / Windows (100 % natif Max for Live, zéro plugin tiers requis).
-
-### Offre de lancement (18 décembre 2026)
-- **Devices individuels découverte** : prix libre / à partir de **0 €** (pour tester l’écosystème artn0art).
-- **Pack Complet des 6 Patchs Max** : **9 € Early Bird** *(paiement unique, mises à jour incluses)*.
-
-<a class="boutique-cta" href="https://artn0art.gumroad.com/l/patchs-max-artn0art" rel="noopener noreferrer">Découvrir sur Gumroad (18 déc.)</a>
+- macOS / Windows — 100 % natif Max for Live, zéro plugin tiers requis.
+- Chaque téléchargement inclut le `.amxd`, ses fichiers compagnons (`.js`/`.html`) et un guide d’installation rapide (`LISEZMOI.md`).

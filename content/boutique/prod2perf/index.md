@@ -176,7 +176,7 @@ aliases:
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — 9 € (Gumroad)</a>
     <a class="p2l-btn p2l-btn--ghost" href="#demo">🎮 Essayer la démo interactive</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.5-Installer.pkg" download>⬇ Télécharger l’installeur macOS (.pkg)</a>
     <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel d’utilisation</a>
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Demander une clé Bêta gratuite (90 j)</a>
   </div>
@@ -205,12 +205,12 @@ aliases:
     <p>Split Screen libre (1 à 4 volets), 3 Workspaces personnalisables avec logos musicaux, Mode Sombre / Mode Clair dans Préférences, et priorité temps réel absolue en mode Perf.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎹 Surface dédiée Drift 100 %</h3>
-    <p>Tous les paramètres d’Ableton Drift accessibles au doigt sans Max for Live : Filter XY, Enveloppes ADSR/Cycling, Oscillateurs, LFO et Mod Matrix en 8 onglets.</p>
+    <h3>🎹 Surface dédiée Drift (bêta)</h3>
+    <p>Les paramètres d’Ableton Drift accessibles au doigt sans Max for Live : Filter XY, Enveloppes ADSR/Cycling, Oscillateurs, LFO et Mod Matrix en 8 onglets <em>(en cours de validation terrain V1)</em>.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎤 Prompteur &amp; Coms Drum Rack</h3>
-    <p>Chaque pad d’un Drum Rack Live devient une com ou un top activable instantanément (texte seul muet ou texte + voix routée dans les In-Ears), avec bandeau scène flottant.</p>
+    <h3>🎤 Prompteur &amp; Coms Drum Rack (bêta)</h3>
+    <p>Chaque pad d’un Drum Rack Live devient une com ou un top activable (texte seul muet ou texte + voix routée dans les In-Ears), avec bandeau scène flottant <em>(en cours de validation terrain V1)</em>.</p>
   </div>
   <div class="p2l-card">
     <h3>🎼 Vraie vue Arrangement</h3>
@@ -231,7 +231,7 @@ aliases:
 <div class="p2l-steps">
   <div class="p2l-step">
     <strong>1. Installe Prod2Perf sur ton Mac</strong>
-    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1-Installer.pkg" download><code>Prod2Perf-v1-Installer.pkg</code></a>. L’assistant installe l’app, le Remote Script Ableton et le pont local automatiquement.</p>
+    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.5-Installer.pkg" download><code>Prod2Perf-v1.0.5-Installer.pkg</code></a>. L’assistant installe l’app, le Remote Script Ableton et le pont local automatiquement.</p>
   </div>
   <div class="p2l-step">
     <strong>2. Active la surface dans Ableton Live</strong>
@@ -252,7 +252,7 @@ aliases:
   </details>
   <details>
     <summary>macOS affiche « développeur non identifié » lors de la bêta : que faire ?</summary>
-    <p>Pendant la V1 / Early Bird, fais simplement <strong>clic droit → Ouvrir</strong> sur <code>Prod2Perf-v1-Installer.pkg</code> (ou ouvre <em>Réglages Système → Confidentialité et sécurité → « Ouvrir quand même »</em>). La signature et notarisation Apple Developer sont prévues pour la V1.1.</p>
+    <p>Pendant la V1 / Early Bird, fais simplement <strong>clic droit → Ouvrir</strong> sur <code>Prod2Perf-v1.0.5-Installer.pkg</code> (ou ouvre <em>Réglages Système → Confidentialité et sécurité → « Ouvrir quand même »</em>). La signature et notarisation Apple Developer sont prévues pour la V1.1.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
   </details>
   <details>
     <summary>Est-ce que Prod2Perf a besoin d’Internet sur scène ?</summary>
