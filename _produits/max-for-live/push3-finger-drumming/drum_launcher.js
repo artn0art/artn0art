@@ -1,0 +1,107 @@
+/* (c) artn0art — Protected M4L Core · Do not redistribute or reverse-engineer */
+let maxApi;
+try {
+maxApi = require('max-api');
+} catch (e) {
+maxApi = { post: (m) => console.log(m), outlet: () => {}, addHandler: () => {} };
+}
+const { exec } = require('child_process');
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const PORT = 4850;
+const HTML_PATH = path.join(__dirname, 'drum_companion.html');
+let lastLaunch = 0;
+let state = {
+pillar: 'rythme',
+tempo: 120,
+challenge: null
+};
+const sseClients = new Set();
+function broadcast(ev, data) {
+const payload = `event: ${ev}\ndata: ${JSON.stringify(data)}\n\n`;
+for (const res of sseClients) {
+try {
+res.write(payload);
+} catch (e) {
+sseClients.delete(res);
+}
+}
+}
+function openUrlCrossPlatform(targetUrl, winSize) {
+const plat = process.platform;
+if (plat === 'darwin') {
+const chromePath = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+if (fs.existsSync(chromePath)) {
+exec(`"${chromePath}" --app="${targetUrl}" --window-size=${winSize}`, (err) => {
+if (err) exec(`open "${targetUrl}"`);
+});
+} else {
+exec(`open "${targetUrl}"`);
+}
+} else if (plat === 'win32') {
+exec(`start "" "${targetUrl}"`);
+} else {
+exec(`xdg-open "${targetUrl}"`);
+}
+}
+const server = http.createServer((req, res) => {
+const cleanPath = (req.url || '/').split('?')[0];
+res.setHeader('Access-Control-Allow-Origin', '*');
+res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+if (req.method === 'OPTIONS') { res.writeHead(204); res.end(); return; }
+if (cleanPath === '/events') {
+res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive' });
+res.write(`event: sync\ndata: ${JSON.stringify(state)}\n\n`);
+sseClients.add(res);
+req.on('close', () => sseClients.delete(res));
+return;
+}
+if (cleanPath === '/action' && req.method === 'POST') {
+let body = '';
+req.on('data', c => { body += c; });
+req.on('end', () => {
+try {
+const a = JSON.parse(body);
+maxApi.outlet(a.cmd, a.val !== undefined ? a.val : 1);
+res.writeHead(200, { 'Content-Type': 'application/json' });
+res.end(JSON.stringify({ ok: true }));
+} catch (e) { res.writeHead(400); res.end(e.message); }
+});
+return;
+}
+if (req.method === 'GET' && (cleanPath === '/' || cleanPath === '/index.html' || cleanPath === '/drum_companion.html')) {
+fs.readFile(HTML_PATH, 'utf8', (err, html) => {
+if (err) { res.writeHead(500); res.end('drum_companion.html introuvable'); return; }
+res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' });
+res.end(html);
+});
+return;
+}
+res.writeHead(404); res.end();
+});
+server.on('error', (err) => maxApi.post('[Drum] HTTP err: ' + err.message + '\n'));
+server.listen(PORT, '127.0.0.1', () => maxApi.post('[Drum] SSE actif sur http://127.0.0.1:' + PORT + '/\n'));
+maxApi.addHandler('open_window', () => {
+const now = Date.now();
+if (now - lastLaunch < 1000) return;
+lastLaunch = now;
+openUrlCrossPlatform(`http://127.0.0.1:${PORT}/`, '740,700');
+});
+maxApi.addHandler('open_dwet', () => {
+const customUrl = process.env.DWET_URL;
+openUrlCrossPlatform(customUrl || `http://127.0.0.1:${PORT}/`, '740,700');
+});
+maxApi.addHandler('sync_tempo', (bpm) => {
+const n = Math.round(parseFloat(bpm) * 10) / 10;
+if (!isNaN(n) && n > 0) { state.tempo = n; broadcast('sync', state); }
+});
+maxApi.addHandler('live_note_on', (p, v) => broadcast('note_on', { pitch: p, vel: v }));
+maxApi.addHandler('live_note_off', (p) => broadcast('note_off', { pitch: p }));
+maxApi.addHandler('sync_challenge', (...args) => {
+const parts = args.join(' ').split('||').map(s => s.trim());
+state.challenge = { title: parts[0] || '', tip: parts[1] || '', min: parseInt(parts[2], 10) || 10 };
+broadcast('challenge', state.challenge);
+broadcast('sync', state);
+});

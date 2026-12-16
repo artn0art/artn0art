@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chant Companion — Ableton Live</title>
+<style>
+/* Tokens Prod2Perf Obsidienne (autonome M4L) */
+:root {
+  --bw-1: 1px; --bw-2: 2px;
+  --r-xs: 4px; --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-pill: 999px;
+  --h-xs: 26px; --h-sm: 32px; --h-md: 38px; --h-lg: 44px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --fs-xs: 11px; --fs-sm: 13px; --fs-md: 15px; --fs-lg: 18px;
+  --bg-0: #0c0c0e; --bg-1: #161619; --bg-2: #1f1f24; --bg-3: #26262c; --bg-4: #303038;
+  --bd-subtle: rgba(255,255,255,0.06); --bd-default: #2e2e35; --bd-strong: #42424d;
+  --tx-1: #ececf0; --tx-2: #8b8b96; --tx-3: #83838f; --tx-inv: #09090b;
+  --turq: #5eead4; --amber: #f59e0b; --accent: #38bdf8; --green: #22c55e; --red: #ef4444; --magenta: #ec4899;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; flex-shrink: 0; }
+
+
+  :root {
+    --bg: #0f131a;
+    --panel: #171d28;
+    --border: #273142;
+    --text: #eef2f8;
+    --muted: #8b98ae;
+    --accent: #2ec7a6;
+    --orange: #eb6b1c;
+    --cyan: #22b8e6;
+    --violet: #a87aff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 16px;
+    line-height: 1.45;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+  }
+  .btn-app {
+    background: #232c3d;
+    color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.15s;
+  }
+  .btn-app:hover { background: var(--orange); border-color: var(--orange); }
+
+  .modes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .mode-btn {
+    background: var(--panel);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 4px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .mode-btn.active {
+    background: var(--orange);
+    color: #fff;
+    border-color: var(--orange);
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .card-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  .card-body {
+    font-size: 13.5px;
+    color: #c9d3e3;
+    margin-bottom: 12px;
+  }
+
+  .note-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111620;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    gap: 8px;
+  }
+  .note-info {
+    font-weight: 800;
+    font-size: 14px;
+    color: #ffd066;
+  }
+  .note-sub {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .note-actions {
+    display: flex;
+    gap: 6px;
+  }
+  .btn {
+    background: #232c3d;
+    color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .btn:hover { background: #313d54; }
+  .btn-primary {
+    background: var(--orange);
+    border-color: var(--orange);
+    width: 100%;
+    padding: 11px;
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-drone.active {
+    background: var(--violet);
+    border-color: var(--violet);
+  }
+  .btn-breath.active {
+    background: var(--cyan);
+    border-color: var(--cyan);
+  }
+
+  .breath-panel {
+    display: none;
+    background: #111824;
+    border: 1px solid #244a5e;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .breath-panel.show { display: block; }
+  .breath-circle {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    margin: 8px auto 12px;
+    background: radial-gradient(circle, rgba(34,184,230,0.45), rgba(46,199,166,0.12));
+    border: 2px solid var(--cyan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 20px;
+    transition: transform 0.8s ease-in-out;
+  }
+
+  .row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  select {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    flex: 1;
+  }
+  .progress-wrap {
+    background: #10151e;
+    border-radius: 6px;
+    height: 8px;
+    overflow: hidden;
+    margin-bottom: 6px;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    transition: width 0.3s;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand"><span class="dot" id="statusDot"></span> CHANT COMPANION</div>
+    <span class="btn-app" style="opacity:0.7;cursor:default">SSE :4851</span>
+  </div>
+
+  <div class="modes">
+    <button class="mode-btn active" data-mode="0">SOVT</button>
+    <button class="mode-btn" data-mode="1">JUSTESSE</button>
+    <button class="mode-btn" data-mode="2">MATIN</button>
+    <button class="mode-btn" data-mode="3">SOIR</button>
+  </div>
+
+  <div class="breath-panel" id="breathPanel">
+    <div style="font-size:12px;font-weight:800;color:#22b8e6;" id="breathTitle">RESPI 4-6 · INSPIRE</div>
+    <div class="breath-circle" id="breathCircle">4s</div>
+    <div style="font-size:12px;color:#9fb0c8;" id="breathHint">Inspire doucement par le nez (ventre souple)</div>
+  </div>
+
+  <div class="card" id="cardBox">
+    <div class="card-top">
+      <span id="modeLabel">SOVT · ÉCHAUFFEMENT</span>
+      <span id="tessLabel">Médium La2–La3</span>
+    </div>
+    <div class="card-title" id="cardTitle">Sirène paille (SOVT)</div>
+    <div class="card-body" id="cardBody">Souffle doux dans une paille ou lèvres vibrantes. Glisse du grave à l'aigu sans forcer la gorge.</div>
+    <div class="progress-wrap"><div class="progress-fill" id="progFill"></div></div>
+    <div class="footer">
+      <span id="timerText">00:00 / 05:00</span>
+      <span id="bpmText">120 BPM</span>
+    </div>
+  </div>
+
+  <div class="note-box">
+    <div>
+      <div class="note-info" id="noteInfo">Ré3 · 146.8 Hz</div>
+      <div class="note-sub">Note de référence (Audio + MIDI Live)</div>
+    </div>
+    <div class="note-actions">
+      <button class="btn" id="btnPlayNote">▶ Note</button>
+      <button class="btn btn-drone" id="btnDrone">∞ Bourdon</button>
+      <button class="btn" id="btnNextNote">↻</button>
+    </div>
+  </div>
+
+  <button class="btn btn-primary" id="btnDraw">TIRER UN DÉFI CHANT</button>
+
+  <div class="row">
+    <select id="selTess">
+      <option value="0">Tessiture : Grave (Mi2–Mi3)</option>
+      <option value="1" selected>Tessiture : Médium (La2–La3)</option>
+      <option value="2">Tessiture : Aigu (Mi3–Mi4)</option>
+    </select>
+    <button class="btn btn-breath" id="btnBreath">RESPI 4-6</button>
+  </div>
+
+  <div class="row">
+    <button class="btn" id="btnReset">RESET</button>
+    <select id="selTimer">
+      <option value="0">2 min</option>
+      <option value="1">3 min</option>
+      <option value="2" selected>5 min</option>
+      <option value="3">10 min</option>
+      <option value="4">15 min</option>
+      <option value="5">20 min</option>
+      <option value="6">30 min</option>
+    </select>
+  </div>
+
+<script>
+const BASE = "http://127.0.0.1:4851";
+let currentFreq = 146.8;
+let audioCtx = null;
+let droneOsc = null;
+let droneGain = null;
+
+function ensureAudio() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === "suspended") audioCtx.resume();
+}
+
+function playTone(freq, dur = 1.6) {
+  ensureAudio();
+  const now = audioCtx.currentTime;
+  const osc = audioCtx.createOscillator();
+  const osc2 = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = "triangle";
+  osc2.type = "sine";
+  osc.frequency.setValueAtTime(freq, now);
+  osc2.frequency.setValueAtTime(freq * 2, now);
+  gain.gain.setValueAtTime(0.001, now);
+  gain.gain.exponentialRampToValueAtTime(0.22, now + 0.06);
+  gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+  const g2 = audioCtx.createGain();
+  g2.gain.value = 0.06;
+  osc.connect(gain);
+  osc2.connect(g2);
+  g2.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.start(now);
+  osc2.start(now);
+  osc.stop(now + dur + 0.05);
+  osc2.stop(now + dur + 0.05);
+}
+
+function toggleDrone() {
+  const btn = document.getElementById("btnDrone");
+  if (droneOsc) {
+    droneGain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.25);
+    droneOsc.stop(audioCtx.currentTime + 0.3);
+    droneOsc = null;
+    droneGain = null;
+    btn.classList.remove("active");
+    return;
+  }
+  ensureAudio();
+  droneOsc = audioCtx.createOscillator();
+  droneGain = audioCtx.createGain();
+  droneOsc.type = "sawtooth";
+  const filter = audioCtx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.value = Math.max(320, currentFreq * 3.5);
+  droneOsc.frequency.value = currentFreq;
+  droneGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+  droneGain.gain.exponentialRampToValueAtTime(0.14, audioCtx.currentTime + 0.35);
+  droneOsc.connect(filter);
+  filter.connect(droneGain);
+  droneGain.connect(audioCtx.destination);
+  droneOsc.start();
+  btn.classList.add("active");
+}
+
+function sendCmd(c, a = 0) {
+  fetch(`${BASE}/cmd?c=${encodeURIComponent(c)}&a=${encodeURIComponent(a)}`).catch(() => {});
+}
+
+function applyState(s) {
+  currentFreq = s.freq || 146.8;
+  if (droneOsc && audioCtx) {
+    droneOsc.frequency.setTargetAtTime(currentFreq, audioCtx.currentTime, 0.08);
+  }
+  const acc = s.accent ? `rgb(${Math.round(s.accent[0]*255)},${Math.round(s.accent[1]*255)},${Math.round(s.accent[2]*255)})` : "#2ec7a6";
+  document.documentElement.style.setProperty("--accent", acc);
+  document.getElementById("modeLabel").textContent = s.modeLabel || "";
+  document.getElementById("tessLabel").textContent = s.tessiture || "";
+  document.getElementById("cardTitle").textContent = s.title || "";
+  document.getElementById("cardBody").textContent = s.body || "";
+  document.getElementById("noteInfo").textContent = `${s.noteName || "Ré3"} · ${currentFreq} Hz`;
+  document.getElementById("timerText").textContent = s.timerText || "00:00 / 05:00";
+  document.getElementById("bpmText").textContent = `${s.bpm || 120} BPM`;
+  document.getElementById("progFill").style.width = `${Math.round((s.progress || 0) * 100)}%`;
+
+  document.querySelectorAll(".mode-btn").forEach((b) => {
+    b.classList.toggle("active", Number(b.dataset.mode) === Number(s.modeIdx));
+  });
+  document.getElementById("selTess").value = String(s.tessitureIdx ?? 1);
+  const minsMap = [2, 3, 5, 10, 15, 20, 30];
+  const tIdx = minsMap.indexOf(Number(s.targetMin));
+  if (tIdx >= 0) document.getElementById("selTimer").value = String(tIdx);
+
+  const bp = document.getElementById("breathPanel");
+  const btnB = document.getElementById("btnBreath");
+  if (s.breathActive) {
+    bp.classList.add("show");
+    btnB.classList.add("active");
+    const isInsp = s.breathPhase === "INSPIRE";
+    document.getElementById("breathTitle").textContent = `RESPI 4-6 · ${s.breathPhase}`;
+    document.getElementById("breathCircle").textContent = `${s.breathSec}s`;
+    document.getElementById("breathCircle").style.transform = isInsp ? "scale(1.18)" : "scale(0.84)";
+    document.getElementById("breathHint").textContent = isInsp
+      ? "Inspire doucement par le nez (ventre souple)"
+      : "Expire lentement, mâchoire & épaules relâchées";
+  } else {
+    bp.classList.remove("show");
+    btnB.classList.remove("active");
+  }
+}
+
+document.querySelectorAll(".mode-btn").forEach((b) => {
+  b.addEventListener("click", () => sendCmd("mode", b.dataset.mode));
+});
+document.getElementById("btnDraw").addEventListener("click", () => sendCmd("draw", 0));
+document.getElementById("btnPlayNote").addEventListener("click", () => {
+  playTone(currentFreq);
+  sendCmd("play_note", 0);
+});
+document.getElementById("btnNextNote").addEventListener("click", () => sendCmd("next_note", 0));
+document.getElementById("btnDrone").addEventListener("click", toggleDrone);
+document.getElementById("btnBreath").addEventListener("click", () => sendCmd("breath", 0));
+document.getElementById("btnReset").addEventListener("click", () => sendCmd("reset", 0));
+document.getElementById("selTess").addEventListener("change", (e) => sendCmd("tess", e.target.value));
+document.getElementById("selTimer").addEventListener("change", (e) => sendCmd("timer", e.target.value));
+
+const es = new EventSource(`${BASE}/events`);
+es.addEventListener("state", (e) => {
+  try { applyState(JSON.parse(e.data)); } catch (_) { console.warn('[Chant]', _); }
+});
+es.addEventListener("play_note", (e) => {
+  try {
+    const d = JSON.parse(e.data);
+    if (d.freq) playTone(d.freq);
+  } catch (_) { console.warn('[Chant]', _); }
+});
+</script>
+</body>
+</html>

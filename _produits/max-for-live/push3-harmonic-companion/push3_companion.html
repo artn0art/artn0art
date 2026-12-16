@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Push 3 — Companion (Rythmique · Harmonie · Mélodie)</title>
+  <link rel="stylesheet" href="push3_companion.css?v=e15928163">
+</head>
+<body>
+  <div class="app-container">
+    <!-- En-tête / Header Bar -->
+    <header class="header-bar">
+      <div class="brand">
+        <div class="push-led" id="pushLed"></div>
+        <div class="brand-text">
+          <h1>PUSH 3 <span class="highlight">COMPANION</span></h1>
+          <p class="subtitle" id="statusLine">Auto-Sync Live 12 · C Majeur · 4ths (Quartes +5)</p>
+        </div>
+      </div>
+      <div class="global-controls">
+        <div class="pillar-switcher" id="pillarSwitcher" role="tablist" aria-label="Mode Push 3">
+          <button class="pillar-pill active" data-pillar="harmonie" title="Mode Harmonie (Accords & Suites)">Harmonie</button>
+          <button class="pillar-pill" data-pillar="melodie" title="Mode Mélodie (Degrés, Intervalles & Motifs)">Mélodie</button>
+        </div>
+        <div class="control-badge" id="scaleControlBadge" title="Tonalité captée automatiquement de Live 12 / Push">
+          <span class="label">Tonalité Live</span>
+          <span class="val" id="scaleBadge">C Majeur</span>
+        </div>
+        <div class="control-badge" id="layoutControlBadge" title="Disposition des rangées sur l'écran Scale du Push 3 (4ths / 3rds / Sequent)">
+          <span class="label">Layout</span>
+          <div class="layout-toggle-group" id="layoutToggleGroup">
+            <button class="layout-pill active" data-stride="5" title="4ths (Quartes +5) : réglage standard Push 3 — 3 notes partagées par ligne pour garder les mêmes formes d'accords partout">4ths (+5)</button>
+            <button class="layout-pill" data-stride="4" title="3rds (Tierces) : +4 demi-tons en Chromatique, +2 degrés en In-Key">3rds</button>
+            <button class="layout-pill" data-stride="8" title="Sequent (Séquentiel +8) : ruban continu de 64 notes à la suite, aucune note ne se répète">Sequent (+8)</button>
+          </div>
+        </div>
+        <div class="control-badge" id="modeControlBadge">
+          <span class="label">Mode</span>
+          <button id="toggleInKeyBtn" class="mode-btn">Chromatique</button>
+        </div>
+        <button id="toggleSuggBtn" class="calib-btn" style="border-color:rgba(94,234,212,0.45);color:var(--turq)" title="Afficher / masquer automatiquement les notes possibles sur la grille (désactivé par défaut)">Notes : OFF</button>
+        <button id="drawChallengeBtn" class="calib-btn" style="border-color:rgba(245,158,11,0.65);color:var(--tx-1);background:rgba(245,158,11,0.22)" title="Tirer un défi Flow / Jeu adapté au pilier actif">Défi Flow</button>
+      </div>
+    </header>
+
+    <!-- Bandeau Défi Flow / Challenge (affiché dès qu'un défi est tiré) -->
+    <div id="challengeBanner" class="challenge-banner hidden">
+      <span class="ch-tag" id="chTimeTag">10 min</span>
+      <strong id="chTitle">Défi Flow</strong>
+      <span class="ch-tip" id="chTip"></span>
+      <button id="chNextBtn" class="calib-btn" style="margin-left:auto;padding:2px 8px;font-size:10px">Autre défi</button>
+    </div>
+
+    <!-- Zone Centrale 1 : Grille 8x8 Push 3 -->
+    <section class="grid-section">
+      <div class="section-top">
+        <span class="sec-title">PUSH 3 — GRILLE 64 PADS (8×8)</span>
+        <div class="grid-helpers">
+          <span class="helper-tag"><span class="dot root-dot"></span> Tonique</span>
+          <span class="helper-tag"><span class="dot scale-dot"></span> Gamme</span>
+          <span class="helper-tag"><span class="dot played-dot"></span> Note jouée</span>
+          <span class="helper-tag"><span class="dot target-dot"></span> Suggestion</span>
+          
+          <!-- Bouton de calibration automatique -->
+          <button id="calibBtn" class="calib-btn" title="Calibre automatiquement l'octave et le pas de ton Push en 2 touches">Calibrer Grille Push</button>
+
+          <div class="octave-controls">
+            <button id="octDown" class="oct-btn" title="Octave inférieure">◀ Oct -</button>
+            <span id="octDisplay">C1 (36)</span>
+            <button id="octUp" class="oct-btn" title="Octave supérieure">Oct + ▶</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bannière de guidage interactif pour la calibration -->
+      <div id="calibBanner" class="calib-banner hidden"></div>
+
+      <!-- Grille des 64 pads Push 3 -->
+      <div class="pad-matrix" id="padMatrix"></div>
+    </section>
+
+    <!-- Zone Centrale 2 : HARMONIE (Détection d'accords & Suggestions) -->
+    <div id="harmoniePanel" class="pillar-panel">
+      <section class="harmony-section">
+        <!-- Carte Accord Joué -->
+        <div class="harmony-card current-chord-card">
+          <div class="card-header">
+            <span class="badge">Accord Joué sur Push</span>
+            <span class="inversion-tag" id="chordInversion">—</span>
+          </div>
+          <div class="chord-main">
+            <div class="chord-symbol" id="chordSymbol">Attente de frappe...</div>
+            <div class="chord-fullname" id="chordFullName">Joue des notes sur ton Push 3</div>
+          </div>
+          <div class="chord-details">
+            <div class="detail-item">
+              <span class="lbl">Notes :</span>
+              <span class="val" id="chordNotes">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="lbl">Degré :</span>
+              <span class="val highlight-deg" id="chordDegree">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="lbl">Sensation :</span>
+              <span class="val desc-val" id="chordTension">Joue 3 pads ensemble pour analyser</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte Accords qui fonctionnent -->
+        <div class="harmony-card next-chords-card">
+          <div class="card-header">
+            <span class="badge badge-accent">Accords qui fonctionnent ensuite</span>
+            <span class="help-hint">Survole pour voir la forme sur les pads</span>
+          </div>
+          <div class="suggestions-list" id="suggestionsList">
+            <div class="placeholder-msg">Joue un accord sur le Push pour voir les suites recommandées.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Zone Inférieure : Pédagogie & Théorie Musicale -->
+      <section class="pedagogy-section">
+        <div class="pedagogy-tabs">
+          <button class="tab-btn active" data-tab="defi">Défi & Pratique au Jeu</button>
+          <button class="tab-btn" data-tab="formes">Formes d'Accords (Shapes)</button>
+          <button class="tab-btn" data-tab="gammes">Théorie des Gammes</button>
+        </div>
+
+        <div class="tab-content" id="tabContent"></div>
+      </section>
+    </div>
+
+    <!-- Zone Centrale 2 : MÉLODIE -->
+    <div id="melodiePanel" class="pillar-panel hidden">
+      <section class="harmony-section">
+        <div class="harmony-card current-chord-card">
+          <div class="card-header">
+            <span class="badge">Note &amp; Degré en direct</span>
+            <span class="inversion-tag" id="meloIntervalTag">—</span>
+          </div>
+          <div class="chord-main">
+            <div class="chord-symbol" id="meloNoteSymbol">Attente de note...</div>
+            <div class="chord-fullname" id="meloDegreeName">Joue note par note sur Push 3</div>
+          </div>
+          <div class="chord-details">
+            <div class="detail-item">
+              <span class="lbl">Phrase :</span>
+              <span class="val" id="meloPhraseTrail">—</span>
+            </div>
+            <div class="detail-item">
+              <span class="lbl">Repère :</span>
+              <span class="val desc-val" id="meloHintText">En 4ths, +1 ligne vers le haut = quarte juste (+5 demi-tons).</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="harmony-card next-chords-card">
+          <div class="card-header">
+            <span class="badge badge-accent">Motifs &amp; Phrasé Push 3</span>
+            <button id="meloClearTrailBtn" class="calib-btn" style="padding:2px 7px;font-size:10px">Effacer phrase</button>
+          </div>
+          <div class="melo-motifs-grid" id="meloMotifsGrid"></div>
+          <div class="melo-degrees-bar" id="meloDegreesBar"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Zone Centrale 2 : RYTHMIQUE -->
+    <div id="rythmePanel" class="pillar-panel hidden">
+      <section class="harmony-section">
+        <div class="harmony-card current-chord-card">
+          <div class="card-header">
+            <span class="badge">Frappe &amp; Groove Live</span>
+            <span class="inversion-tag" id="rythTempoBadge">120 BPM</span>
+          </div>
+          <div class="chord-main">
+            <div class="chord-symbol" id="rythLastHit">Prêt · Pads Drum</div>
+            <div class="chord-fullname" id="rythLastSub">36 Kick · 37 Snare · 38 Perc · 44 Hat · 45 Open</div>
+          </div>
+          <div class="vel-meter-wrap">
+            <span class="lbl">Vélocité</span>
+            <div class="vel-meter-track"><div class="vel-meter-fill" id="rythVelFill"></div></div>
+            <span class="val" id="rythVelVal">0</span>
+          </div>
+          <div class="ryth-controls-row">
+            <button id="rythPlayBtn" class="calib-btn" style="border-color:var(--push-green);color:var(--push-green)">▶ Métronome / Groove</button>
+            <button id="rythKitSoundBtn" class="calib-btn active">Kit Synthé : ON</button>
+            <span class="ryth-hits-stat" id="rythHitsStat">0 frappes</span>
+          </div>
+        </div>
+
+        <div class="harmony-card next-chords-card">
+          <div class="card-header">
+            <span class="badge badge-accent">Pattern 16 pas (Finger Drumming)</span>
+            <select id="rythPatternSel" class="ryth-select">
+              <option value="boombap">Boom Bap (90 BPM)</option>
+              <option value="house">House 4/4 (122 BPM)</option>
+              <option value="trap">Trap Half-Time (140 BPM)</option>
+              <option value="break">Breakbeat (128 BPM)</option>
+              <option value="afro">Afro / Dem Bow (105 BPM)</option>
+            </select>
+          </div>
+          <div class="ryth-step-grid" id="rythStepGrid"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="push3_companion.js?v=e28adff10"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joker — Mode Flow, Jeu &amp; Non-Jugement (Live 12)</title>
+  <link rel="stylesheet" href="joker.css">
+</head>
+<body>
+  <div class="joker-app">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="led" id="liveLed" title="Connexion Live 12 (SSE :4849)"></span>
+        <h1>JOKER <span class="sub">Flow · Non-Jugement · Jeu · <strong>SSE :4849</strong> (Joker ↔ Fenêtre Joker)</span></h1>
+      </div>
+      <div class="mode-bar" id="modeBar" role="tablist" aria-label="Mode étanche">
+        <button class="mode-pill active" data-mode="explorer" title="Jeu pur, 20-30 min, zéro mix, zéro jugement">Explorer</button>
+        <button class="mode-pill" data-mode="construire" title="Matin, 60-90 min, 1 idée → structure (règle des 20 min)">Construire</button>
+        <button class="mode-pill" data-mode="finir" title="Oreille fraîche, 45-60 min, 1 morceau, zéro sound design">Finir</button>
+        <button class="mode-pill" data-mode="ranger" title="Énergie basse, 20-45 min, tags, tri _inbox, backup">Ranger</button>
+      </div>
+    </header>
+
+    <div class="rule-banner" id="ruleBanner">
+      <strong>EXPLORER</strong> — Générer sans juger : pas d'arrangement, pas de mixage, aucun enjeu de résultat.
+    </div>
+
+    <nav class="main-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="joker">Tirer un Joker</button>
+      <button class="tab-btn" data-tab="rituels">Rituels (Avant / Corps / Après)</button>
+      <button class="tab-btn" data-tab="deblocage">Anti-Page Blanche</button>
+      <button class="tab-btn" data-tab="boussole">Boussole &amp; 9 Fiches</button>
+    </nav>
+
+    <!-- ONGLET 1 : TIRER UN JOKER + CHRONOS -->
+    <section class="panel" id="panel-joker">
+      <div class="filter-row">
+        <button class="chip active" data-cat="all">Toutes les piles</button>
+        <button class="chip" data-cat="declencheur">Déclencheurs (5)</button>
+        <button class="chip" data-cat="desantis">DeSantis (10)</button>
+        <button class="chip" data-cat="mental">Non-Jugement</button>
+        <button class="chip" data-cat="peda">Jeu &amp; Pédago</button>
+        <button class="chip" data-cat="corps">Corps</button>
+      </div>
+
+      <article class="joker-card" id="jokerCard">
+        <div class="card-badge" id="cardBadge">ANTI-PAGE BLANCHE · A</div>
+        <h2 class="card-title" id="cardTitle">Sprint 20 min (3 pistes max)</h2>
+        <p class="card-body" id="cardBody">1 Kick, 1 Basse, 1 Élément Mélodique ou Vocal. Interdiction formelle de mixer, d'égaliser ou de chercher des plugins. À la sonnerie : boucle 8 mesures sauvée dans micro-idees/.</p>
+        <div class="card-actions">
+          <button class="btn-primary" id="btnDraw">Tirer une autre carte</button>
+          <button class="btn-ghost" id="btnSprint">Sprint 20 min</button>
+          <button class="btn-ghost" id="btnBreath">Respiration 4-6</button>
+        </div>
+      </article>
+
+      <!-- Respiration 4-6 animée (visible quand active) -->
+      <div class="breath-box hidden" id="breathBox">
+        <div class="breath-orb" id="breathOrb"></div>
+        <div class="breath-text">
+          <div class="breath-phase" id="breathPhase">Inspire par le nez (4 s)</div>
+          <div class="breath-sub" id="breathSub">Contre l'apnée de l'écran · cohérence cardiaque 4-6</div>
+        </div>
+        <button class="btn-ghost" id="btnBreathStop">■ Arrêter</button>
+      </div>
+
+      <!-- Barre Chrono Session & Sprint -->
+      <div class="timers-bar">
+        <div class="timer-item" id="sprintBox">
+          <span class="t-lbl">Sprint 20'</span>
+          <strong class="t-val" id="sprintVal">20:00</strong>
+        </div>
+        <div class="timer-item" id="sessionBox">
+          <span class="t-lbl">Session (break à 45')</span>
+          <strong class="t-val" id="sessionVal">00:00</strong>
+          <button class="btn-mini" id="btnResetSession" title="Remettre le chrono de session à zéro après un break">↺</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONGLET 2 : RITUELS -->
+    <section class="panel hidden" id="panel-rituels">
+      <div class="intention-box">
+        <label for="intentionInput">Intention du jour (1 phrase — à copier en commentaire Master dans Live)</label>
+        <div class="intention-row">
+          <input type="text" id="intentionInput" placeholder="Ex : je joue 20 min sans juger / je finis le break…">
+          <button class="btn-ghost" id="btnResetChecks" title="Décocher toutes les cases pour une nouvelle session">↺ Nouvelle session</button>
+        </div>
+      </div>
+      <div id="rituelsList" class="stack"></div>
+    </section>
+
+    <!-- ONGLET 3 : DÉBLOCAGE / ANTI-PAGE BLANCHE -->
+    <section class="panel hidden" id="panel-deblocage">
+      <p class="quote">« On ne lutte pas contre le vide avec de la volonté, mais avec une contrainte formelle. »</p>
+      <div id="deblocageList" class="stack"></div>
+    </section>
+
+    <!-- ONGLET 4 : BOUSSOLE FLOW & 9 FICHES -->
+    <section class="panel hidden" id="panel-boussole">
+      <div id="boussoleContent" class="stack"></div>
+    </section>
+  </div>
+
+  <script src="joker.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Licence artn0art — Max for Live Device
+======================================
+Usage personnel et projets musicaux (studio, scène, enseignement) autorisé.
+Merci de ne pas redistribuer ni revendre les fichiers (.amxd, .js, .html) tels quels.
+
+— artn0art · https://artn0art.com/boutique/patchs-max/

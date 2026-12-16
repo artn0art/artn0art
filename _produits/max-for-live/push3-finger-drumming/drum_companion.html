@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Push 3 — Finger Drumming Companion</title>
+  <style>
+/* Tokens Prod2Perf Obsidienne (autonome M4L) */
+:root {
+  --bw-1: 1px; --bw-2: 2px;
+  --r-xs: 4px; --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-pill: 999px;
+  --h-xs: 26px; --h-sm: 32px; --h-md: 38px; --h-lg: 44px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --fs-xs: 11px; --fs-sm: 13px; --fs-md: 15px; --fs-lg: 18px;
+  --bg-0: #0c0c0e; --bg-1: #161619; --bg-2: #1f1f24; --bg-3: #26262c; --bg-4: #303038;
+  --bd-subtle: rgba(255,255,255,0.06); --bd-default: #2e2e35; --bd-strong: #42424d;
+  --tx-1: #ececf0; --tx-2: #8b8b96; --tx-3: #83838f; --tx-inv: #09090b;
+  --turq: #5eead4; --amber: #f59e0b; --accent: #38bdf8; --green: #22c55e; --red: #ef4444; --magenta: #ec4899;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -2px; flex-shrink: 0; }
+
+
+    :root { --bg:#0f1116; --card:#161922; --bord:#262b38; --txt:#f0f2f5; --dim:#8f98ab; --ok:#00e082; --org:#ff7020; }
+    * { box-sizing:border-box; margin:0; padding:0; user-select:none; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    body { background:var(--bg); color:var(--txt); padding:12px 16px 24px; display:flex; flex-direction:column; gap:10px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--bord); padding-bottom:8px; }
+    .brand { display:flex; align-items:center; gap:8px; }
+    .led { width:9px; height:9px; border-radius:50%; background:var(--dim); }
+    .led.ok { background:var(--ok); box-shadow:0 0 8px var(--ok); }
+    h1 { font-size:15px; font-weight:800; letter-spacing:.04em; }
+    h1 span { color:var(--org); }
+    .ctrl { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+    .btn { background:var(--card); color:var(--txt); border:1px solid var(--bord); border-radius:7px; padding:5px 10px; font-size:11.5px; font-weight:700; cursor:pointer; text-decoration:none; }
+    .btn:hover { border-color:var(--org); }
+    .btn.primary { background:var(--org); border-color:var(--org); color:#fff; }
+    .btn.active { border-color:var(--ok); color:var(--ok); }
+    .defi { background:rgba(255,112,32,.12); border:1px solid rgba(255,112,32,.4); border-radius:8px; padding:7px 12px; display:flex; align-items:center; gap:8px; font-size:12px; }
+    .defi.hidden { display:none; }
+    .defi .tag { background:var(--org); color:#fff; font-weight:800; padding:1px 6px; border-radius:4px; font-size:10.5px; }
+    .grid { display:grid; grid-template-columns:repeat(8, 1fr); gap:4px; aspect-ratio:1 / 1; max-height:340px; width:100%; max-width:340px; margin:0 auto; }
+    .pad { background:#151820; border:1px solid #222634; border-radius:5px; display:flex; flex-direction:column; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:var(--dim); cursor:pointer; }
+    .pad.quad { background:#1d212c; border-color:#303647; }
+    .pad.lane { color:#fff; border-width:1.5px; }
+    .pad.hit { background:#fff3b0 !important; color:#111 !important; box-shadow:0 0 12px rgba(255,243,176,.8); }
+    .card { background:var(--card); border:1px solid var(--bord); border-radius:10px; padding:10px 14px; display:flex; flex-direction:column; gap:8px; }
+    .row { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+    .vel-track { flex:1; height:8px; background:#101218; border-radius:4px; overflow:hidden; border:1px solid var(--bord); }
+    .vel-fill { width:0%; height:100%; background:linear-gradient(90deg,#00e082,#fbbf24,#f87171); transition:width .07s; }
+    select { background:#101218; color:var(--txt); border:1px solid var(--bord); border-radius:6px; padding:4px 8px; font-size:12px; }
+    .steps { display:flex; flex-direction:column; gap:3px; }
+    .lane-row { display:grid; grid-template-columns:46px repeat(16, 1fr); gap:2px; align-items:center; }
+    .lane-lbl { font-size:10.5px; font-weight:700; }
+    .cell { height:15px; border-radius:3px; background:#1b1e28; border:1px solid #252a38; }
+    .cell.beat { border-left-color:#4b536b; }
+    .cell.head { outline:1.5px solid #fff; transform:scale(1.08); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="led" id="led"></span>
+      <h1>PUSH 3 <span>FINGER DRUMMING</span></h1>
+    </div>
+    <div class="ctrl">
+      <span id="bpmBadge" class="btn">120 BPM</span>
+      <button id="btnDefi" class="btn primary">Défi Flow</button>
+    </div>
+  </header>
+
+  <div id="defiBox" class="defi hidden">
+    <span class="tag" id="defiMin">10 min</span>
+    <strong id="defiTitle"></strong>
+    <span id="defiTip" style="color:var(--dim)"></span>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="card">
+    <div class="row">
+      <strong id="lastHit" style="font-size:15px">Prêt · Frappe les pads Drum</strong>
+      <span id="hitsStat" style="font-size:12px;color:var(--dim)">0 frappes</span>
+    </div>
+    <div class="row">
+      <span style="font-size:11px;color:var(--dim)">Vélocité</span>
+      <div class="vel-track"><div class="vel-fill" id="velFill"></div></div>
+      <span id="velVal" style="font-size:12px;min-width:26px;text-align:right">0</span>
+    </div>
+    <div class="row">
+      <button id="btnPlay" class="btn">▶ Groove</button>
+      <button id="btnSound" class="btn active">Kit Synthé : ON</button>
+      <select id="patSel">
+        <option value="boombap">Boom Bap (90)</option>
+        <option value="house">House 4/4 (122)</option>
+        <option value="trap">Trap (140)</option>
+        <option value="break">Breakbeat (128)</option>
+        <option value="dnb">DnB 2-Step (172)</option>
+        <option value="afro">Afro / Dem Bow (105)</option>
+      </select>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+
+  <script>
+    const LANES = [
+      { id:'k', name:'Kick',  short:'KICK', note:36, color:'#f87171', bg:'rgba(248,113,113,.32)' },
+      { id:'s', name:'Snare', short:'SNR',  note:37, color:'#fbbf24', bg:'rgba(251,191,36,.32)' },
+      { id:'p', name:'Perc',  short:'PERC', note:38, color:'#4ade80', bg:'rgba(74,222,128,.30)' },
+      { id:'h', name:'Hat',   short:'HAT',  note:44, color:'#60a5fa', bg:'rgba(96,165,250,.32)' },
+      { id:'o', name:'Open',  short:'OPEN', note:45, color:'#a78bfa', bg:'rgba(167,139,250,.32)' }
+    ];
+    const BY_NOTE = Object.fromEntries(LANES.map(l => [l.note, l]));
+    const PATS = {
+      boombap:{ bpm:90,  k:[0,7,10],    s:[4,12],    h:[0,2,4,6,8,10,12,14], o:[14],    p:[] },
+      house:  { bpm:122, k:[0,4,8,12],  s:[4,12],    h:[2,6,10,14],          o:[2,10],  p:[7,15] },
+      trap:   { bpm:140, k:[0,6,10],    s:[8],       h:[0,1,2,4,6,8,9,10,12,14,15], o:[14], p:[3,11] },
+      break:  { bpm:128, k:[0,10],      s:[4,12,15], h:[0,2,4,6,8,10,12,14], o:[6],     p:[9] },
+      dnb:    { bpm:172, k:[0,10],      s:[4,12],    h:[0,2,4,6,8,10,12,14], o:[14],    p:[7,9] },
+      afro:   { bpm:105, k:[0,4,8,12],  s:[3,6,11,14], h:[0,2,4,6,8,10,12,14], o:[],    p:[2,10] }
+    };
+    let bpm = 120, hits = 0, kitOn = true, playing = false, step = -1, timer = null, liveOk = false, actx = null;
+
+    function playDrum(id, vel=95) {
+      if (!kitOn) return;
+      if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume().catch(()=>{});
+      const now = actx.currentTime, gVal = Math.max(.12, Math.min(1, vel/127)) * .45;
+      if (id === 'k') {
+        const o = actx.createOscillator(), g = actx.createGain();
+        o.frequency.setValueAtTime(145, now); o.frequency.exponentialRampToValueAtTime(42, now + .11);
+        g.gain.setValueAtTime(gVal, now); g.gain.exponentialRampToValueAtTime(.001, now + .22);
+        o.connect(g).connect(actx.destination); o.start(now); o.stop(now + .23);
+      } else {
+        const dur = id === 'o' ? .22 : (id === 's' ? .14 : .05);
+        const buf = actx.createBuffer(1, Math.floor(actx.sampleRate * dur), actx.sampleRate);
+        const d = buf.getChannelData(0); for (let i=0;i<d.length;i++) d[i] = Math.random()*2-1;
+        const src = actx.createBufferSource(); src.buffer = buf;
+        const f = actx.createBiquadFilter(); f.type = id==='s'?'bandpass':'highpass'; f.frequency.value = id==='s'?1800:7500;
+        const g = actx.createGain(); g.gain.setValueAtTime(gVal*(id==='s'?.9:.55), now); g.gain.exponentialRampToValueAtTime(.001, now+dur);
+        src.connect(f).connect(g).connect(actx.destination); src.start(now);
+      }
+    }
+
+    function renderGrid() {
+      const box = document.getElementById('grid'); box.innerHTML = '';
+      for (let r=7;r>=0;r--) for (let c=0;c<8;c++) {
+        const p = 36 + r*8 + c, lane = BY_NOTE[p], el = document.createElement('div');
+        el.className = 'pad' + (lane ? ' lane' : (r<4&&c<4 ? ' quad' : ''));
+        el.dataset.p = p;
+        if (lane) { el.style.background = lane.bg; el.style.borderColor = lane.color; }
+        el.innerHTML = `<span>${lane ? lane.short : p}</span>`;
+        el.onmousedown = () => onHit(p, 110, true);
+        el.onmouseup = () => el.classList.remove('hit');
+        el.onmouseleave = () => el.classList.remove('hit');
+        box.appendChild(el);
+      }
+    }
+
+    function onHit(pitch, vel, fromClick=false) {
+      const lane = BY_NOTE[pitch];
+      hits++;
+      document.getElementById('lastHit').textContent = (lane ? lane.name : 'Pad') + ' (' + pitch + ')';
+      document.getElementById('hitsStat').textContent = hits + ' frappes';
+      document.getElementById('velFill').style.width = Math.round(vel/127*100) + '%';
+      document.getElementById('velVal').textContent = vel;
+      const el = document.querySelector(`.pad[data-p="${pitch}"]`);
+      if (el) { el.classList.add('hit'); if (!fromClick) setTimeout(() => el.classList.remove('hit'), 140); }
+      if (fromClick || !liveOk) playDrum(lane ? lane.id : 'p', vel);
+    }
+
+    function renderSteps() {
+      const pat = PATS[document.getElementById('patSel').value] || PATS.boombap;
+      document.getElementById('steps').innerHTML = LANES.map(l => {
+        const arr = pat[l.id] || [];
+        return `<div class="lane-row"><span class="lane-lbl" style="color:${l.color}">${l.name}</span>` +
+          Array.from({length:16}, (_,s) => `<div class="cell${s%4===0?' beat':''}" data-s="${s}" style="${arr.includes(s)?'background:'+l.color:''}"></div>`).join('') +
+        `</div>`;
+      }).join('');
+    }
+
+    function togglePlay() {
+      if (playing) { clearInterval(timer); playing=false; step=-1; document.getElementById('btnPlay').textContent='▶ Groove'; document.querySelectorAll('.cell.head').forEach(c=>c.classList.remove('head')); return; }
+      playing = true; step = -1; document.getElementById('btnPlay').textContent = '■ Stop';
+      const ms = (60 / Math.max(40, Math.min(240, bpm)) / 4) * 1000;
+      const tick = () => {
+        step = (step + 1) % 16;
+        document.querySelectorAll('.cell.head').forEach(c => c.classList.remove('head'));
+        document.querySelectorAll(`.cell[data-s="${step}"]`).forEach(c => c.classList.add('head'));
+        const pat = PATS[document.getElementById('patSel').value] || PATS.boombap;
+        LANES.forEach(l => { if ((pat[l.id]||[]).includes(step)) playDrum(l.id, 86); });
+      };
+      tick(); timer = setInterval(tick, ms);
+    }
+
+    function showDefi(ch) {
+      if (!ch || !ch.title) return;
+      document.getElementById('defiBox').classList.remove('hidden');
+      document.getElementById('defiMin').textContent = (ch.min || 10) + ' min';
+      document.getElementById('defiTitle').textContent = ch.title;
+      document.getElementById('defiTip').textContent = ch.tip || '';
+    }
+
+    document.getElementById('btnPlay').onclick = togglePlay;
+    document.getElementById('btnSound').onclick = (e) => { kitOn=!kitOn; e.target.textContent=kitOn?'Kit Synthé : ON':'Kit Synthé : OFF'; e.target.classList.toggle('active', kitOn); };
+    document.getElementById('patSel').onchange = () => {
+      if (!liveOk) { bpm = PATS[document.getElementById('patSel').value].bpm; document.getElementById('bpmBadge').textContent = bpm + ' BPM'; }
+      renderSteps(); if (playing) { togglePlay(); togglePlay(); }
+    };
+    document.getElementById('btnDefi').onclick = () => {
+      fetch('http://127.0.0.1:4850/action', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({cmd:'draw_challenge', val:1}) }).catch(()=>{});
+    };
+
+    try {
+      const sse = new EventSource('http://127.0.0.1:4850/events');
+      sse.addEventListener('sync', e => {
+        liveOk = true; document.getElementById('led').classList.add('ok');
+        const d = JSON.parse(e.data);
+        if (d.tempo) { bpm = d.tempo; document.getElementById('bpmBadge').textContent = bpm + ' BPM'; }
+        if (d.challenge) showDefi(d.challenge);
+      });
+      sse.addEventListener('note_on', e => { const d = JSON.parse(e.data); onHit(d.pitch, d.vel, false); });
+      sse.addEventListener('challenge', e => showDefi(JSON.parse(e.data)));
+      sse.onerror = () => { liveOk = false; document.getElementById('led').classList.remove('ok'); };
+    } catch (e) { console.warn('[Drum]', e); }
+
+    renderGrid(); renderSteps();
+  </script>
+</body>
+</html>
