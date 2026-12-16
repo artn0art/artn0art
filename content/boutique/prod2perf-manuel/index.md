@@ -59,25 +59,44 @@ aliases:
   }
   .p2m-btn--primary { background: #5eead4; color: #091314 !important; }
   .p2m-btn--ghost { background: rgba(255,255,255,0.08); color: #f8fafc !important; border: 1px solid rgba(255,255,255,0.2); }
-  .p2m-legend {
+  .p2m-shortcuts {
+    position: sticky;
+    top: 10px;
+    z-index: 30;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px;
-    margin: 14px 0 6px;
-    font-size: 0.8rem;
+    gap: 7px;
+    padding: 10px 12px;
+    margin: 14px 0 22px;
+    border-radius: 12px;
+    background: rgba(13, 17, 23, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    font-size: 0.82rem;
   }
   .p2m-pill {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 4px 10px;
+    padding: 5px 11px;
     border-radius: 999px;
-    background: rgba(15, 23, 42, 0.06);
-    border: 1px solid rgba(15, 23, 42, 0.14);
-    font-weight: 600;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #f1f5f9 !important;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: transform .12s ease, background .12s ease;
   }
-  .p2m-dot { width: 9px; height: 9px; border-radius: 999px; display: inline-block; }
+  .p2m-pill:hover {
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-1px);
+  }
+  .p2m-dot { width: 8px; height: 8px; border-radius: 999px; display: inline-block; flex-shrink: 0; }
+  html { scroll-behavior: smooth; }
+  #produit-prod2perf-manuel a[id] { scroll-margin-top: 84px; }
 
   /* Bandeaux titres H2 centrés — esthétique cockpit Prod2Perf */
   #produit-prod2perf-manuel .boutique-body h2 {
@@ -151,16 +170,18 @@ aliases:
   </div>
 </div>
 
-<div class="p2m-legend" aria-label="Code couleur des thématiques">
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#5eead4"></span>Découverte</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#38bdf8"></span>Installation</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#818cf8"></span>Transport &amp; Rail</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#34d399"></span>Clips · Arrange · Mixer</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#f59e0b"></span>Device · Browser · Keys</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#fb7185"></span>Studio · Scène · Perf</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#a78bfa"></span>Préférences &amp; Aide</span>
-  <span class="p2m-pill"><span class="p2m-dot" style="background:#d4a853"></span>Dépannage &amp; Licence</span>
-</div>
+<nav class="p2m-shortcuts" aria-label="Raccourcis chapitres importants">
+  <a class="p2m-pill" href="#demarrer"><span class="p2m-dot" style="background:#38bdf8"></span>Démarrer</a>
+  <a class="p2m-pill" href="#gestes"><span class="p2m-dot" style="background:#5eead4"></span>4 gestes</a>
+  <a class="p2m-pill" href="#barre"><span class="p2m-dot" style="background:#818cf8"></span>Barre &amp; Rail</a>
+  <a class="p2m-pill" href="#clips"><span class="p2m-dot" style="background:#34d399"></span>Clips</a>
+  <a class="p2m-pill" href="#mixer"><span class="p2m-dot" style="background:#34d399"></span>Mixer</a>
+  <a class="p2m-pill" href="#device"><span class="p2m-dot" style="background:#f59e0b"></span>Device &amp; Keys</a>
+  <a class="p2m-pill" href="#perf"><span class="p2m-dot" style="background:#fb7185"></span>Mode ⚡ Perf</a>
+  <a class="p2m-pill" href="#preferences"><span class="p2m-dot" style="background:#a78bfa"></span>Préférences</a>
+  <a class="p2m-pill" href="#depannage"><span class="p2m-dot" style="background:#d4a853"></span>Dépannage</a>
+  <a class="p2m-pill" href="#the-top" title="Retour en haut">↑ Haut</a>
+</nav>
 
 ![L'écran de Prod2Perf sur iPad : la barre du haut, le module Clips au centre, le rail des modules à droite](/images/prod2perf-manuel/clips.png)
 
