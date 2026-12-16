@@ -1,0 +1,11 @@
+# Extraits audio Tellurack (15 secondes max)
+
+Dépose ici tes 3 extraits MP3 pour activer automatiquement les 3 mini lecteurs sur https://artn0art.com/boutique/tellurack/ :
+
+- monstrueux.mp3  (Preset 1 : Tellurack Monstrueux — 808 / Body lourd)
+- mystique.mp3    (Preset 2 : Tellurack Mystique — Reese / Character)
+- mythique.mp3    (Preset 3 : Tellurack Mythique — UK Bass / Air)
+
+Astuce conversion depuis un export WAV d'Ableton Live (coupe à 15 s + fondu de sortie 0,5 s + MP3 192 kbps) :
+
+  ffmpeg -i export.wav -t 15 -af "afade=t=out:st=14.5:d=0.5" -b:a 192k monstrueux.mp3
