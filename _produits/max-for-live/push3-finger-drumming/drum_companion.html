@@ -79,7 +79,7 @@ svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; strok
   <div class="card">
     <div class="row">
       <strong id="lastHit" style="font-size:15px">Prêt · Frappe les pads Drum</strong>
-      <span id="hitsStat" style="font-size:12px;color:var(--dim)">0 frappes</span>
+      <span id="hitsStat" style="font-size:12px;color:var(--dim)">0 frappe</span>
     </div>
     <div class="row">
       <span style="font-size:11px;color:var(--dim)">Vélocité</span>
@@ -160,7 +160,7 @@ svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; strok
       const lane = BY_NOTE[pitch];
       hits++;
       document.getElementById('lastHit').textContent = (lane ? lane.name : 'Pad') + ' (' + pitch + ')';
-      document.getElementById('hitsStat').textContent = hits + ' frappes';
+      document.getElementById('hitsStat').textContent = hits + (hits > 1 ? ' frappes' : ' frappe');
       document.getElementById('velFill').style.width = Math.round(vel/127*100) + '%';
       document.getElementById('velVal').textContent = vel;
       const el = document.querySelector(`.pad[data-p="${pitch}"]`);

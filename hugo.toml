@@ -45,6 +45,10 @@ disabled = true
     name = "Confidentialité"
     pageRef = "confidentialite"
     weight = 20
+  [[menu.footer]]
+    name = "CGV"
+    pageRef = "cgv"
+    weight = 30
 
 # Blowfish params
 [params]

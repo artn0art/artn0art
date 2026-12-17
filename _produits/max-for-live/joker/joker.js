@@ -348,26 +348,7 @@ $("boussoleContent").innerHTML = `
 </tbody>
 </table>
 </details>
-<details class="box">
-<summary><span>Lire les 9 fiches sources (1_apprendre/methode/)</span><span>▸</span></summary>
-<div class="filter-row" id="docChips" style="margin-bottom:8px">
-${docsList.map(f => `<button class="chip doc-chip" data-doc="${f}">${f.replace(".md", "")}</button>`).join("")}
-</div>
-<pre class="doc-pre" id="docViewer">Clique sur une fiche ci-dessus pour la lire en direct depuis ~/Music/Ableton/1_apprendre/methode/.</pre>
-</details>
 `;
-document.querySelectorAll(".doc-chip").forEach(btn => {
-btn.addEventListener("click", () => {
-document.querySelectorAll(".doc-chip").forEach(b => b.classList.remove("active"));
-btn.classList.add("active");
-const name = btn.dataset.doc;
-$("docViewer").textContent = "Chargement…";
-fetch(`${API}/doc/${encodeURIComponent(name)}`)
-.then(r => r.json())
-.then(d => { $("docViewer").textContent = d.ok ? d.content : ("Erreur : " + d.error); })
-.catch(() => { $("docViewer").textContent = "Ouvre le module Joker dans Ableton Live (serveur :4849) pour lire les fiches .md en direct."; });
-});
-});
 }
 document.addEventListener("DOMContentLoaded", () => {
 document.querySelectorAll(".mode-pill").forEach(btn => {

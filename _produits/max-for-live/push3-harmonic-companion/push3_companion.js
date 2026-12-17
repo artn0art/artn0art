@@ -442,6 +442,12 @@ state.rowStride = stride;
 state.currentLayout = stride.toString();
 try { localStorage.setItem("push3_row_stride_v2", stride.toString()); } catch (e) { console.warn('[Push3]', e); }
 updateLayoutPills();
+const meloHint = document.getElementById("meloHintText");
+if (meloHint && state.activeMotifIdx < 0) {
+  if (stride === 5) meloHint.textContent = "En 4ths, +1 ligne vers le haut = quarte juste (+5 demi-tons).";
+  else if (stride <= 4) meloHint.textContent = `En 3rds, +1 ligne vers le haut = tierce (+${stride} demi-tons).`;
+  else meloHint.textContent = `Layout +${stride} demi-tons par ligne vers le haut.`;
+}
 const layoutLabel = formatLayoutLabel(stride);
 const scaleFr = SCALE_DEFINITIONS[state.scaleName]?.fr || state.scaleName;
 const s = document.getElementById("statusLine");
