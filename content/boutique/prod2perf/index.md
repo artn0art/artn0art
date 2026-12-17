@@ -8,7 +8,7 @@ weight: 10
 icon: "🎛️"
 image: "/images/prod2perf-ipad.png"
 price: "Dès 9 € (Early Bird · au lieu de 15 €)"
-status: "Accès anticipé · V1.0.5"
+status: "Accès anticipé · V1.0.6"
 gumroad: "https://artn0art.gumroad.com/l/prod2perf"
 aliases:
   - /prod2perf/
@@ -349,6 +349,88 @@ aliases:
     font-weight: 800;
     text-decoration: none !important;
   }
+  .p2l-feedback {
+    background: linear-gradient(145deg, #0d1117 0%, #111b22 100%);
+    color: #f1f5f9;
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    border-radius: 16px;
+    padding: 22px 22px 20px;
+    margin: 24px 0 28px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+  }
+  .p2l-feedback h3 {
+    margin: 0 0 6px !important;
+    color: #ffffff !important;
+    font-size: 1.18rem;
+  }
+  .p2l-feedback-lead {
+    margin: 0 0 16px;
+    color: #cbd5e1;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+  .p2l-fb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .p2l-fb-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .p2l-fb-field label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .p2l-fb-field select,
+  .p2l-fb-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: #070b10;
+    color: #f8fafc;
+    font: inherit;
+    font-size: 0.92rem;
+    padding: 9px 11px;
+  }
+  .p2l-fb-field textarea {
+    min-height: 92px;
+    resize: vertical;
+  }
+  .p2l-fb-field select:focus,
+  .p2l-fb-field textarea:focus {
+    outline: none;
+    border-color: #5eead4;
+  }
+  .p2l-fb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-top: 12px;
+  }
+  .p2l-fb-btn {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .p2l-fb-note {
+    margin: 10px 0 0;
+    font-size: 0.8rem;
+    color: #94a3b8;
+  }
+  .p2l-fb-status {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #5eead4;
+    min-height: 1.2em;
+  }
   .p2l-videos-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
@@ -439,7 +521,7 @@ aliases:
 </style>
 
 <div class="p2l-hero">
-  <span class="p2l-badge">Accès anticipé · V1.0.5</span>
+  <span class="p2l-badge">Accès anticipé · V1.0.6</span>
   <h2>Pilote Ableton Live au doigt<br><span class="p2l-h2-sub">de la production à la scène.</span></h2>
   <p>
     Console tactile 100 % locale pour Ableton Live 12 et Live 13 (bêta) sur iPad, iPhone et Mac.<br>Mac requis · Installateur non signé · Clé envoyée manuellement par e-mail après achat.
@@ -636,7 +718,7 @@ aliases:
 <div class="p2l-steps">
   <div class="p2l-step">
     <strong>1. Installe Prod2Perf sur ton Mac</strong>
-    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.5-Installer.pkg?v=d58801c5" download><code>Prod2Perf-v1.0.5-Installer.pkg</code></a>. Cet installateur non signé installe l’app, la surface de contrôle et le pont local. Ouvre Prod2Perf dans Applications. Le menu <strong>Options</strong> permet de choisir ta bibliothèque Live, de réparer le pont et de copier le diagnostic. Si Live était ouvert, redémarre-le après installation.</p>
+    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.6-Installer.pkg?v=37272f22" download><code>Prod2Perf-v1.0.6-Installer.pkg</code></a>. Cet installateur non signé installe l’app, la surface de contrôle et le pont local. Ouvre Prod2Perf dans Applications. Le menu <strong>Options</strong> permet de choisir ta bibliothèque Live, de réparer le pont et de copier le diagnostic. Si Live était ouvert, redémarre-le après installation.</p>
   </div>
   <div class="p2l-step">
     <strong>2. Active la surface dans Ableton Live</strong>
@@ -644,7 +726,8 @@ aliases:
   </div>
   <div class="p2l-step">
     <strong>3. Active la licence sur le Mac et connecte ta tablette</strong>
-    <p>Sur le Mac, ouvre Prod2Perf et colle ta clé <code>P2P1-…</code> dans Préférences. Connecte ensuite ton écran au même Wi-Fi et scanne le QR code du Mac. L’activation fonctionne hors ligne. Garde le QR code privé.</p>
+    <p>Sur le Mac, ouvre Prod2Perf et colle ta clé <code>P2P1-…</code> ou importe ton fichier .txt dans Préférences. Clique sur <strong>Activer ma licence</strong> puis choisis <strong>Connexion → Afficher PIN et QR · 30 s</strong>. Scanne le QR depuis la tablette sur le même réseau. Pour invalider un ancien lien, régénère le PIN puis reconnecte les tablettes. L’activation fonctionne hors ligne. Garde le QR code privé.</p>
+    <p>Pour suivre la leçon dans Live, choisis <strong>Options → Afficher la leçon Live</strong> dans l’application Mac. Enregistre ton Set avant d’ouvrir la copie sélectionnée dans le Finder. Six pages sont disponibles en français et en anglais.</p>
   </div>
 </div>
 
@@ -657,7 +740,7 @@ aliases:
   </details>
   <details>
     <summary>Que faire si macOS bloque l’installation ?</summary>
-    <p>Le paquet V1.0.5 est non signé et non notarisé. Télécharge-le ici ou depuis ton achat Gumroad. Après une tentative d’ouverture, si tu as vérifié la provenance du fichier, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour « Ouvrir quand même » dans Réglages Système → Confidentialité et sécurité. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
+    <p>Le paquet V1.0.6 est non signé et non notarisé. Télécharge-le ici ou depuis ton achat Gumroad. Après une tentative d’ouverture, si tu as vérifié la provenance du fichier, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour « Ouvrir quand même » dans Réglages Système → Confidentialité et sécurité. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
   </details>
   <details>
     <summary>Où est ma clé après le paiement ?</summary>
@@ -681,6 +764,116 @@ aliases:
   </details>
 </div>
 
+<section class="p2l-feedback" id="retours-v2" aria-labelledby="p2l-fb-title">
+  <h3 id="p2l-fb-title">💡 Proposer une idée ou un retour pour les prochaines versions</h3>
+  <p class="p2l-feedback-lead">Prod2Perf évolue avec tes besoins sur scène et en studio (V2 : Meld, Move, Live 13, Mode Custom · V3 : Windows / Android). Envoie une suggestion, un besoin de contrôleur ou un retour d’usage en 30 secondes.</p>
+  <form id="p2lFeedbackForm" novalidate>
+    <div class="p2l-fb-grid">
+      <div class="p2l-fb-field">
+        <label for="p2lFbType">Type de retour</label>
+        <select id="p2lFbType">
+          <option value="Idée / fonctionnalité (V2–V3)">✨ Idée / fonctionnalité (V2–V3)</option>
+          <option value="Instrument ou contrôleur souhaité">🎛️ Instrument / contrôleur souhaité</option>
+          <option value="Retour d’usage scène / studio">🎤 Retour d’usage scène / studio</option>
+          <option value="Bug ou friction">🐛 Bug ou friction</option>
+        </select>
+      </div>
+      <div class="p2l-fb-field">
+        <label for="p2lFbLive">Ableton Live</label>
+        <select id="p2lFbLive">
+          <option value="Ableton Live 12">Ableton Live 12</option>
+          <option value="Ableton Live 13 (bêta)">Ableton Live 13 (bêta)</option>
+          <option value="Live 11 ou autre">Live 11 ou autre</option>
+          <option value="Pas encore installé">Pas encore installé</option>
+        </select>
+      </div>
+      <div class="p2l-fb-field">
+        <label for="p2lFbDevice">Écran utilisé</label>
+        <select id="p2lFbDevice">
+          <option value="iPad">iPad</option>
+          <option value="iPhone">iPhone</option>
+          <option value="Android (Wi-Fi)">Android (Wi-Fi)</option>
+          <option value="Navigateur Mac">Navigateur Mac</option>
+          <option value="Plusieurs écrans">Plusieurs écrans</option>
+        </select>
+      </div>
+    </div>
+    <div class="p2l-fb-field">
+      <label for="p2lFbMsg">Ton idée, besoin ou retour</label>
+      <textarea id="p2lFbMsg" placeholder="Ex : j’aimerais un module dédié pour…, en live sur scène il me manque…, j’ai remarqué que…" required></textarea>
+    </div>
+    <div class="p2l-fb-actions">
+      <button type="submit" class="p2l-btn p2l-btn--primary p2l-fb-btn">✉️ Envoyer par email</button>
+      <button type="button" id="p2lFbCopy" class="p2l-btn p2l-btn--ghost p2l-fb-btn">📋 Copier pour webmail</button>
+      <span id="p2lFbStatus" class="p2l-fb-status" role="status" aria-live="polite"></span>
+    </div>
+    <p class="p2l-fb-note">Zéro compte, zéro tracker : le formulaire prépare ton message vers <a href="mailto:artn0art@proton.me" style="color:#5eead4">artn0art@proton.me</a> (ne colle jamais ta clé de licence ni de PIN).</p>
+  </form>
+</section>
+
+<script>
+(function () {
+  var form = document.getElementById('p2lFeedbackForm');
+  var copyBtn = document.getElementById('p2lFbCopy');
+  var statusEl = document.getElementById('p2lFbStatus');
+  if (!form) return;
+
+  function buildPayload() {
+    var type = (document.getElementById('p2lFbType') || {}).value || 'Retour';
+    var live = (document.getElementById('p2lFbLive') || {}).value || '';
+    var dev = (document.getElementById('p2lFbDevice') || {}).value || '';
+    var msg = ((document.getElementById('p2lFbMsg') || {}).value || '').trim();
+    var subject = '[Prod2Perf · Retour] ' + type;
+    var body = [
+      'Type : ' + type,
+      'Ableton Live : ' + live,
+      'Écran : ' + dev,
+      'Page : https://artn0art.com/boutique/prod2perf/',
+      '',
+      'Retour / Idée :',
+      msg || '(à compléter)'
+    ].join('\n');
+    return { subject: subject, body: body, msg: msg };
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var p = buildPayload();
+    if (!p.msg) {
+      statusEl.textContent = 'Écris quelques mots avant d’envoyer.';
+      var ta = document.getElementById('p2lFbMsg');
+      if (ta) ta.focus();
+      return;
+    }
+    var mailto = 'mailto:artn0art@proton.me?subject=' + encodeURIComponent(p.subject) + '&body=' + encodeURIComponent(p.body);
+    window.location.href = mailto;
+    statusEl.textContent = 'Brouillon email prêt vers artn0art@proton.me.';
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var p = buildPayload();
+      if (!p.msg) {
+        statusEl.textContent = 'Écris quelques mots avant de copier.';
+        var ta = document.getElementById('p2lFbMsg');
+        if (ta) ta.focus();
+        return;
+      }
+      var full = 'À : artn0art@proton.me\nObjet : ' + p.subject + '\n\n' + p.body;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(full).then(function () {
+          statusEl.textContent = '✓ Copié ! Colle-le dans un mail vers artn0art@proton.me.';
+        }).catch(function () {
+          statusEl.textContent = 'Copie bloquée par le navigateur — utilise le bouton Envoyer par email.';
+        });
+      } else {
+        statusEl.textContent = 'Utilise le bouton Envoyer par email.';
+      }
+    });
+  }
+})();
+</script>
+
 <div class="p2l-buy-bottom">
   <div>
     <h3>Prêt à passer au tactile ?</h3>
@@ -688,9 +881,9 @@ aliases:
   </div>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — dès 9 € (Gumroad)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.5-Installer.pkg?v=d58801c5" download>⬇ Installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.6-Installer.pkg?v=37272f22" download>⬇ Installeur macOS (.pkg)</a>
     <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-Manuel-v1.0.5.pdf" download>⬇ Manuel PDF</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-Manuel-v1.0.6.pdf" download>⬇ Manuel PDF</a>
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Clé Bêta (90 j)</a>
   </div>
 </div>

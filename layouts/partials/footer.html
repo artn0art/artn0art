@@ -1,3 +1,13 @@
+{{ with site.Menus.footer }}
+<footer style="margin-top:3rem;padding:1.25rem 1rem 2rem;border-top:1px solid rgba(148,163,184,0.2);text-align:center;font-size:0.82rem;opacity:0.78;">
+  <nav aria-label="Liens légaux" style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem 1.25rem;">
+    <span>© {{ now.Year }} artn0art</span>
+    {{ range . }}
+      <a href="{{ .URL }}" style="text-decoration:none;color:inherit;">{{ .Name }}</a>
+    {{ end }}
+  </nav>
+</footer>
+{{ end }}
 {{/* Extend footer — scripts éventuels (zoom image, etc.), conservé pour compat thème */}}
 {{ if templates.Exists "partials/extend-footer.html" }}
   {{ partial "extend-footer.html" . }}

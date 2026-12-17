@@ -1,6 +1,6 @@
 ---
-title: "Manuel d’utilisation — Prod2Perf V1.0.5"
-description: "Guide complet de prise en main de Prod2Perf (V1.0.5) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
+title: "Manuel d’utilisation — Prod2Perf V1.0.6"
+description: "Guide complet de prise en main de Prod2Perf (V1.0.6) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
 date: 2026-12-16
 showBreadcrumbs: true
 hideCTA: true
@@ -9,10 +9,10 @@ aliases:
   - /prod2live/manuel/
 ---
 
-> **Manuel officiel Prod2Perf V1.0.5** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.5-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
+> **Manuel officiel Prod2Perf V1.0.6** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.6-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
 
-> **Fondateur** : **artn0art** · **Version** : **V1.0.5**
-> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.5-Installer.pkg`.
+> **Fondateur** : **artn0art** · **Version** : **V1.0.6**
+> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.6-Installer.pkg`.
 > Un seul manuel pour tout Prod2Perf : les options avancées portent une pastille **`V1`** *(découverte limitée)* / **`V2`** *(illimité)*.
 > Les images ont été prises en direct sur une copie d'essai de Prod2Perf (faux Live, morceau de démonstration), sur iPad et iPhone.
 
@@ -130,20 +130,22 @@ Seules ces configurations sont testées et prises en charge en V1 :
 
 ![Prod2Perf sur plusieurs écrans : iPad et disposition multi-vues](/images/prod2perf-manuel/multi-vues.png)
 
-1. Double-cliquer sur **`Prod2Perf-v1.0.5-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
+1. Double-cliquer sur **`Prod2Perf-v1.0.6-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
    - **Si macOS bloque l’ouverture** (« développeur non identifié ») — *une seule fois* :
      1. Clique sur **OK** (ou **Terminé**).
      2. Ouvre **Réglages Système → Confidentialité et sécurité**, tout en bas, section **Sécurité**.
-     3. Clique sur **« Ouvrir quand même »** à côté de `Prod2Perf-v1.0.5-Installer.pkg`, puis confirme (mot de passe ou Touch ID).
+     3. Clique sur **« Ouvrir quand même »** à côté de `Prod2Perf-v1.0.6-Installer.pkg`, puis confirme (mot de passe ou Touch ID).
      4. *Sur macOS 12 à 14, **clic droit → Ouvrir** sur le `.pkg` marche aussi.*
 2. Dans **Ableton Live** (12 ou 13) : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Perf`**. *(Si Live était déjà ouvert pendant l’installation, quitte-le puis relance-le une fois.)*
-3. Ouvre **Prod2Perf** dans `/Applications` (ou `http://localhost:8899` dans ton navigateur Mac) : l’application affiche l’état du pont, ton adresse réseau et le **code PIN Wi-Fi** (stocké dans `~/.prod2perf/pin.txt`).
-4. Sur ton **iPad / iPhone** (même Wi-Fi ou câble USB-C) : touche le bouton **Connexion** (point vert / icône Wi-Fi ou USB-C en haut à droite sur le Mac), clique sur **QR Code** et scanne-le avec l’appareil photo — ou ouvre `http://<nom-du-mac>.local:8899` (ou l’IP directe `http://192.168.x.x:8899`) et saisis le code PIN à 6 caractères.
+3. Sur le Mac, ouvre **Prod2Perf** dans Applications puis la console dans Safari à l’adresse **http://127.0.0.1:8899**. Dans Préférences, colle ta clé P2P1 complète ou utilise **Choisir mon fichier de licence (.txt)** si tu as reçu un fichier. Clique ensuite sur **Activer ma licence**.
+4. Sur le Mac, ouvre **Connexion** puis **Afficher PIN et QR · 30 s**. Scanne le QR avec ton iPad ou ton iPhone sur le même réseau, ou ouvre l’adresse indiquée et saisis le PIN. Le QR disparaît si la connexion au pont est perdue.
    - *iPad / iPhone* : dans Safari, **Partager → Sur l’écran d’accueil** donne le vrai plein écran, sans barre d’adresse.
 5. Si Prod2Perf affiche **🔑 Activation**, colle ta clé personnelle (`P2P1-…`). L’activation se fait **100 % hors ligne**, une seule fois sur le Mac, et vaut pour tous tes écrans connectés.
 6. Wi-Fi ou câble USB-C : les deux marchent (priorité automatique USB-C au branchement). Si la liaison coupe, l’appli se reconnecte seule et recale les faders sur Live.
 
-Code d’accès Wi-Fi : généré automatiquement au premier lancement dans `~/.prod2perf/pin.txt` (6 caractères majuscules, inclus automatiquement dans le QR Code du panneau Connexion).
+**Leçon guidée dans Live** — Dans l’application Mac Prod2Perf, choisis **Options → Afficher la leçon Live**. Le Finder sélectionne une nouvelle copie de `Prod2Perf Tablette.als` dans Musique/Ableton. Enregistre ton Set en cours avant de l’ouvrir. Garde le dossier `Prod2Perf Tablette Lessons` à côté du Set. La leçon comporte six pages en français ou en anglais. Le Set de démonstration a été préparé à partir de Live 12.4.17.
+
+**Régénérer le PIN** déconnecte les tablettes et invalide les anciens liens. Reconnecte chaque appareil avec le nouveau QR. Le masquage après 30 secondes ne change pas le PIN.
 
 ---
 
