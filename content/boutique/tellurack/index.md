@@ -1,6 +1,6 @@
 ---
 title: Tellurack
-description: "Basses façon Rumble, 100 % Ableton Live 13 — rack multibande + Max for Live."
+description: "Basses façon Rumble, 100 % Ableton Live 12 & 13 — rack multibande + Max for Live + 29 presets."
 date: 2026-12-03
 showBreadcrumbs: true
 hideCTA: true
@@ -17,7 +17,7 @@ gumroad: "https://artn0art.gumroad.com/l/tellurack"
 
 ![Tellurack — EQ multibande 3 bandes (L · M · H) Ableton Live 13 + Max for Live](/images/tellurack-eq.png)
 
-**Tellurack** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese et UK bass avec les instruments natifs Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Perf](/boutique/prod2perf/).)*
+**Tellurack** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese, claviers lourds et UK bass avec les instruments natifs Live 12 & Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Perf](/boutique/prod2perf/).)*
 
 ### Écouter les 3 presets (extraits 15 s)
 
@@ -164,14 +164,16 @@ gumroad: "https://artn0art.gumroad.com/l/tellurack"
 
 ### Tu reçois
 
-- `tellurack.adg` — rack principal  
-- `h-in-multiband.adg` — multibande  
-- `in-multiband-ctrl.amxd` — Max for Live (XY + solos)  
+- `tellurack.adg` + `h-in-multiband.adg` — racks cœur multibande  
+- `in-multiband-ctrl.amxd` (+ ses 2 fichiers `.js`) — contrôleur Max for Live (XY + solos)  
+- **Tellurack Studio 12** (`10` presets Live 12 : `01 Rhodes Minuit` → `10 Pulsar`)  
+- **Tellurack Impact 12** (`6` presets Live 12 Impact : `04 Machoire Impact` → `09 Spirale Impact`)  
+- **Tellurack Studio 13** (`10` presets Live 13 : `01 Rhodes Minuit` → `10 Pulsar`) + les 3 presets `Monstrueux`, `Mystique`, `Mythique`  
 - Guide des 3 gestes (808 · Reese · UK bass)
 
 ### Il te faut
 
-Ableton **Live 13 Suite** (recommandé) + Max for Live.
+Ableton **Live 12 Suite** ou **Live 13 Suite** (avec Max for Live).
 
 ### Prix
 
