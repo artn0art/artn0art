@@ -1,6 +1,6 @@
 ---
-title: "Manuel d’utilisation — Prod2Perf V1.0.6"
-description: "Guide complet de prise en main de Prod2Perf (V1.0.6) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
+title: "Manuel d’utilisation — Prod2Perf V1.0.7"
+description: "Guide complet de prise en main de Prod2Perf (V1.0.7) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
 date: 2026-12-16
 showBreadcrumbs: true
 hideCTA: true
@@ -9,10 +9,10 @@ aliases:
   - /prod2live/manuel/
 ---
 
-> **Manuel officiel Prod2Perf V1.0.6** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.6-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
+> **Manuel officiel Prod2Perf V1.0.7** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.7-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
 
-> **Fondateur** : **artn0art** · **Version** : **V1.0.6**
-> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.6-Installer.pkg`.
+> **Fondateur** : **artn0art** · **Version** : **V1.0.7**
+> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.7-Installer.pkg`.
 > Un seul manuel pour tout Prod2Perf : les options avancées portent une pastille **`V1`** *(découverte limitée)* / **`V2`** *(illimité)*.
 > Les images ont été prises en direct sur une copie d'essai de Prod2Perf (faux Live, morceau de démonstration), sur iPad et iPhone.
 
@@ -130,11 +130,11 @@ Seules ces configurations sont testées et prises en charge en V1 :
 
 ![Prod2Perf sur plusieurs écrans : iPad et disposition multi-vues](/images/prod2perf-manuel/multi-vues.png)
 
-1. Double-cliquer sur **`Prod2Perf-v1.0.6-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
+1. Double-cliquer sur **`Prod2Perf-v1.0.7-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
    - **Si macOS bloque l’ouverture** (« développeur non identifié ») — *une seule fois* :
      1. Clique sur **OK** (ou **Terminé**).
      2. Ouvre **Réglages Système → Confidentialité et sécurité**, tout en bas, section **Sécurité**.
-     3. Clique sur **« Ouvrir quand même »** à côté de `Prod2Perf-v1.0.6-Installer.pkg`, puis confirme (mot de passe ou Touch ID).
+     3. Clique sur **« Ouvrir quand même »** à côté de `Prod2Perf-v1.0.7-Installer.pkg`, puis confirme (mot de passe ou Touch ID).
      4. *Sur macOS 12 à 14, **clic droit → Ouvrir** sur le `.pkg` marche aussi.*
 2. Dans **Ableton Live** (12 ou 13) : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Perf`**. *(Si Live était déjà ouvert pendant l’installation, quitte-le puis relance-le une fois.)*
 3. Sur le Mac, ouvre **Prod2Perf** dans Applications puis la console dans Safari à l’adresse **http://127.0.0.1:8899**. Dans Préférences, colle ta clé P2P1 complète ou utilise **Choisir mon fichier de licence (.txt)** si tu as reçu un fichier. Clique ensuite sur **Activer ma licence**.
