@@ -431,6 +431,87 @@ aliases:
     color: #5eead4;
     min-height: 1.2em;
   }
+  .p2l-try-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 10px 0 14px;
+  }
+  .p2l-try-step {
+    background: rgba(15, 118, 110, 0.08);
+    border: 1px solid rgba(15, 118, 110, 0.24);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+  .p2l-try-step strong {
+    display: block;
+    color: #0f766e;
+    margin-bottom: 2px;
+  }
+  .p2l-cmp-wrap {
+    overflow-x: auto;
+    margin: 12px 0 28px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.14);
+  }
+  .p2l-cmp {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .p2l-cmp th, .p2l-cmp td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+    text-align: left;
+  }
+  .p2l-cmp thead th {
+    background: #0d1117;
+    color: #f8fafc;
+    font-weight: 800;
+  }
+  .p2l-cmp thead th.is-hi {
+    color: #5eead4;
+  }
+  .p2l-cmp td.is-hi {
+    background: rgba(15, 118, 110, 0.08);
+    font-weight: 700;
+  }
+  .p2l-cross-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin: 12px 0 26px;
+  }
+  .p2l-cross-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.04);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    text-decoration: none !important;
+    color: inherit !important;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .p2l-cross-card:hover {
+    border-color: #0f766e;
+    transform: translateY(-1px);
+  }
+  .p2l-cross-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(15, 118, 110, 0.14);
+    color: #0f766e;
+    width: fit-content;
+  }
   .p2l-videos-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
@@ -528,6 +609,8 @@ aliases:
   </p>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Early Bird — dès 9 €</a>
+    <a class="p2l-btn p2l-btn--ghost" href="#demo">🎛️ Essayer la démo (30 s)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/en/">🇬🇧 English</a>
   </div>
 </div>
 
@@ -610,6 +693,12 @@ aliases:
 </script>
 
 ## Essaie Prod2Perf en direct (multipiste 4 pistes) {#demo}
+
+<div class="p2l-try-strip">
+  <div class="p2l-try-step"><strong>1. Lance le son (5 s)</strong>Clique sur <em>🔊 Son</em> puis tape un clip Drums ou Bass.</div>
+  <div class="p2l-try-step"><strong>2. Manipule en live (10 s)</strong>Bascule en <em>⚡ Perf</em>, bouge les faders ou le pavé <em>XY 4 balles</em>.</div>
+  <div class="p2l-try-step"><strong>3. Édite au doigt (15 s)</strong>Ouvre un clip (✎) ou allonge un bloc dans la vue <em>Arrangement</em>.</div>
+</div>
 
 <div class="p2l-demo-wrap">
   <div class="p2l-demo-head">
@@ -762,6 +851,73 @@ aliases:
     <summary>Et la suite (Roadmap V2 &amp; V3) ?</summary>
     <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>Futurs modules issus de la boutique M4L :</strong> une fois mûris individuellement, les 6 devices Max for Live (<a href="/boutique/push3-harmonic-companion/">Push 3 Harmonic</a>, <a href="/boutique/push3-finger-drumming/">Push 3 Finger Drumming</a>, <a href="/boutique/chant-companion/">Chant Companion</a>, <a href="/boutique/smooth-automator-pro/">Smooth Automator Pro</a>, <a href="/boutique/mastering-check/">Mastering Check</a> et <a href="/boutique/joker/">Joker</a>) ont vocation à rejoindre l’écosystème <strong>Prod2Perf</strong>.<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
   </details>
+</div>
+
+## Prod2Perf vs contrôleur matériel & apps tactiles
+
+<div class="p2l-cmp-wrap">
+  <table class="p2l-cmp">
+    <thead>
+      <tr>
+        <th>Critère</th>
+        <th class="is-hi">Prod2Perf (artn0art)</th>
+        <th>Contrôleur matériel</th>
+        <th>Apps iPad classiques</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Prix</strong></td>
+        <td class="is-hi">Dès 9 € (une fois, sans abo)</td>
+        <td>200 € – 1 800 €</td>
+        <td>Abonnement ou 20–50 €</td>
+      </tr>
+      <tr>
+        <td><strong>Écrans &amp; recyclage</strong></td>
+        <td class="is-hi">iPad, iPhone, Mac, Android Wi‑Fi (jusqu’à 5 écrans)</td>
+        <td>1 seul matériel dédié</td>
+        <td>Souvent iOS récent seul</td>
+      </tr>
+      <tr>
+        <td><strong>Scène hors-ligne</strong></td>
+        <td class="is-hi">100 % local (Wi‑Fi / USB‑C, zéro cloud)</td>
+        <td>100 % local (USB)</td>
+        <td>Variable</td>
+      </tr>
+      <tr>
+        <td><strong>Vraie vue Arrangement + Prompteur</strong></td>
+        <td class="is-hi">Oui (timeline tactile + coms scène)</td>
+        <td>Rare / écran étroit</td>
+        <td>Souvent Session uniquement</td>
+      </tr>
+      <tr>
+        <td><strong>Ableton Live 12 &amp; 13</strong></td>
+        <td class="is-hi">Natif (Remote Script + pont C++20)</td>
+        <td>Oui</td>
+        <td>Dépend des mises à jour</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+## Complète ton setup Ableton Live (M4L & Tellurack)
+
+<div class="p2l-cross-grid">
+  <a class="p2l-cross-card" href="/boutique/smooth-automator-pro/">
+    <span class="p2l-cross-tag">Gratuit · 0 €+ (prix libre)</span>
+    <strong>Smooth Automator Pro</strong>
+    <span style="font-size:0.86rem;opacity:0.85">Teste gratuitement l’approche artn0art : lissage fluide d’automations &amp; macros dans Live 12 &amp; 13.</span>
+  </a>
+  <a class="p2l-cross-card" href="/boutique/tellurack/">
+    <span class="p2l-cross-tag">2 € · Live 12 &amp; 13 · 29 presets</span>
+    <strong>Tellurack — Basses 3 bandes</strong>
+    <span style="font-size:0.86rem;opacity:0.85">Basses façon Rumble 100 % Ableton natif + contrôleur M4L XY, pilotable au doigt depuis Prod2Perf.</span>
+  </a>
+  <a class="p2l-cross-card" href="/boutique/patchs-max/">
+    <span class="p2l-cross-tag">6 devices · 0 €+ à 1 €</span>
+    <strong>Collection Max for Live</strong>
+    <span style="font-size:0.86rem;opacity:0.85">Push 3 Harmonic &amp; Finger Drumming, Mastering Check, Joker, Chant Companion…</span>
+  </a>
 </div>
 
 <section class="p2l-feedback" id="retours-v2" aria-labelledby="p2l-fb-title">
