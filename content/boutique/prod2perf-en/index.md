@@ -75,7 +75,7 @@ aliases:
 </style>
 
 <div class="p2e-hero">
-  <span class="p2e-badge">Early Access · V1.0.6 · Zero Subscription</span>
+  <span class="p2e-badge">Early Access · V1.0.7 · Zero Subscription</span>
   <h2>Control Ableton Live by Touch<br>from Studio to Stage.</h2>
   <p>
     100% local, offline touch console for <strong>Ableton Live 12 &amp; Live 13 (beta)</strong> on iPad, iPhone, Android (Wi‑Fi) and Mac browser. Native C++20 bridge on macOS · No App Store · No cloud · Pay once.<br>
@@ -202,7 +202,7 @@ aliases:
 
 ## Download & Install (macOS 12+)
 
-1. Download [Prod2Perf-v1.0.6-Installer.pkg](/downloads/Prod2Perf-v1.0.6-Installer.pkg?v=37272f22) (Universal Apple Silicon &amp; Intel, unsigned — see [Apple instructions](https://support.apple.com/en-us/102445) for first open) or read the [PDF Manual](/downloads/Prod2Perf-Manuel-v1.0.6.pdf).
+1. Download [Prod2Perf-v1.0.7-Installer.pkg](/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c) (Universal Apple Silicon &amp; Intel, unsigned — see [Apple instructions](https://support.apple.com/en-us/102445) for first open) or read the [PDF Manual](/downloads/Prod2Perf-Manuel-v1.0.7.pdf).
 2. In Ableton Live (*Settings → Link, Tempo &amp; MIDI → Control Surface*), select **Prod2Perf** in one Live version at a time.
 3. Open Prod2Perf on your Mac, paste your `P2P1-…` license key (offline activation), and scan the QR code on your iPad/tablet.
 

@@ -8,7 +8,7 @@ weight: 10
 icon: "🎛️"
 image: "/images/prod2perf-ipad.png"
 price: "Dès 9 € (Early Bird · au lieu de 15 €)"
-status: "Accès anticipé · V1.0.6"
+status: "Accès anticipé · V1.0.7"
 gumroad: "https://artn0art.gumroad.com/l/prod2perf"
 aliases:
   - /prod2perf/
@@ -602,7 +602,7 @@ aliases:
 </style>
 
 <div class="p2l-hero">
-  <span class="p2l-badge">Accès anticipé · V1.0.6</span>
+  <span class="p2l-badge">Accès anticipé · V1.0.7</span>
   <h2>Pilote Ableton Live au doigt<br><span class="p2l-h2-sub">de la production à la scène.</span></h2>
   <p>
     Console tactile 100 % locale pour Ableton Live 12 et Live 13 (bêta) sur iPad, iPhone et Mac.<br>Mac requis · Installateur non signé · Clé envoyée manuellement par e-mail après achat.
@@ -807,7 +807,7 @@ aliases:
 <div class="p2l-steps">
   <div class="p2l-step">
     <strong>1. Installe Prod2Perf sur ton Mac</strong>
-    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.6-Installer.pkg?v=37272f22" download><code>Prod2Perf-v1.0.6-Installer.pkg</code></a>. Cet installateur non signé installe l’app, la surface de contrôle et le pont local. Ouvre Prod2Perf dans Applications. Le menu <strong>Options</strong> permet de choisir ta bibliothèque Live, de réparer le pont et de copier le diagnostic. Si Live était ouvert, redémarre-le après installation.</p>
+    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c" download><code>Prod2Perf-v1.0.7-Installer.pkg</code></a>. Cet installateur non signé installe l’app, la surface de contrôle et le pont local. Ouvre Prod2Perf dans Applications. Le menu <strong>Options</strong> permet de choisir ta bibliothèque Live, de réparer le pont et de copier le diagnostic. Si Live était ouvert, redémarre-le après installation.</p>
   </div>
   <div class="p2l-step">
     <strong>2. Active la surface dans Ableton Live</strong>
@@ -829,7 +829,7 @@ aliases:
   </details>
   <details>
     <summary>Que faire si macOS bloque l’installation ?</summary>
-    <p>Le paquet V1.0.6 est non signé et non notarisé. Télécharge-le ici ou depuis ton achat Gumroad. Après une tentative d’ouverture, si tu as vérifié la provenance du fichier, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour « Ouvrir quand même » dans Réglages Système → Confidentialité et sécurité. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
+    <p>Le paquet V1.0.7 est non signé et non notarisé. Télécharge-le ici ou depuis ton achat Gumroad. Après une tentative d’ouverture, si tu as vérifié la provenance du fichier, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour « Ouvrir quand même » dans Réglages Système → Confidentialité et sécurité. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
   </details>
   <details>
     <summary>Où est ma clé après le paiement ?</summary>
@@ -1037,9 +1037,9 @@ aliases:
   </div>
   <div class="p2l-actions">
     <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — dès 9 € (Gumroad)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.6-Installer.pkg?v=37272f22" download>⬇ Installeur macOS (.pkg)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c" download>⬇ Installeur macOS (.pkg)</a>
     <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-Manuel-v1.0.6.pdf" download>⬇ Manuel PDF</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-Manuel-v1.0.7.pdf" download>⬇ Manuel PDF</a>
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Clé Bêta (90 j)</a>
   </div>
 </div>
