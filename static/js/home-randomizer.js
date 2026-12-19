@@ -8,23 +8,23 @@
   };
 
   var PALETTES = [
-    { id: 'foret',      name: '🌲 Forêt',      ink: '#2d5232', paper: '#f8f7f3', bg: '#e4e4e4', surface: '#ebebeb', rowHover: '#f3f3f3' },
-    { id: 'indigo',     name: '🌌 Indigo',     ink: '#1e3a5f', paper: '#f4f6fa', bg: '#dfe5ee', surface: '#e9eef5', rowHover: '#f2f5fa' },
-    { id: 'terracotta', name: '☀️ Terracotta', ink: '#8c3b2b', paper: '#faf5f2', bg: '#e9e1dc', surface: '#f1eae6', rowHover: '#f7f1ee' },
-    { id: 'petrole',    name: '🌊 Pétrole',    ink: '#164e63', paper: '#f2f8f9', bg: '#dce7e9', surface: '#e7f0f2', rowHover: '#f0f7f8' },
-    { id: 'prune',      name: '🪩 Prune',      ink: '#582f68', paper: '#f8f4fa', bg: '#e6e0eb', surface: '#efeaf3', rowHover: '#f6f2f9' },
+    { id: 'foret',      name: '🌲 Forêt',      weight: 17, ink: '#2d5232', paper: '#f8f7f3', bg: '#e4e4e4', surface: '#ebebeb', rowHover: '#f3f3f3' },
+    { id: 'indigo',     name: '🌌 Indigo',     weight: 17, ink: '#1e3a5f', paper: '#f4f6fa', bg: '#dfe5ee', surface: '#e9eef5', rowHover: '#f2f5fa' },
+    { id: 'terracotta', name: '☀️ Terracotta', weight: 17, ink: '#8c3b2b', paper: '#faf5f2', bg: '#e9e1dc', surface: '#f1eae6', rowHover: '#f7f1ee' },
+    { id: 'petrole',    name: '🌊 Pétrole',    weight: 17, ink: '#164e63', paper: '#f2f8f9', bg: '#dce7e9', surface: '#e7f0f2', rowHover: '#f0f7f8' },
+    { id: 'prune',      name: '🪩 Prune',      weight: 17, ink: '#582f68', paper: '#f8f4fa', bg: '#e6e0eb', surface: '#efeaf3', rowHover: '#f6f2f9' },
     {
-      id: 'horreur', name: '🩸 Horreur', dark: true,
+      id: 'horreur', name: '🩸 Horreur', weight: 5, dark: true,
       ink: '#ef4444', paper: '#16070a', bg: '#0e0507', surface: '#1a090d', rowHover: '#260d13',
       text: '#fde8e8', muted: '#e5a3a8', border: 'rgba(239, 68, 68, 0.28)', tagBorder: 'rgba(239, 68, 68, 0.55)'
     },
     {
-      id: 'sexy', name: '⚡ Sexy', dark: true,
+      id: 'sexy', name: '⚡ Sexy', weight: 5, dark: true,
       ink: '#ff2a9d', paper: '#1d0726', bg: '#13051a', surface: '#22092e', rowHover: '#2e0d3d',
       text: '#fff0f8', muted: '#f5a8d4', border: 'rgba(255, 42, 157, 0.34)', tagBorder: 'rgba(255, 42, 157, 0.6)'
     },
     {
-      id: 'geek', name: '👾 Geek', dark: true,
+      id: 'geek', name: '👾 Geek', weight: 5, dark: true,
       ink: '#22ff88', paper: '#07140d', bg: '#050d08', surface: '#0a1b12', rowHover: '#10291b',
       text: '#d8fce8', muted: '#74d6a3', border: 'rgba(34, 255, 136, 0.28)', tagBorder: 'rgba(34, 255, 136, 0.55)'
     }
@@ -89,12 +89,34 @@
       .catch(function () {});
   }
 
-  function randomizeHome(forcedId) {
-    var pIdx = -1;
-    if (forcedId) {
-      pIdx = PALETTES.findIndex(function (x) { return x.id === forcedId; });
+  function pickWeightedPalette(storageKey) {
+    var last = -1;
+    try { last = parseInt(sessionStorage.getItem(storageKey), 10); } catch (e) {}
+    var total = 0;
+    for (var i = 0; i < PALETTES.length; i++) {
+      if (i !== last) total += (PALETTES[i].weight || 10);
     }
-    if (pIdx < 0) pIdx = pickDifferent(PALETTES.length, 'artn0art_palette_idx');
+    var r = Math.random() * total;
+    var acc = 0;
+    var chosen = 0;
+    for (var j = 0; j < PALETTES.length; j++) {
+      if (j === last) continue;
+      acc += (PALETTES[j].weight || 10);
+      if (r <= acc) { chosen = j; break; }
+    }
+    try { sessionStorage.setItem(storageKey, String(chosen)); } catch (e) {}
+    return chosen;
+  }
+
+  function randomizeHome(forcedId) {
+    var urlTheme = '';
+    try { urlTheme = new URLSearchParams(location.search).get('theme') || ''; } catch (e) {}
+    var target = forcedId || urlTheme;
+    var pIdx = -1;
+    if (target) {
+      pIdx = PALETTES.findIndex(function (x) { return x.id === target; });
+    }
+    if (pIdx < 0) pIdx = pickWeightedPalette('artn0art_palette_idx');
     var palette = PALETTES[pIdx];
     applyPalette(palette);
 

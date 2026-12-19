@@ -9,9 +9,11 @@ featured:
     variants:
       - /images/prod2perf-manuel/mixer.webp
       - /images/prod2perf-manuel/clips.webp
-      - /images/prod2perf-manuel/device.webp
+      - /images/prod2perf-manuel/arrange.webp
+      - /images/prod2perf-manuel/device-eq8.webp
+      - /images/prod2perf-manuel/clip-editor-notes.webp
       - /images/prod2perf-manuel/keys.webp
-      - /images/prod2perf-manuel/studio-stock-ipad.webp
+      - /images/prod2perf-manuel/studio-xy-full.webp
     status: "Prod2Perf · Tellurack · 6 M4L"
     description: "Outils Ableton Live 12/13 : Prod2Perf, Tellurack et 6 devices Max for Live."
 

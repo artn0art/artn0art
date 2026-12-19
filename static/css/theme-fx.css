@@ -40,38 +40,71 @@
 }
 
 .fx-ooze-drop.is-falling {
-  animation: fxOozeDrip 2.8s cubic-bezier(0.45, 0.02, 0.75, 0.9) forwards;
+  animation: fxOozeDrip 2.2s cubic-bezier(0.5, 0.02, 0.85, 0.9) forwards;
 }
 
 @keyframes fxOozeDrip {
   0%   { opacity: 0; transform: translateY(0) scale(0.4, 0.5); }
   22%  { opacity: 0.95; transform: translateY(4px) scale(1.15, 1.45); }
   38%  { opacity: 0.95; transform: translateY(8px) scale(0.95, 1.85); }
-  100% { opacity: 0; transform: translateY(155px) scale(0.85, 2.3); }
+  96%  { opacity: 0.95; transform: translateY(var(--drop-dist, 190px)) scale(0.9, 2.1); }
+  100% { opacity: 0; transform: translateY(calc(var(--drop-dist, 190px) + 4px)) scale(1.8, 0.35); }
 }
 
-/* Patine discrète sur les cartes en mode Horreur (plus de coulures uniformes partout) */
+.fx-blood-pool {
+  position: absolute;
+  bottom: 0;
+  height: 7px;
+  width: 14px;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: radial-gradient(ellipse at 50% 80%, #dc2626 0%, #991b1b 65%, #450a0a 100%);
+  box-shadow: 0 -2px 8px rgba(185, 28, 28, 0.6);
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 9;
+  transition: width 650ms ease-out, height 650ms ease-out;
+}
+
+/* Patine discrète + déformation organique des lignes en mode Horreur */
 html[data-ambiance="horreur"] .device-card {
   position: relative;
   overflow: visible !important;
   box-shadow: 0 10px 28px rgba(153, 27, 27, 0.24);
 }
 
+html[data-ambiance="horreur"] .device-card:nth-child(odd) {
+  transform: rotate(-0.55deg);
+}
+
+html[data-ambiance="horreur"] .device-card:nth-child(even) {
+  transform: rotate(0.45deg);
+}
+
+html[data-ambiance="horreur"] .device-thumb__svg g,
+html[data-ambiance="horreur"] .device-thumb__svg text,
+html[data-ambiance="horreur"] .device-thumb__mask {
+  filter: url(#fxHorrorWarp) drop-shadow(0 0 8px rgba(239, 68, 68, 0.35));
+}
+
+html[data-ambiance="horreur"] .device-thumb {
+  position: relative;
+}
+
 .fx-horror-axe {
   position: absolute;
-  top: -34px;
-  right: -22px;
-  width: 96px;
-  height: 96px;
-  z-index: 8;
+  top: -16px;
+  right: -14px;
+  width: 92px;
+  height: 92px;
+  z-index: 10;
   pointer-events: none;
-  transform: rotate(-10deg);
-  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.78));
+  transform: rotate(-18deg);
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.8));
   transition: transform 180ms ease;
 }
 
 .device-card:hover .fx-horror-axe {
-  transform: rotate(-2deg) scale(1.05);
+  transform: rotate(-10deg) scale(1.05);
 }
 
 /* ==================== 2. GEEK (Matrix filigrane, Terminal, Snake, Warp Zone) ==================== */
@@ -83,6 +116,75 @@ html[data-ambiance="horreur"] .device-card {
   pointer-events: none;
   opacity: 0.09;
   z-index: 1;
+}
+
+/* Parois numériques vivantes (4 bordures + angles terminal ┌ ┐ └ ┘ + jonctions ├ ┤) */
+html[data-ambiance="geek"] .device-card {
+  border-color: transparent !important;
+  border-radius: 2px;
+}
+
+html[data-ambiance="geek"] .device-thumb {
+  border-bottom-color: transparent !important;
+  position: relative;
+}
+
+.fx-geek-wall,
+.fx-geek-corner {
+  position: absolute;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9px;
+  line-height: 1;
+  color: rgba(34, 255, 136, 0.9);
+  text-shadow: 0 0 6px rgba(34, 255, 136, 0.65);
+  white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  z-index: 12;
+}
+
+.fx-geek-corner {
+  width: 12px;
+  height: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 13;
+}
+.fx-geek-corner--tl { top: 0; left: 0; }
+.fx-geek-corner--tr { top: 0; right: 0; }
+.fx-geek-corner--bl { bottom: 0; left: 0; }
+.fx-geek-corner--br { bottom: 0; right: 0; }
+.fx-geek-corner--ml { bottom: -1px; left: 0; }
+.fx-geek-corner--mr { bottom: -1px; right: 0; }
+
+.fx-geek-wall--top { top: 1px; left: 13px; right: 13px; letter-spacing: 0.14em; text-align: center; }
+.fx-geek-wall--bot { bottom: 1px; left: 13px; right: 13px; letter-spacing: 0.14em; text-align: center; }
+.fx-geek-wall--mid { bottom: 0; left: 13px; right: 13px; letter-spacing: 0.14em; text-align: center; opacity: 0.82; }
+.fx-geek-wall--left {
+  top: 13px; bottom: 13px; left: 1px;
+  writing-mode: vertical-rl; text-orientation: upright; letter-spacing: 0.06em; text-align: center;
+}
+.fx-geek-wall--right {
+  top: 13px; bottom: 13px; right: 1px;
+  writing-mode: vertical-rl; text-orientation: upright; letter-spacing: 0.06em; text-align: center;
+}
+
+html[data-ambiance="geek"] .device-thumb__svg g,
+html[data-ambiance="geek"] .device-thumb__svg text,
+html[data-ambiance="geek"] .device-thumb__mask {
+  animation: fxGeekVibe 0.24s steps(2, end) infinite;
+}
+
+@keyframes fxGeekVibe {
+  0%   { transform: translate(0, 0); filter: drop-shadow(0 0 7px rgba(34, 255, 136, 0.45)); }
+  25%  { transform: translate(0.55px, -0.35px); filter: drop-shadow(0 0 9px rgba(34, 255, 136, 0.6)); }
+  50%  { transform: translate(-0.45px, 0.35px); filter: drop-shadow(0 0 6px rgba(34, 255, 136, 0.38)); }
+  75%  { transform: translate(0.35px, 0.25px); filter: drop-shadow(0 0 10px rgba(34, 255, 136, 0.55)); }
+  100% { transform: translate(0, 0); filter: drop-shadow(0 0 7px rgba(34, 255, 136, 0.45)); }
 }
 
 .fx-geek-console {
@@ -241,10 +343,11 @@ html[data-ambiance="horreur"] .device-card {
 }
 
 @keyframes fxFloatUp {
-  0% { transform: translateY(105vh) rotate(0deg) scale(0.8); opacity: 0; }
-  15% { opacity: 0.32; }
-  85% { opacity: 0.26; }
-  100% { transform: translateY(-10vh) rotate(120deg) scale(1); opacity: 0; }
+  0%   { transform: translateY(105vh) translateX(0) rotate(-8deg) scale(0.85); opacity: 0; }
+  14%  { opacity: 0.55; }
+  50%  { transform: translateY(48vh) translateX(18px) rotate(10deg) scale(1.05); opacity: 0.5; }
+  86%  { opacity: 0.42; }
+  100% { transform: translateY(-12vh) translateX(-14px) rotate(-6deg) scale(0.95); opacity: 0; }
 }
 
 .fx-sexy-trigger {

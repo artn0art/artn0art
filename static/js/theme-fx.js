@@ -35,7 +35,7 @@
     if (layer) layer.innerHTML = '';
     activeUiNodes.forEach(function (n) { if (n && n.parentNode) n.parentNode.removeChild(n); });
     activeUiNodes = [];
-    document.querySelectorAll('.fx-horror-axe, .fx-blood-spot, .fx-ooze-drop').forEach(function (a) { a.remove(); });
+    document.querySelectorAll('.fx-horror-axe, .fx-blood-spot, .fx-ooze-drop, .fx-blood-pool, .fx-geek-wall, .fx-geek-corner').forEach(function (a) { a.remove(); });
   }
 
   function track(node) {
@@ -43,49 +43,85 @@
     return node;
   }
 
-  // ==================== 🩸 HORREUR (suintement localisé & gouttes aléatoires + hache) ====================
-  function scheduleOoze(parent, leftPx, topPx) {
+  // ==================== 🩸 HORREUR (gouttes aléatoires qui s'accumulent en flaque + hache dans le coin de la tablette) ====================
+  function scheduleOozeWithPool(thumb, leftCss, startTopPx, poolLeftCss) {
+    var pool = document.createElement('div');
+    pool.className = 'fx-blood-pool';
+    pool.style.left = poolLeftCss || leftCss;
+    thumb.appendChild(pool);
+    var hits = 0;
+
     function spawn() {
       if (document.documentElement.getAttribute('data-ambiance') !== 'horreur') return;
+      var dist = Math.max(90, (thumb.clientHeight || 220) - startTopPx - 8);
       var drop = document.createElement('div');
       drop.className = 'fx-ooze-drop is-falling';
-      drop.style.left = leftPx;
-      if (topPx) drop.style.top = topPx;
-      parent.appendChild(drop);
-      var rm = setTimeout(function () { if (drop.parentNode) drop.remove(); }, 3000);
-      fxTimers.push(rm);
-      var next = setTimeout(spawn, 2800 + Math.floor(Math.random() * 6200));
-      fxTimers.push(next);
+      drop.style.left = leftCss;
+      drop.style.top = startTopPx + 'px';
+      drop.style.setProperty('--drop-dist', dist + 'px');
+      thumb.appendChild(drop);
+
+      // À l'impact en bas de la vignette, la flaque grandit progressivement
+      fxTimers.push(setTimeout(function () {
+        hits++;
+        var w = Math.min(118, 16 + hits * 11);
+        var h = Math.min(15, 6 + hits * 1.1);
+        pool.style.width = w + 'px';
+        pool.style.height = h + 'px';
+      }, 2050));
+
+      fxTimers.push(setTimeout(function () { if (drop.parentNode) drop.remove(); }, 2350));
+      fxTimers.push(setTimeout(spawn, 2600 + Math.floor(Math.random() * 5400)));
     }
-    fxTimers.push(setTimeout(spawn, 600 + Math.floor(Math.random() * 2400)));
+    fxTimers.push(setTimeout(spawn, 500 + Math.floor(Math.random() * 1800)));
   }
 
   function mountHorror() {
+    var layer = ensureLayer();
+    // Filtre SVG de déformation organique des lignes (feTurbulence + feDisplacementMap)
+    var svgFilter = document.createElement('div');
+    svgFilter.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;';
+    svgFilter.innerHTML =
+      '<svg width="0" height="0" aria-hidden="true">' +
+      '<defs><filter id="fxHorrorWarp" x="-5%" y="-5%" width="110%" height="110%">' +
+      '<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="7" result="noise"/>' +
+      '<feDisplacementMap in="SourceGraphic" in2="noise" scale="3.4" xChannelSelector="R" yChannelSelector="G"/>' +
+      '</filter></defs></svg>';
+    layer.appendChild(svgFilter);
+
     var cards = Array.prototype.slice.call(document.querySelectorAll('.device-card'));
     if (!cards.length) return;
 
-    // 1. Choisir 1 carte au hasard pour une petite tache localisée qui dégouline aléatoirement
-    var spotCard = cards[Math.floor(Math.random() * cards.length)];
-    var offsetPct = 14 + Math.floor(Math.random() * 58);
-    var spot = document.createElement('div');
-    spot.className = 'fx-blood-spot';
-    spot.style.left = offsetPct + '%';
-    spot.innerHTML =
-      '<svg viewBox="0 0 60 26" width="54" height="22">' +
-      '<path fill="#991b1b" d="M2,0 L58,0 C54,8 48,14 42,10 C38,8 36,22 31,22 C26,22 25,9 19,12 C14,15 10,7 2,0 Z"/>' +
-      '<path fill="#dc2626" opacity="0.7" d="M18,0 L42,0 C39,6 35,14 31,14 C27,14 23,6 18,0 Z"/>' +
-      '</svg>';
-    spotCard.appendChild(spot);
-    scheduleOoze(spotCard, 'calc(' + offsetPct + '% + 24px)', '14px');
+    // 1. Hache plantée dans le coin supérieur droit de la carte Boutique (tablette) + flaque en bas de la tablette
+    var boutiqueCard = document.getElementById('device-boutique') || cards[0];
+    var boutiqueThumb = boutiqueCard.querySelector('.device-thumb');
+    if (boutiqueThumb) {
+      var axe = document.createElement('div');
+      axe.className = 'fx-horror-axe';
+      axe.setAttribute('aria-hidden', 'true');
+      axe.innerHTML = '<img src="/images/fx-horror-axe.png" alt="" width="92" height="92" style="width:100%;height:100%;object-fit:contain;display:block;">';
+      boutiqueCard.appendChild(axe);
+      scheduleOozeWithPool(boutiqueThumb, 'calc(100% - 46px)', 24, 'calc(100% - 44px)');
+    }
 
-    // 2. Vraie hache horreur détourée plantée dans une carte (qui suinte 1 goutte lente aléatoire du tranchant)
-    var axeCard = cards.length > 1 ? cards[(cards.indexOf(spotCard) + 1) % cards.length] : cards[0];
-    var axe = document.createElement('div');
-    axe.className = 'fx-horror-axe';
-    axe.setAttribute('aria-hidden', 'true');
-    axe.innerHTML = '<img src="/images/fx-horror-axe.png" alt="" width="96" height="96" style="width:100%;height:100%;object-fit:contain;display:block;">';
-    axeCard.appendChild(axe);
-    scheduleOoze(axeCard, 'calc(100% - 54px)', '16px');
+    // 2. Tache localisée sur une autre carte (ex. Bricodage / radio) + accumulation en bas de la vignette
+    var otherCards = cards.filter(function (c) { return c !== boutiqueCard; });
+    var spotCard = document.getElementById('device-bricodage') || otherCards[Math.floor(Math.random() * otherCards.length)] || boutiqueCard;
+    var spotThumb = spotCard.querySelector('.device-thumb');
+    if (spotThumb) {
+      var offsetPct = 36 + Math.floor(Math.random() * 28);
+      var spot = document.createElement('div');
+      spot.className = 'fx-blood-spot';
+      spot.style.left = offsetPct + '%';
+      spot.innerHTML =
+        '<svg viewBox="0 0 60 26" width="54" height="22">' +
+        '<path fill="#991b1b" d="M2,0 L58,0 C54,8 48,14 42,10 C38,8 36,22 31,22 C26,22 25,9 19,12 C14,15 10,7 2,0 Z"/>' +
+        '<path fill="#dc2626" opacity="0.7" d="M18,0 L42,0 C39,6 35,14 31,14 C27,14 23,6 18,0 Z"/>' +
+        '</svg>';
+      spotThumb.appendChild(spot);
+      var dropLeft = 'calc(' + offsetPct + '% + 24px)';
+      scheduleOozeWithPool(spotThumb, dropLeft, 14, dropLeft);
+    }
   }
 
   // ==================== 👾 GEEK (Matrix + Console + Snake + Warp Zone) ====================
@@ -238,6 +274,67 @@
       }
     }, 85);
 
+    // Remplacer les 4 bordures + séparateur + angles (┌ ┐ └ ┘ ├ ┤) par des chiffres entiers non coupés
+    var hexChars = '01010123456789ABCDEF';
+    function randWall(len) {
+      var s = '';
+      for (var k = 0; k < Math.max(4, len); k++) s += hexChars[Math.floor(Math.random() * hexChars.length)];
+      return s;
+    }
+    var walls = [];
+    document.querySelectorAll('.device-card').forEach(function (card) {
+      var cw = card.clientWidth || 340;
+      var ch = card.clientHeight || 420;
+      var hCount = Math.floor((cw - 28) / 7.2);
+      var vCount = Math.floor((ch - 28) / 10.6);
+
+      [['tl', '┌'], ['tr', '┐'], ['bl', '└'], ['br', '┘']].forEach(function (c) {
+        var co = document.createElement('div');
+        co.className = 'fx-geek-corner fx-geek-corner--' + c[0];
+        co.setAttribute('aria-hidden', 'true');
+        co.textContent = c[1];
+        card.appendChild(co);
+      });
+
+      ['top', 'bot', 'left', 'right'].forEach(function (side) {
+        var el = document.createElement('div');
+        el.className = 'fx-geek-wall fx-geek-wall--' + side;
+        el.setAttribute('aria-hidden', 'true');
+        el.textContent = randWall(side === 'left' || side === 'right' ? vCount : hCount);
+        card.appendChild(el);
+        walls.push(el);
+      });
+      var thumb = card.querySelector('.device-thumb');
+      if (thumb) {
+        [['ml', '├'], ['mr', '┤']].forEach(function (c) {
+          var co = document.createElement('div');
+          co.className = 'fx-geek-corner fx-geek-corner--' + c[0];
+          co.setAttribute('aria-hidden', 'true');
+          co.textContent = c[1];
+          thumb.appendChild(co);
+        });
+        var wm = document.createElement('div');
+        wm.className = 'fx-geek-wall fx-geek-wall--mid';
+        wm.setAttribute('aria-hidden', 'true');
+        wm.textContent = randWall(hCount);
+        thumb.appendChild(wm);
+        walls.push(wm);
+      }
+    });
+    if (walls.length) {
+      fxTimers.push(setInterval(function () {
+        if (document.documentElement.getAttribute('data-ambiance') !== 'geek') return;
+        walls.forEach(function (w) {
+          var arr = w.textContent.split('');
+          for (var j = 0; j < 7; j++) {
+            var pos = Math.floor(Math.random() * arr.length);
+            arr[pos] = hexChars[Math.floor(Math.random() * hexChars.length)];
+          }
+          w.textContent = arr.join('');
+        });
+      }, 140));
+    }
+
     // Mini-terminal secret (commandes : help, snake, warp, matrix)
     var term = document.createElement('div');
     term.className = 'fx-geek-console';
@@ -285,15 +382,15 @@
 
   function mountSexy() {
     var layer = ensureLayer();
-    var icons = ['✦', '♥', '✦', '⚡'];
-    for (var i = 0; i < 4; i++) {
+    var icons = ['🩷', '🦄', '💖', '✨', '💗', '🦄', '💋', '💖'];
+    for (var i = 0; i < icons.length; i++) {
       var sp = document.createElement('div');
       sp.className = 'fx-sexy-sparkle';
       sp.textContent = icons[i];
-      sp.style.left = (12 + i * 24) + '%';
-      sp.style.color = i % 2 === 0 ? '#ff2a9d' : '#f472b6';
-      sp.style.animationDuration = (9 + i * 2.2) + 's';
-      sp.style.animationDelay = (i * 1.8) + 's';
+      sp.style.left = (6 + i * 12 + (i % 2) * 3) + '%';
+      sp.style.fontSize = (icons[i] === '🦄' ? '22px' : '17px');
+      sp.style.animationDuration = (9 + (i % 4) * 2.4) + 's';
+      sp.style.animationDelay = (i * 1.35) + 's';
       layer.appendChild(sp);
     }
 
