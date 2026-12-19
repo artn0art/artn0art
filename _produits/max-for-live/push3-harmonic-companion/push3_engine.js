@@ -497,7 +497,7 @@ function initLOM() {
 try {
 liveSetApi = new LiveAPI("live_set");
 if (isValidApi(liveSetApi)) {
-syncLiveSetScale();
+syncLiveSetScale(true);
 try {
 scaleObserver = new LiveAPI(onScaleChanged, "live_set");
 if (scaleObserver) scaleObserver.property = "scale_name";
@@ -517,7 +517,7 @@ post("[Push3-Engine] Connecté à Live 12/13 OK\n");
 post("[Push3-Engine] Attente de la piste Live...\n");
 }
 }
-function syncLiveSetScale() {
+function syncLiveSetScale(force) {
 if (!isValidApi(liveSetApi)) {
 try {
 liveSetApi = new LiveAPI("live_set");
@@ -528,12 +528,19 @@ try {
 var r = liveSetApi.get("root_note");
 var s = liveSetApi.get("scale_name");
 var t = liveSetApi.get("tempo");
-if (r !== null && r !== undefined && r.length > 0) currentRootNote = parseInt(r[0], 10) || 0;
-if (s !== null && s !== undefined && s.length > 0) currentScaleName = s[0].toString();
+var nextRoot = (r !== null && r !== undefined && r.length > 0) ? (parseInt(r[0], 10) || 0) : currentRootNote;
+var nextScale = (s !== null && s !== undefined && s.length > 0) ? s[0].toString() : currentScaleName;
+var nextTempo = currentTempo;
 if (t !== null && t !== undefined && t.length > 0) {
 var bpm = Math.round(parseFloat(t[0]) * 10) / 10;
-if (!isNaN(bpm) && bpm > 0) currentTempo = bpm;
+if (!isNaN(bpm) && bpm > 0) nextTempo = bpm;
 }
+if (!force && nextRoot === currentRootNote && nextScale === currentScaleName && nextTempo === currentTempo) {
+return;
+}
+currentRootNote = nextRoot;
+currentScaleName = nextScale;
+currentTempo = nextTempo;
 broadcastState();
 updateUI();
 updatePush3PadsLeds();
@@ -552,21 +559,21 @@ outlet(3, "live_suggestions", currentSuggestedPcs.join(" "));
 syncGridUI();
 if (isHelpMode) {
 if (currentPillar === "rythme") {
-outlet(2, "scale", "ℹ️ GUIDE RYTHMIQUE (DWET)");
+outlet(2, "scale", "[?] GUIDE RYTHMIQUE (DWET)");
 outlet(2, "mode", "36:Kick  37:Snare  38:Perc");
 outlet(2, "layout", "44:Hat  45:Open · Tempo " + currentTempo + " BPM");
 outlet(2, "chord", "Joue sur les pads ou ouvre Dwet [D]");
 outlet(2, "suggest", "Fenêtre volante [N] : grille 16 pas + grooves");
 outlet(2, "legend", "Clique sur [ ? ] pour revenir au jeu");
 } else if (currentPillar === "melodie") {
-outlet(2, "scale", "ℹ️ GUIDE MÉLODIQUE");
+outlet(2, "scale", "[?] GUIDE MÉLODIQUE");
 outlet(2, "mode", "Tonique = bleu · Gamme = blanc");
 outlet(2, "layout", "En 4ths : +1 ligne = quarte (+5 st)");
 outlet(2, "chord", "Joue note par note : degré & intervalle");
 outlet(2, "suggest", "Fenêtre [N] ou Dwet [D] : motifs & oreille");
 outlet(2, "legend", "Clique sur [ ? ] pour revenir au jeu");
 } else {
-outlet(2, "scale", "ℹ️ GUIDE HARMONIQUE");
+outlet(2, "scale", "[?] GUIDE HARMONIQUE");
 outlet(2, "mode", analysis.degree);
 outlet(2, "layout", analysis.tension);
 outlet(2, "chord", "Formes d'accords universelles");

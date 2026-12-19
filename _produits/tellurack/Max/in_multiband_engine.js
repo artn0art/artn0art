@@ -39,16 +39,20 @@ return !!(api && Number(api.id) > 0);
 }
 function setParamFast(apiObj, val) {
 if (!isValidApi(apiObj)) return;
-try { apiObj.set("value", val); } catch (e) { logErr("setParam", e); }
+if (apiObj._lastVal !== undefined && Math.abs(apiObj._lastVal - val) < 1e-5) return;
+try {
+apiObj.set("value", val);
+apiObj._lastVal = val;
+} catch (e) { logErr("setParam", e); }
 }
 function cacheEq8Params(eqPath) {
 if (!eqPath) return null;
 var map = {};
 var wanted = {
-"1 Filter On A": "on1", "1 Filter Type A": "type1", "1 Frequency A": "freq1",
-"2 Filter On A": "on2", "2 Filter Type A": "type2", "2 Frequency A": "freq2",
-"3 Filter On A": "on3", "3 Filter Type A": "type3", "3 Frequency A": "freq3",
-"4 Filter On A": "on4", "4 Filter Type A": "type4", "4 Frequency A": "freq4"
+"1 Filter On A": "on1", "1 Filter Type A": "type1", "1 Frequency A": "freq1", "1 Q A": "res1",
+"2 Filter On A": "on2", "2 Filter Type A": "type2", "2 Frequency A": "freq2", "2 Q A": "res2",
+"3 Filter On A": "on3", "3 Filter Type A": "type3", "3 Frequency A": "freq3", "3 Q A": "res3",
+"4 Filter On A": "on4", "4 Filter Type A": "type4", "4 Frequency A": "freq4", "4 Q A": "res4"
 };
 try {
 var eq = new LiveAPI(eqPath);
@@ -196,23 +200,24 @@ function applySlope() {
 var hpType = (slopeIdx === 2) ? 0 : 1;
 var lpType = (slopeIdx === 2) ? 7 : 6;
 var cascade = (slopeIdx === 1) ? 1 : 0;
+var qFlat = 0.376666;
 var c0 = eqCache[0];
 if (c0) {
 setParamFast(c0.on1, 0); setParamFast(c0.on2, 0);
-setParamFast(c0.on4, 1); setParamFast(c0.type4, lpType);
-setParamFast(c0.on3, cascade); if (cascade) setParamFast(c0.type3, 6);
+setParamFast(c0.on4, 1); setParamFast(c0.type4, lpType); setParamFast(c0.res4, qFlat);
+setParamFast(c0.on3, cascade); if (cascade) { setParamFast(c0.type3, 6); setParamFast(c0.res3, qFlat); }
 }
 var c1 = eqCache[1];
 if (c1) {
-setParamFast(c1.on1, 1); setParamFast(c1.type1, hpType);
-setParamFast(c1.on2, cascade); if (cascade) setParamFast(c1.type2, 1);
-setParamFast(c1.on4, 1); setParamFast(c1.type4, lpType);
-setParamFast(c1.on3, cascade); if (cascade) setParamFast(c1.type3, 6);
+setParamFast(c1.on1, 1); setParamFast(c1.type1, hpType); setParamFast(c1.res1, qFlat);
+setParamFast(c1.on2, cascade); if (cascade) { setParamFast(c1.type2, 1); setParamFast(c1.res2, qFlat); }
+setParamFast(c1.on4, 1); setParamFast(c1.type4, lpType); setParamFast(c1.res4, qFlat);
+setParamFast(c1.on3, cascade); if (cascade) { setParamFast(c1.type3, 6); setParamFast(c1.res3, qFlat); }
 }
 var c2 = eqCache[2];
 if (c2) {
-setParamFast(c2.on1, 1); setParamFast(c2.type1, hpType);
-setParamFast(c2.on2, cascade); if (cascade) setParamFast(c2.type2, 1);
+setParamFast(c2.on1, 1); setParamFast(c2.type1, hpType); setParamFast(c2.res1, qFlat);
+setParamFast(c2.on2, cascade); if (cascade) { setParamFast(c2.type2, 1); setParamFast(c2.res2, qFlat); }
 setParamFast(c2.on3, 0); setParamFast(c2.on4, 0);
 }
 }

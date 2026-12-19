@@ -376,7 +376,11 @@ function toggleDrone() {
 }
 
 function sendCmd(c, a = 0) {
-  fetch(`${BASE}/cmd?c=${encodeURIComponent(c)}&a=${encodeURIComponent(a)}`).catch(() => {});
+  fetch(`${BASE}/cmd`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ c, a })
+  }).catch(() => {});
 }
 
 function applyState(s) {

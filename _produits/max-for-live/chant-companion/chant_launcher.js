@@ -2,7 +2,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
-const { exec } = require("child_process");
+const { execFile } = require("child_process");
 let maxApi = null;
 try {
 maxApi = require("max-api");
@@ -10,6 +10,7 @@ maxApi = require("max-api");
 maxApi = { post: (m) => console.log(m), outlet: () => {}, addHandler: () => {} };
 }
 const BASE_PORT = 4851;
+const PORT_STRIDE = 10;
 let activePort = BASE_PORT;
 const HTML_PATH = path.join(__dirname, "chant_companion.html");
 let latestState = JSON.stringify({
@@ -47,25 +48,32 @@ sseClients.delete(res);
 }
 }
 function openUrlCrossPlatform(targetUrl, winSize) {
+if (typeof targetUrl !== "string" || !/^https?:\/\/[^\s&|;<>^"'\r\n]+$/.test(targetUrl)) return;
 const plat = process.platform;
 if (plat === "darwin") {
 const chromePath = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 if (fs.existsSync(chromePath)) {
-exec(`"${chromePath}" --app="${targetUrl}" --window-size=${winSize}`, (err) => {
-if (err) exec(`open "${targetUrl}"`);
+execFile(chromePath, [`--app=${targetUrl}`, `--window-size=${winSize}`], (err) => {
+if (err) execFile("open", [targetUrl], () => {});
 });
 } else {
-exec(`open "${targetUrl}"`);
+execFile("open", [targetUrl], () => {});
 }
 } else if (plat === "win32") {
-exec(`start "" "${targetUrl}"`);
+execFile("rundll32.exe", ["url.dll,FileProtocolHandler", targetUrl], () => {});
 } else {
-exec(`xdg-open "${targetUrl}"`);
+execFile("xdg-open", [targetUrl], () => {});
 }
+}
+function getAllowedOrigin(req) {
+const o = req.headers && req.headers.origin;
+if (o && /^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(o)) return o;
+return `http://127.0.0.1:${activePort}`;
 }
 const server = http.createServer((req, res) => {
 const url = new URL(req.url, `http://127.0.0.1:${activePort}`);
-res.setHeader("Access-Control-Allow-Origin", "*");
+res.setHeader("Access-Control-Allow-Origin", getAllowedOrigin(req));
+res.setHeader("Vary", "Origin");
 res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
 res.setHeader("Access-Control-Allow-Headers", "Content-Type");
 if (req.method === "OPTIONS") {
@@ -84,14 +92,29 @@ sseClients.add(res);
 req.on("close", () => sseClients.delete(res));
 return;
 }
-if (url.pathname === "/cmd") {
-const cmd = url.searchParams.get("c") || "";
-const arg = url.searchParams.get("a") || "0";
+if (url.pathname === "/cmd" && req.method === "POST") {
+let body = "";
+let tooLarge = false;
+req.on("data", chunk => {
+body += chunk;
+if (body.length > 65536) { tooLarge = true; req.destroy(); }
+});
+req.on("end", () => {
+if (tooLarge) return;
+try {
+const payload = JSON.parse(body || "{}");
+const cmd = String(payload.c || "");
+const arg = payload.a !== undefined ? payload.a : 0;
 if (maxApi && cmd) {
-maxApi.outlet("remote_cmd", cmd, isNaN(Number(arg)) ? arg : Number(arg));
+maxApi.outlet("remote_cmd", cmd, isNaN(Number(arg)) ? String(arg) : Number(arg));
 }
 res.writeHead(200, { "Content-Type": "application/json" });
 res.end(JSON.stringify({ ok: true, cmd, arg }));
+} catch (e) {
+res.writeHead(400);
+res.end(e.message);
+}
+});
 return;
 }
 if (url.pathname === "/" || url.pathname === "/index.html") {
@@ -111,7 +134,7 @@ res.end("Not found");
 });
 server.on("error", (err) => {
 if (err && err.code === "EADDRINUSE") {
-const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + PORT_STRIDE * 15) ? activePort + PORT_STRIDE : 0;
 activePort = nextPort;
 maxApi.post(`chant_launcher port occupé, bascule sur :${nextPort || "auto"}\n`);
 setTimeout(() => server.listen(nextPort, "127.0.0.1"), 80);

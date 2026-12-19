@@ -9,11 +9,12 @@ outlet: () => {},
 addHandler: () => {}
 };
 }
-const { exec } = require('child_process');
+const { execFile } = require('child_process');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const BASE_PORT = 4848;
+const PORT_STRIDE = 10;
 let activePort = BASE_PORT;
 const STATIC_FILES = {
 '/': { file: 'push3_companion.html', mime: 'text/html; charset=utf-8' },
@@ -57,25 +58,32 @@ sseClients.delete(res);
 }
 }
 function openUrlCrossPlatform(targetUrl, winSize) {
+if (typeof targetUrl !== 'string' || !/^https?:\/\/[^\s&|;<>^"'\r\n]+$/.test(targetUrl)) return;
 const plat = process.platform;
 if (plat === 'darwin') {
 const chromePath = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 if (fs.existsSync(chromePath)) {
-exec(`"${chromePath}" --app="${targetUrl}" --window-size=${winSize}`, (err) => {
-if (err) exec(`open "${targetUrl}"`);
+execFile(chromePath, [`--app=${targetUrl}`, `--window-size=${winSize}`], (err) => {
+if (err) execFile('open', [targetUrl], () => {});
 });
 } else {
-exec(`open "${targetUrl}"`);
+execFile('open', [targetUrl], () => {});
 }
 } else if (plat === 'win32') {
-exec(`start "" "${targetUrl}"`);
+execFile('rundll32.exe', ['url.dll,FileProtocolHandler', targetUrl], () => {});
 } else {
-exec(`xdg-open "${targetUrl}"`);
+execFile('xdg-open', [targetUrl], () => {});
 }
+}
+function getAllowedOrigin(req) {
+const o = req.headers && req.headers.origin;
+if (o && /^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(o)) return o;
+return `http://127.0.0.1:${activePort}`;
 }
 const server = http.createServer((req, res) => {
 const cleanPath = (req.url || '/').split('?')[0];
-res.setHeader('Access-Control-Allow-Origin', '*');
+res.setHeader('Access-Control-Allow-Origin', getAllowedOrigin(req));
+res.setHeader('Vary', 'Origin');
 res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
 res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 if (req.method === 'OPTIONS') {
@@ -144,7 +152,7 @@ res.end();
 });
 server.on('error', (err) => {
 if (err && err.code === 'EADDRINUSE') {
-const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + PORT_STRIDE * 15) ? activePort + PORT_STRIDE : 0;
 activePort = nextPort;
 maxApi.post("[Launcher] Port occupé, bascule sur :" + (nextPort || "auto") + "\n");
 setTimeout(() => server.listen(nextPort, '127.0.0.1'), 80);

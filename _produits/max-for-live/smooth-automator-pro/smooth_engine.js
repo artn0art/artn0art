@@ -214,7 +214,20 @@ function sync_rack() {
 findNextRack();
 }
 function trigger_var(vIdx) {
-if (!isValidApi(rackApi) || varCount <= 0) {
+if (!isValidApi(rackApi)) {
+findNextRack();
+if (!isValidApi(rackApi)) return;
+}
+try {
+var liveVarCount = parseInt(rackApi.get("variation_count"), 10) || 0;
+if (liveVarCount !== varCount) {
+varCount = liveVarCount;
+varCache = {};
+}
+} catch (e) {
+logErr("refreshVarCount", e);
+}
+if (varCount <= 0) {
 findNextRack();
 if (!isValidApi(rackApi) || varCount <= 0) return;
 }

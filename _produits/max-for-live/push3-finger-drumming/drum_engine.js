@@ -81,7 +81,7 @@ function initLOM() {
 try {
 liveSetApi = new LiveAPI("live_set");
 if (isValidApi(liveSetApi)) {
-syncTempo();
+syncTempo(true);
 try {
 tempoObserver = new LiveAPI(onTempoChanged, "live_set");
 if (tempoObserver) tempoObserver.property = "tempo";
@@ -90,13 +90,14 @@ isInitialized = true;
 }
 } catch (e) { post('[Drum] err: ' + e.message + '\n'); }
 }
-function syncTempo() {
+function syncTempo(force) {
 if (!isValidApi(liveSetApi)) return;
 try {
 var t = liveSetApi.get("tempo");
 if (t && t.length > 0) {
 var bpm = Math.round(parseFloat(t[0]) * 10) / 10;
 if (!isNaN(bpm) && bpm > 0) {
+if (!force && bpm === currentTempo) return;
 currentTempo = bpm;
 outlet(2, "sync_tempo", currentTempo);
 updateUI();
