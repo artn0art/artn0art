@@ -34,8 +34,11 @@ function logErr(ctx, e) {
 var msg = "[Multiband] " + ctx + ": " + (e && e.message ? e.message : String(e));
 if (msg !== lastErrLogged) { lastErrLogged = msg; post(msg + "\n"); }
 }
+function isValidApi(api) {
+return !!(api && Number(api.id) > 0);
+}
 function setParamFast(apiObj, val) {
-if (!apiObj || apiObj.id === 0) return;
+if (!isValidApi(apiObj)) return;
 try { apiObj.set("value", val); } catch (e) { logErr("setParam", e); }
 }
 function cacheEq8Params(eqPath) {
@@ -61,12 +64,12 @@ return map;
 function findEq8InDeviceList(parentPath) {
 try {
 var parent = new LiveAPI(parentPath);
-if (!parent || parent.id === 0) return null;
+if (!isValidApi(parent)) return null;
 var count = parent.getcount("devices");
 for (var i = 0; i < count; i++) {
 var dPath = parentPath + " devices " + i;
 var d = new LiveAPI(dPath);
-if (!d || d.id === 0) continue;
+if (!isValidApi(d)) continue;
 if (String(d.get("class_name")) === "Eq8") return dPath;
 if (parseInt(d.get("can_have_chains"), 10) === 1) {
 var cc = d.getcount("chains");
@@ -82,12 +85,12 @@ return null;
 function find3BandRackInContainer(containerPath) {
 try {
 var cont = new LiveAPI(containerPath);
-if (!cont || cont.id === 0) return null;
+if (!isValidApi(cont)) return null;
 var dc = cont.getcount("devices");
 for (var i = 0; i < dc; i++) {
 var dPath = containerPath + " devices " + i;
 var d = new LiveAPI(dPath);
-if (!d || d.id === 0) continue;
+if (!isValidApi(d)) continue;
 if (parseInt(d.get("can_have_chains"), 10) === 1) {
 if (d.getcount("chains") >= 3) return dPath;
 var cc = d.getcount("chains");
@@ -109,14 +112,14 @@ eqCache = [null, null, null];
 isConnected = 0;
 try {
 var dev = new LiveAPI("this_device");
-if (!dev || dev.id === 0) {
+if (!isValidApi(dev)) {
 statusTxt = "LiveAPI indisponible";
 emitUI();
 return;
 }
 var targetRackPath = null;
 var parent = new LiveAPI("this_device canonical_parent");
-if (parent && parent.id !== 0) {
+if (isValidApi(parent)) {
 var pType = String(parent.type);
 if (pType === "Track") {
 targetRackPath = find3BandRackInContainer(parent.unquotedpath);
@@ -245,7 +248,7 @@ var p = Math.max(-1.0, Math.min(1.0, (parseFloat(panVal[b]) || 0.0) / 50.0));
 setParamFast(panApis[b], p);
 }
 function applyBandState(b) {
-if (chainApis[b] && chainApis[b].id !== 0) {
+if (isValidApi(chainApis[b])) {
 try { chainApis[b].set("mute", bandOn[b] ? 0 : 1); } catch (e) { logErr("mute", e); }
 try { chainApis[b].set("solo", solos[b] ? 1 : 0); } catch (e) { logErr("solo", e); }
 }
@@ -345,7 +348,7 @@ function select_chain(bandIdx) {
 var b = parseInt(bandIdx, 10);
 if (b < 0 || b > 2) return;
 selChain = b;
-if (rackViewApi && rackViewApi.id !== 0 && chainApis[b] && chainApis[b].id !== 0) {
+if (isValidApi(rackViewApi) && isValidApi(chainApis[b])) {
 try {
 rackViewApi.set("is_showing_chain_devices", 1);
 rackViewApi.set("selected_chain", "id", parseInt(chainApis[b].id, 10));

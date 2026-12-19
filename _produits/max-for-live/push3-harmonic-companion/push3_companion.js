@@ -252,7 +252,8 @@ access.onstatechange = (e) => { if (e.port && e.port.type === "input") brancher(
 }
 let isLiveSseActive = false;
 function sendActionToLive(cmd, val) {
-fetch("http://127.0.0.1:4848/action", {
+const apiBase = (window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : "http://127.0.0.1:4848";
+fetch(`${apiBase}/action`, {
 method: "POST",
 headers: { "Content-Type": "application/json" },
 body: JSON.stringify({ cmd, val })
@@ -261,7 +262,8 @@ body: JSON.stringify({ cmd, val })
 function initLiveSync() {
 if (typeof EventSource === "undefined") return;
 try {
-const sse = new EventSource("http://127.0.0.1:4848/events");
+const apiBase = (window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : "http://127.0.0.1:4848";
+const sse = new EventSource(`${apiBase}/events`);
 sse.addEventListener("sync", (e) => {
 isLiveSseActive = true;
 const data = JSON.parse(e.data);
@@ -444,9 +446,9 @@ try { localStorage.setItem("push3_row_stride_v2", stride.toString()); } catch (e
 updateLayoutPills();
 const meloHint = document.getElementById("meloHintText");
 if (meloHint && state.activeMotifIdx < 0) {
-  if (stride === 5) meloHint.textContent = "En 4ths, +1 ligne vers le haut = quarte juste (+5 demi-tons).";
-  else if (stride <= 4) meloHint.textContent = `En 3rds, +1 ligne vers le haut = tierce (+${stride} demi-tons).`;
-  else meloHint.textContent = `Layout +${stride} demi-tons par ligne vers le haut.`;
+if (stride === 5) meloHint.textContent = "En 4ths, +1 ligne vers le haut = quarte juste (+5 demi-tons).";
+else if (stride <= 4) meloHint.textContent = `En 3rds, +1 ligne vers le haut = tierce (+${stride} demi-tons).`;
+else meloHint.textContent = `Layout +${stride} demi-tons par ligne vers le haut.`;
 }
 const layoutLabel = formatLayoutLabel(stride);
 const scaleFr = SCALE_DEFINITIONS[state.scaleName]?.fr || state.scaleName;

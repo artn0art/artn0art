@@ -74,10 +74,13 @@ outlet(1, "sub", "Ouvre [D] Dwet #rythme ou [N] Fenêtre");
 }
 outlet(1, "defi", activeChallenge ? ("DEFI : " + activeChallenge.title + " — " + activeChallenge.tip) : "Clique [ J ] pour tirer un défi Rythme");
 }
+function isValidApi(api) {
+return !!(api && Number(api.id) > 0);
+}
 function initLOM() {
 try {
 liveSetApi = new LiveAPI("live_set");
-if (liveSetApi && liveSetApi.id !== 0) {
+if (isValidApi(liveSetApi)) {
 syncTempo();
 try {
 tempoObserver = new LiveAPI(onTempoChanged, "live_set");
@@ -88,7 +91,7 @@ isInitialized = true;
 } catch (e) { post('[Drum] err: ' + e.message + '\n'); }
 }
 function syncTempo() {
-if (!liveSetApi || liveSetApi.id === 0) return;
+if (!isValidApi(liveSetApi)) return;
 try {
 var t = liveSetApi.get("tempo");
 if (t && t.length > 0) {

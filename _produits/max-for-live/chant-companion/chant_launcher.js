@@ -9,7 +9,8 @@ maxApi = require("max-api");
 } catch (e) {
 maxApi = { post: (m) => console.log(m), outlet: () => {}, addHandler: () => {} };
 }
-const PORT = 4851;
+const BASE_PORT = 4851;
+let activePort = BASE_PORT;
 const HTML_PATH = path.join(__dirname, "chant_companion.html");
 let latestState = JSON.stringify({
 mode: "sovt",
@@ -63,7 +64,7 @@ exec(`xdg-open "${targetUrl}"`);
 }
 }
 const server = http.createServer((req, res) => {
-const url = new URL(req.url, `http://127.0.0.1:${PORT}`);
+const url = new URL(req.url, `http://127.0.0.1:${activePort}`);
 res.setHeader("Access-Control-Allow-Origin", "*");
 res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
 res.setHeader("Access-Control-Allow-Headers", "Content-Type");
@@ -109,11 +110,25 @@ res.writeHead(404);
 res.end("Not found");
 });
 server.on("error", (err) => {
-maxApi.post(`chant_launcher port ${PORT} error: ${err.message}\n`);
+if (err && err.code === "EADDRINUSE") {
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+activePort = nextPort;
+maxApi.post(`chant_launcher port occupé, bascule sur :${nextPort || "auto"}\n`);
+setTimeout(() => server.listen(nextPort, "127.0.0.1"), 80);
+return;
+}
+maxApi.post(`chant_launcher port ${activePort} error: ${err.message}\n`);
 });
-server.listen(PORT, "127.0.0.1", () => {
-maxApi.post(`Chant Companion server ready on http://127.0.0.1:${PORT}/\n`);
+server.listen(activePort, "127.0.0.1", () => {
+const addr = server.address();
+if (addr && typeof addr === "object" && addr.port) activePort = addr.port;
+maxApi.post(`Chant Companion server ready on http://127.0.0.1:${activePort}/\n`);
 });
+setInterval(() => {
+for (const res of sseClients) {
+try { res.write(": ping\n\n"); } catch (e) { sseClients.delete(res); }
+}
+}, 25000).unref();
 maxApi.addHandler("state", (jsonStr) => {
 latestState = String(jsonStr);
 broadcast("state", latestState);
@@ -122,9 +137,9 @@ maxApi.addHandler("play_note", (jsonStr) => {
 broadcast("play_note", String(jsonStr));
 });
 maxApi.addHandler("open_window", () => {
-openUrlCrossPlatform(`http://127.0.0.1:${PORT}/`, "480,680");
+openUrlCrossPlatform(`http://127.0.0.1:${activePort}/`, "480,680");
 });
 maxApi.addHandler("open_chant_app", () => {
 const customUrl = process.env.CHANT_APP_URL;
-openUrlCrossPlatform(customUrl || `http://127.0.0.1:${PORT}/`, "480,680");
+openUrlCrossPlatform(customUrl || `http://127.0.0.1:${activePort}/`, "480,680");
 });

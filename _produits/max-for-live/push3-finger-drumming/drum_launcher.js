@@ -9,7 +9,8 @@ const { exec } = require('child_process');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const PORT = 4850;
+const BASE_PORT = 4850;
+let activePort = BASE_PORT;
 const HTML_PATH = path.join(__dirname, 'drum_companion.html');
 let lastLaunch = 0;
 let state = {
@@ -60,8 +61,13 @@ return;
 }
 if (cleanPath === '/action' && req.method === 'POST') {
 let body = '';
-req.on('data', c => { body += c; });
+let tooLarge = false;
+req.on('data', c => {
+body += c;
+if (body.length > 65536) { tooLarge = true; req.destroy(); }
+});
 req.on('end', () => {
+if (tooLarge) return;
 try {
 const a = JSON.parse(body);
 maxApi.outlet(a.cmd, a.val !== undefined ? a.val : 1);
@@ -81,17 +87,35 @@ return;
 }
 res.writeHead(404); res.end();
 });
-server.on('error', (err) => maxApi.post('[Drum] HTTP err: ' + err.message + '\n'));
-server.listen(PORT, '127.0.0.1', () => maxApi.post('[Drum] SSE actif sur http://127.0.0.1:' + PORT + '/\n'));
+server.on('error', (err) => {
+if (err && err.code === 'EADDRINUSE') {
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+activePort = nextPort;
+maxApi.post('[Drum] Port occupé, bascule sur :' + (nextPort || 'auto') + '\n');
+setTimeout(() => server.listen(nextPort, '127.0.0.1'), 80);
+return;
+}
+maxApi.post('[Drum] HTTP err: ' + err.message + '\n');
+});
+server.listen(activePort, '127.0.0.1', () => {
+const addr = server.address();
+if (addr && typeof addr === 'object' && addr.port) activePort = addr.port;
+maxApi.post('[Drum] SSE actif sur http://127.0.0.1:' + activePort + '/\n');
+});
+setInterval(() => {
+for (const res of sseClients) {
+try { res.write(': ping\n\n'); } catch (e) { sseClients.delete(res); }
+}
+}, 25000).unref();
 maxApi.addHandler('open_window', () => {
 const now = Date.now();
 if (now - lastLaunch < 1000) return;
 lastLaunch = now;
-openUrlCrossPlatform(`http://127.0.0.1:${PORT}/`, '740,700');
+openUrlCrossPlatform(`http://127.0.0.1:${activePort}/`, '740,700');
 });
 maxApi.addHandler('open_dwet', () => {
 const customUrl = process.env.DWET_URL;
-openUrlCrossPlatform(customUrl || `http://127.0.0.1:${PORT}/`, '740,700');
+openUrlCrossPlatform(customUrl || `http://127.0.0.1:${activePort}/`, '740,700');
 });
 maxApi.addHandler('sync_tempo', (bpm) => {
 const n = Math.round(parseFloat(bpm) * 10) / 10;

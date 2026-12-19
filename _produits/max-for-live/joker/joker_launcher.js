@@ -13,7 +13,8 @@ const { exec } = require('child_process');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const PORT = 4849;
+const BASE_PORT = 4849;
+let activePort = BASE_PORT;
 const STATIC_FILES = {
 '/': { file: 'joker.html', mime: 'text/html; charset=utf-8' },
 '/index.html': { file: 'joker.html', mime: 'text/html; charset=utf-8' },
@@ -127,8 +128,13 @@ return;
 }
 if (cleanPath === '/action' && req.method === 'POST') {
 let body = '';
-req.on('data', chunk => { body += chunk; });
+let tooLarge = false;
+req.on('data', chunk => {
+body += chunk;
+if (body.length > 65536) { tooLarge = true; req.destroy(); }
+});
 req.on('end', () => {
+if (tooLarge) return;
 try {
 const action = JSON.parse(body);
 if (action.cmd === 'sync_from_web' && action.val) {
@@ -163,16 +169,30 @@ res.writeHead(404);
 res.end();
 });
 server.on('error', (err) => {
-maxApi.post('[Joker] Erreur serveur HTTP :' + PORT + ' : ' + err.message + '\n');
+if (err && err.code === 'EADDRINUSE') {
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+activePort = nextPort;
+maxApi.post('[Joker] Port occupé, bascule sur :' + (nextPort || 'auto') + '\n');
+setTimeout(() => server.listen(nextPort, '127.0.0.1'), 80);
+return;
+}
+maxApi.post('[Joker] Erreur serveur HTTP :' + activePort + ' : ' + err.message + '\n');
 });
-server.listen(PORT, '127.0.0.1', () => {
-maxApi.post('[Joker] Serveur Flow Live <-> Navigateur actif sur http://127.0.0.1:' + PORT + '/\n');
+server.listen(activePort, '127.0.0.1', () => {
+const addr = server.address();
+if (addr && typeof addr === 'object' && addr.port) activePort = addr.port;
+maxApi.post('[Joker] Serveur Flow Live <-> Navigateur actif sur http://127.0.0.1:' + activePort + '/\n');
 });
+setInterval(() => {
+for (const res of sseClients) {
+try { res.write(': ping\n\n'); } catch (e) { sseClients.delete(res); }
+}
+}, 25000).unref();
 maxApi.addHandler('open_window', () => {
 const now = Date.now();
 if (now - lastLaunchTime < 1000) return;
 lastLaunchTime = now;
-openUrlCrossPlatform(`http://127.0.0.1:${PORT}/`, '820,750');
+openUrlCrossPlatform(`http://127.0.0.1:${activePort}/`, '820,750');
 });
 maxApi.addHandler('sync_state', (jsonStr) => {
 try {

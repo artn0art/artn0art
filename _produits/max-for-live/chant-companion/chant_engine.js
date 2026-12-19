@@ -111,10 +111,13 @@ targetMin = TIMER_MINS[idx];
 elapsedSec = 0;
 outlet(1, "timer_menu", idx);
 }
+function isValidApi(api) {
+return !!(api && Number(api.id) > 0);
+}
 function readLiveBpm() {
 try {
 var song = new LiveAPI("live_set");
-if (song && song.id !== 0) {
+if (isValidApi(song)) {
 var t = song.get("tempo");
 if (t && t.length > 0 && !isNaN(parseFloat(t[0]))) {
 liveBpm = Math.round(parseFloat(t[0]) * 10) / 10;

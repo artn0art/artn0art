@@ -13,7 +13,8 @@ const { exec } = require('child_process');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const PORT = 4848;
+const BASE_PORT = 4848;
+let activePort = BASE_PORT;
 const STATIC_FILES = {
 '/': { file: 'push3_companion.html', mime: 'text/html; charset=utf-8' },
 '/index.html': { file: 'push3_companion.html', mime: 'text/html; charset=utf-8' },
@@ -95,8 +96,13 @@ return;
 }
 if (cleanPath === '/action' && req.method === 'POST') {
 let body = '';
-req.on('data', chunk => { body += chunk; });
+let tooLarge = false;
+req.on('data', chunk => {
+body += chunk;
+if (body.length > 65536) { tooLarge = true; req.destroy(); }
+});
 req.on('end', () => {
+if (tooLarge) return;
 try {
 const action = JSON.parse(body);
 if (action.cmd === 'set_pillar') {
@@ -107,7 +113,7 @@ broadcast('sync', liveState);
 maxApi.outlet('set_pillar', p);
 } else if (action.cmd === 'open_dwet' || action.cmd === 'open_theorie') {
 const customUrl = process.env.THEORIE_URL;
-openUrlCrossPlatform(customUrl || `http://127.0.0.1:${PORT}/`, '680,700');
+openUrlCrossPlatform(customUrl || `http://127.0.0.1:${activePort}/`, '680,700');
 } else {
 maxApi.outlet(action.cmd, action.val);
 }
@@ -137,22 +143,36 @@ res.writeHead(404);
 res.end();
 });
 server.on('error', (err) => {
+if (err && err.code === 'EADDRINUSE') {
+const nextPort = (activePort >= BASE_PORT && activePort < BASE_PORT + 15) ? activePort + 1 : 0;
+activePort = nextPort;
+maxApi.post("[Launcher] Port occupé, bascule sur :" + (nextPort || "auto") + "\n");
+setTimeout(() => server.listen(nextPort, '127.0.0.1'), 80);
+return;
+}
 maxApi.post("[Launcher] Erreur serveur HTTP: " + err.message + "\n");
 });
-server.listen(PORT, '127.0.0.1', () => {
-maxApi.post("[Launcher] Serveur sync Live <-> Navigateur actif sur http://127.0.0.1:" + PORT + "/\n");
+server.listen(activePort, '127.0.0.1', () => {
+const addr = server.address();
+if (addr && typeof addr === 'object' && addr.port) activePort = addr.port;
+maxApi.post("[Launcher] Serveur sync Live <-> Navigateur actif sur http://127.0.0.1:" + activePort + "/\n");
 });
+setInterval(() => {
+for (const res of sseClients) {
+try { res.write(': ping\n\n'); } catch (e) { sseClients.delete(res); }
+}
+}, 25000).unref();
 maxApi.addHandler('open_browser', () => {
 const now = Date.now();
 if (now - lastLaunchTime < 1000) return;
 lastLaunchTime = now;
-openUrlCrossPlatform(`http://127.0.0.1:${PORT}/`, '680,700');
+openUrlCrossPlatform(`http://127.0.0.1:${activePort}/`, '680,700');
 });
 maxApi.addHandler('open_dwet', () => {
-openUrlCrossPlatform(process.env.THEORIE_URL || `http://127.0.0.1:${PORT}/`, '680,700');
+openUrlCrossPlatform(process.env.THEORIE_URL || `http://127.0.0.1:${activePort}/`, '680,700');
 });
 maxApi.addHandler('open_theorie', () => {
-openUrlCrossPlatform(process.env.THEORIE_URL || `http://127.0.0.1:${PORT}/`, '680,700');
+openUrlCrossPlatform(process.env.THEORIE_URL || `http://127.0.0.1:${activePort}/`, '680,700');
 });
 maxApi.addHandler('sync_pillar', (pillarArg) => {
 const p = normalizePillar(pillarArg);

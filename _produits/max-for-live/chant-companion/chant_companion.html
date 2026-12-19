@@ -312,7 +312,7 @@ svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; strok
   </div>
 
 <script>
-const BASE = "http://127.0.0.1:4851";
+const BASE = (window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : "http://127.0.0.1:4851";
 let currentFreq = 146.8;
 let audioCtx = null;
 let droneOsc = null;

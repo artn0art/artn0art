@@ -34,6 +34,9 @@ lastErrLogged = msg;
 post(msg + "\n");
 }
 }
+function isValidApi(api) {
+return !!(api && Number(api.id) > 0);
+}
 function nowMs() {
 return (new Date()).getTime();
 }
@@ -42,10 +45,10 @@ outlet(2, on ? 1 : 0);
 }
 function getLiveTempo() {
 try {
-if (!songApi || songApi.id === 0) {
+if (!isValidApi(songApi)) {
 songApi = new LiveAPI("live_set");
 }
-if (songApi && songApi.id !== 0) {
+if (isValidApi(songApi)) {
 var t = parseFloat(songApi.get("tempo"));
 if (!isNaN(t) && t > 20) return t;
 }
@@ -121,7 +124,7 @@ setMetroActive(0);
 try {
 var thisDev = new LiveAPI("this_device");
 var parent = new LiveAPI("this_device canonical_parent");
-if (!thisDev || !parent || parent.id === 0) {
+if (!isValidApi(thisDev) || !isValidApi(parent)) {
 emitUI();
 return;
 }
@@ -159,7 +162,7 @@ var pCount = rackApi.getcount("parameters");
 var maxM = Math.min(32, Math.min(visMacros, pCount - 1));
 for (var m = 1; m <= maxM; m++) {
 var mApi = new LiveAPI(rackPath + " parameters " + m);
-if (mApi && mApi.id !== 0) {
+if (isValidApi(mApi)) {
 macroApis.push(mApi);
 }
 }
@@ -211,9 +214,9 @@ function sync_rack() {
 findNextRack();
 }
 function trigger_var(vIdx) {
-if (!rackApi || varCount <= 0) {
+if (!isValidApi(rackApi) || varCount <= 0) {
 findNextRack();
-if (!rackApi || varCount <= 0) return;
+if (!isValidApi(rackApi) || varCount <= 0) return;
 }
 var idx = Math.max(0, Math.min(varCount - 1, parseInt(vIdx, 10) || 0));
 targetVar = idx;

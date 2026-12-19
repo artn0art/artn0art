@@ -490,10 +490,13 @@ outlet(5, p, 0);
 }
 prevPadLeds = {};
 }
+function isValidApi(api) {
+return !!(api && Number(api.id) > 0);
+}
 function initLOM() {
 try {
 liveSetApi = new LiveAPI("live_set");
-if (liveSetApi && liveSetApi.id !== 0) {
+if (isValidApi(liveSetApi)) {
 syncLiveSetScale();
 try {
 scaleObserver = new LiveAPI(onScaleChanged, "live_set");
@@ -515,12 +518,12 @@ post("[Push3-Engine] Attente de la piste Live...\n");
 }
 }
 function syncLiveSetScale() {
-if (!liveSetApi || liveSetApi.id === 0) {
+if (!isValidApi(liveSetApi)) {
 try {
 liveSetApi = new LiveAPI("live_set");
 } catch (e) { post('[Push3] err: ' + e.message + '\n'); }
 }
-if (!liveSetApi || liveSetApi.id === 0) return;
+if (!isValidApi(liveSetApi)) return;
 try {
 var r = liveSetApi.get("root_note");
 var s = liveSetApi.get("scale_name");

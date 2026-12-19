@@ -9,7 +9,7 @@
 **FR (Instagram / Facebook / LinkedIn)** :
 > 🎛️ Je viens de sortir **6 petits devices Max for Live** pensés pour le studio et la scène (Ableton Live 12 & 13 Suite, zéro plugin tiers) :
 >
-> • **Smooth Automator Pro** (`0 €+`, prix libre) — fini les marches d’escalier sur tes automations & macros
+> • **Smooth Automator Pro** (`0 €+`, prix libre) — morphing fluide entre Macro Variations de Racks (jusqu’à 32 macros en Live 13)
 > • **Mastering Check** (`1 €`) — contrôle mono/stéréo et écoute critique en 1 clic
 > • **Joker** (`1 €`) — déclencheur créatif instantané pour casser la routine
 > • **Chant Companion** (`1 €`) — repères et accompagnement pour travailler la voix dans Live
@@ -21,7 +21,7 @@
 
 **EN (Discord Ableton / Reddit r/ableton)** :
 > Just released 6 lightweight, 100% native Max for Live utilities for Live 12 & 13 Suite (macOS & Windows, zero third-party plugins):
-> - **Smooth Automator Pro** (PWYW / Free+) — stair-step-free automation & macro smoothing
+> - **Smooth Automator Pro** (PWYW / Free+) — smooth Rack Macro Variation morphing (up to 32 macros in Live 13, 4 curves, Tempo Sync)
 > - **Mastering Check** (€1) — 1-click mono/stereo & critical listening check
 > - **Joker** (€1) — instant live/composition wildcard prompts
 > - **Chant Companion** (€1) — vocal practice & cue helper inside Live
@@ -35,7 +35,7 @@
 ## 2. Formats courts individuels (Shorts / Reels / TikTok — 15 à 30 s)
 
 ### Smooth Automator Pro (`0 €+`)
-- **Hook** : « Tes automations de filtre sonnent en escalier ? Voici mon patch Max for Live gratuit (prix libre). »
+- **Hook** : « Tes changements de Macro Variations de Rack sautent d’un coup ? Voici mon patch Max for Live gratuit (prix libre) pour les morpher en douceur. »
 - **Lien** : `https://artn0art.gumroad.com/l/smooth-automator-pro`
 
 ### Mastering Check (`1 €`)

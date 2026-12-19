@@ -1,6 +1,6 @@
 /* (c) artn0art — Protected M4L Core · Do not redistribute or reverse-engineer */
 "use strict";
-const API = "http://127.0.0.1:4849";
+const API = (typeof window !== "undefined" && window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : "http://127.0.0.1:4849";
 const MODE_INFO = {
 explorer:   "<strong>EXPLORER</strong> (20–30 min) — Générer sans juger : zéro arrangement, zéro mixage, aucun enjeu de résultat.",
 construire: "<strong>CONSTRUIRE</strong> (60–90 min) — Prendre 1 idée de la banque Explorer → structure & arrangement. Règle des 20 min.",
@@ -322,19 +322,14 @@ ${mental.map(m => `<div style="padding:8px 10px;background:var(--bg);border-radi
 `;
 }
 function renderBoussole() {
-const docsList = [
-"avant-session.md", "antiseche-flow.md", "modes.md", "anti-page-blanche.md",
-"antagonistes.md", "guide-desantis-74-strategies.md", "parcours-flow-creation.md",
-"apres-session.md", "README.md"
-];
 $("boussoleContent").innerHTML = `
 <details class="box" open>
-<summary><span>Les 7 Collections Live 12 (Touches 1 à 7) &amp; 4 Tags Didier</span><span>▸</span></summary>
+<summary><span>Les 7 Collections Live 12/13 (Touches 1 à 7) &amp; 4 Tags repères</span><span>▸</span></summary>
 <table class="info-table">
 <thead><tr><th>Touche</th><th>Couleur</th><th>Collection</th><th>Usage</th></tr></thead>
 <tbody>${COLLECTIONS.map(c => `<tr><td><code>${c[0]}</code></td><td>${c[1]}</td><td><strong>${c[2]}</strong></td><td style="color:var(--muted)">${c[3]}</td></tr>`).join("")}</tbody>
 </table>
-<p style="margin-top:8px;font-size:12.5px;color:var(--muted)">Tags socles <strong>Didier</strong> : <code>#EnCours</code> · <code>#SideBrain</code> · <code>#Signature</code> · <code>#Live</code> · Similarité sonore : icône <code>≈</code></p>
+<p style="margin-top:8px;font-size:12.5px;color:var(--muted)">Tags socles conseillés : <code>#EnCours</code> · <code>#SideBrain</code> · <code>#Signature</code> · <code>#Live</code> · Similarité sonore : icône <code>≈</code></p>
 </details>
 <details class="box">
 <summary><span>Table Énergie × Moment × Mode</span><span>▸</span></summary>

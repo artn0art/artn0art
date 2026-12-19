@@ -7,17 +7,19 @@
 ## Smooth Automator Pro (`/l/smooth-automator-pro`)
 - **Titre** : `Smooth Automator Pro — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/smooth-automator-pro` · **Discover** : `OFF`
-- **Prix conseillé** : `0 €+ (prix libre, suggéré 5 €)`
+- **Prix conseillé** : `0 €+ (prix libre)`
 - **ZIP prêt** : `_produits/max-for-live/smooth-automator-pro-v1.zip`
 - **Description** :
 ```text
-Smooth, stair-step-free automation & macro transitions in Ableton Live 12 & 13 Suite.
+Smooth, stair-step-free Macro Variation morphing for Ableton Live 12 & 13 Racks (up to 32 macros in Live 13, 4 curves, Tempo Sync or ms, 0% CPU at idle).
+Based on the original Smooth Automator concept by Pierre-Antoine Grison (Krazy Baldhead).
 
 Included:
 • smooth-automator-pro.amxd + companion files (keep folder intact)
 • Quick Start guide (LISEZMOI.md)
 
 Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party plugins.
+Also check out Prod2Perf (local touch cockpit for Ableton Live): https://artn0art.com/prod2perf-demo/
 ```
 
 ---
@@ -25,11 +27,11 @@ Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party 
 ## Mastering Check (`/l/mastering-check`)
 - **Titre** : `Mastering Check — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/mastering-check` · **Discover** : `OFF`
-- **Prix conseillé** : `0 €+ (prix libre, suggéré 5 €)`
+- **Prix conseillé** : `1 €`
 - **ZIP prêt** : `_produits/max-for-live/mastering-check-v1.zip`
 - **Description** :
 ```text
-One-click end-of-chain check (mono/stereo, critical listening & reference checks) in Ableton Live.
+One-click end-of-chain critical listening check on your Master track: 8 modes (NORM, MONO, SIDE, SUB <100 Hz, MED 250–2k, HIGH >3k, AURA, TEL) + DIM -12 dB with 12 ms click-free crossfade.
 
 Included:
 • mastering-check.amxd + companion files (keep folder intact)
@@ -43,7 +45,7 @@ Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party 
 ## Joker (`/l/joker`)
 - **Titre** : `Joker — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/joker` · **Discover** : `OFF`
-- **Prix conseillé** : `5 €`
+- **Prix conseillé** : `1 €`
 - **ZIP prêt** : `_produits/max-for-live/joker-v1.zip`
 - **Description** :
 ```text
@@ -61,7 +63,7 @@ Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party 
 ## Chant Companion (`/l/chant-companion`)
 - **Titre** : `Chant Companion — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/chant-companion` · **Discover** : `OFF`
-- **Prix conseillé** : `5 €`
+- **Prix conseillé** : `1 €`
 - **ZIP prêt** : `_produits/max-for-live/chant-companion-v1.zip`
 - **Description** :
 ```text
@@ -79,7 +81,7 @@ Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party 
 ## Push 3 Harmonic Companion (`/l/push3-harmonic-companion`)
 - **Titre** : `Push 3 Harmonic Companion — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/push3-harmonic-companion` · **Discover** : `OFF`
-- **Prix conseillé** : `9 €`
+- **Prix conseillé** : `1 €`
 - **ZIP prêt** : `_produits/max-for-live/push3-harmonic-companion-v1.zip`
 - **Description** :
 ```text
@@ -97,7 +99,7 @@ Requirements: Ableton Live 12 or 13 Suite (with Max for Live). Zero third-party 
 ## Push 3 Finger Drumming (`/l/push3-finger-drumming`)
 - **Titre** : `Push 3 Finger Drumming — Max for Live (Ableton Live 12 & 13)`
 - **URL** : `https://artn0art.gumroad.com/l/push3-finger-drumming` · **Discover** : `OFF`
-- **Prix conseillé** : `7 €`
+- **Prix conseillé** : `1 €`
 - **ZIP prêt** : `_produits/max-for-live/push3-finger-drumming-v1.zip`
 - **Description** :
 ```text

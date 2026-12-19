@@ -207,11 +207,12 @@ svg.p2p-ico { width: 15px; height: 15px; fill: none; stroke: currentColor; strok
       renderSteps(); if (playing) { togglePlay(); togglePlay(); }
     };
     document.getElementById('btnDefi').onclick = () => {
-      fetch('http://127.0.0.1:4850/action', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({cmd:'draw_challenge', val:1}) }).catch(()=>{});
+      const DRUM_API = (window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : 'http://127.0.0.1:4850';
+      fetch(`${DRUM_API}/action`, { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({cmd:'draw_challenge', val:1}) }).catch(()=>{});
     };
 
     try {
-      const sse = new EventSource('http://127.0.0.1:4850/events');
+      const sse = new EventSource(`${(window.location && /^https?:/.test(window.location.protocol)) ? window.location.origin : 'http://127.0.0.1:4850'}/events`);
       sse.addEventListener('sync', e => {
         liveOk = true; document.getElementById('led').classList.add('ok');
         const d = JSON.parse(e.data);
