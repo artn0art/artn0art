@@ -26,7 +26,7 @@ Chaque device Max for Live (`.amxd`) est proposé **individuellement** pour rép
 
 | Device (`.amxd`) | Usage principal | Public idéal | Lien Gumroad |
 | :--- | :--- | :--- | :--- |
-| **`Smooth Automator Pro`** | Lissage et contrôle fluide d’automations sans marches d’escalier | Producteurs, Sound Designers, **Prod2Perf** | [Gratuit (0 €)](https://artn0art.gumroad.com/l/smooth-automator-pro) |
+| **`Smooth Automator Pro`** | Morphing fluide entre Macro Variations de Racks (jusqu’à 32 macros en Live 13, 4 courbes, sync tempo) | Producteurs, Sound Designers, **Prod2Perf** | [Gratuit (0 €)](https://artn0art.gumroad.com/l/smooth-automator-pro) |
 | **`Mastering Check`** | Contrôle rapide en fin de chaîne (mono/stéréo, écoute critique, repères) | Mixage & Mastering dans Live | [Découvrir (1 €)](https://artn0art.gumroad.com/l/mastering-check) |
 | **`Joker`** | Déclencheur créatif et variations instantanées pour casser la routine en live | Performers, Beatmakers, Improvisateurs | [Découvrir (1 €)](https://artn0art.gumroad.com/l/joker) |
 | **`Chant Companion`** | Compagnon dédié au travail vocal, aux repères et à la mise en place voix | Chanteurs, Formateurs, Ateliers | [Découvrir (1 €)](https://artn0art.gumroad.com/l/chant-companion) |
