@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <!-- Option A : Boîtier synthé DIY + code + fer à souder (version enrichie & agrandie) -->
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top cable & audio waveform -->
+    <path d="M 142,202 L 142,148 Q 142,134 156,134 L 204,134 L 216,112 L 230,158 L 246,96 L 262,162 L 276,120 L 288,134 L 314,134" stroke-width="6.5"/>
+    <!-- Soldering iron tip + spark -->
+    <line x1="302" y1="202" x2="344" y2="146" stroke-width="8"/>
+    <line x1="344" y1="146" x2="356" y2="130" stroke-width="5"/>
+    <g stroke-width="4.5">
+      <line x1="364" y1="104" x2="364" y2="118"/>
+      <line x1="384" y1="114" x2="374" y2="124"/>
+      <line x1="392" y1="136" x2="378" y2="136"/>
+      <line x1="382" y1="156" x2="372" y2="148"/>
+      <line x1="342" y1="112" x2="349" y2="122"/>
+    </g>
+
+    <!-- Main hardware chassis -->
+    <rect x="92" y="202" width="328" height="162" rx="22" stroke-width="7.5"/>
+    <!-- Corner screws -->
+    <circle cx="114" cy="224" r="4" fill="#2d5232" stroke="none"/>
+    <circle cx="398" cy="224" r="4" fill="#2d5232" stroke="none"/>
+    <circle cx="114" cy="342" r="4" fill="#2d5232" stroke="none"/>
+    <circle cx="398" cy="342" r="4" fill="#2d5232" stroke="none"/>
+
+    <!-- Code OLED screen -->
+    <rect x="122" y="232" width="136" height="100" rx="12" stroke-width="5.5"/>
+    <polyline points="164,264 144,282 164,300" stroke-width="6"/>
+    <line x1="196" y1="258" x2="182" y2="306" stroke-width="6"/>
+    <polyline points="214,264 234,282 214,300" stroke-width="6"/>
+
+    <!-- 2 Rotary knobs + pointers -->
+    <circle cx="302" cy="262" r="24" stroke-width="5.5"/>
+    <line x1="302" y1="262" x2="288" y2="246" stroke-width="5.5"/>
+    <circle cx="366" cy="262" r="24" stroke-width="5.5"/>
+    <line x1="366" y1="262" x2="366" y2="240" stroke-width="5.5"/>
+
+    <!-- Mini LEDs + Jack socket -->
+    <rect x="282" y="314" width="38" height="14" rx="7" stroke-width="4.5"/>
+    <circle cx="366" cy="321" r="15" stroke-width="5"/>
+    <circle cx="366" cy="321" r="5" fill="#2d5232" stroke="none"/>
+  </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="48" font-weight="900" letter-spacing="2" text-anchor="middle">BRICODAGE</text>
+</svg>

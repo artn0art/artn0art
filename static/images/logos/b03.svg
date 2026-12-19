@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <!-- Option C : Synthé modulaire DIY / Patchbay (façon Push 3, très géométrique) -->
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Eurorack frame -->
+    <rect x="88" y="106" width="336" height="252" rx="20" stroke-width="7.5"/>
+    <!-- Module dividers -->
+    <line x1="200" y1="106" x2="200" y2="358" stroke-width="4.5"/>
+    <line x1="312" y1="106" x2="312" y2="358" stroke-width="4.5"/>
+
+    <!-- Module 1 (Left): Code screen + 2 jacks -->
+    <rect x="108" y="128" width="72" height="72" rx="10" stroke-width="5"/>
+    <polyline points="131,154 119,164 131,174" stroke-width="4.5"/>
+    <line x1="148" y1="150" x2="140" y2="178" stroke-width="4.5"/>
+    <polyline points="157,154 169,164 157,174" stroke-width="4.5"/>
+    <circle cx="128" cy="242" r="14" stroke-width="4.5"/>
+    <circle cx="164" cy="242" r="14" stroke-width="4.5"/>
+    <circle cx="128" cy="304" r="14" stroke-width="4.5"/>
+    <circle cx="128" cy="304" r="4" fill="#2d5232" stroke="none"/>
+    <circle cx="164" cy="304" r="14" stroke-width="4.5"/>
+    <circle cx="164" cy="304" r="4" fill="#2d5232" stroke="none"/>
+
+    <!-- Module 2 (Center): Waveform scope + big knob -->
+    <rect x="218" y="128" width="76" height="58" rx="9" stroke-width="5"/>
+    <path d="M 226,157 L 238,157 L 245,140 L 254,174 L 264,138 L 273,166 L 280,157 L 286,157" stroke-width="4.5"/>
+    <circle cx="256" cy="244" r="30" stroke-width="5.5"/>
+    <line x1="256" y1="244" x2="274" y2="226" stroke-width="5.5"/>
+    <circle cx="236" cy="316" r="12" stroke-width="4.5"/>
+    <circle cx="276" cy="316" r="12" stroke-width="4.5"/>
+
+    <!-- Module 3 (Right): 3 Sliders + LEDs -->
+    <line x1="338" y1="138" x2="338" y2="276" stroke-width="5"/>
+    <rect x="328" y="176" width="20" height="14" rx="4" fill="#f8f7f3" stroke-width="4.5"/>
+    <line x1="368" y1="138" x2="368" y2="276" stroke-width="5"/>
+    <rect x="358" y="216" width="20" height="14" rx="4" fill="#f8f7f3" stroke-width="4.5"/>
+    <line x1="398" y1="138" x2="398" y2="276" stroke-width="5"/>
+    <rect x="388" y="156" width="20" height="14" rx="4" fill="#f8f7f3" stroke-width="4.5"/>
+    <circle cx="348" cy="316" r="12" stroke-width="4.5"/>
+    <circle cx="388" cy="316" r="12" stroke-width="4.5"/>
+
+    <!-- Patch cable arcing across -->
+    <path d="M 164,304 C 194,344 244,344 276,316" stroke-width="5.5" stroke-dasharray="1,0"/>
+  </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="48" font-weight="900" letter-spacing="2" text-anchor="middle">BRICODAGE</text>
+</svg>

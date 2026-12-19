@@ -29,4 +29,21 @@
   {{ with .Content }}
     <div class="catalog-extra prose dark:prose-invert">{{ . }}</div>
   {{ end }}
+
+  <div class="home-ambiance-bar">
+    <button type="button" id="artn0artAmbianceBtn" class="home-ambiance-btn" aria-label="Changer la couleur et les variantes de logos">
+      <span aria-hidden="true">↻</span> <span id="artn0artAmbianceLabel">Changer d’ambiance</span>
+    </button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="foret">🌲 Forêt</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="indigo">🌌 Indigo</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="terracotta">☀️ Terracotta</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="petrole">🌊 Pétrole</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="prune">🪩 Prune</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="horreur">🩸 Horreur</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="sexy">⚡ Sexy</button>
+    <button type="button" class="home-ambiance-quick" data-set-ambiance="geek">👾 Geek</button>
+  </div>
 </div>
+<link rel="stylesheet" href="{{ "/css/theme-fx.css" | relURL }}">
+<script src="{{ "/js/home-randomizer.js" | relURL }}" defer></script>
+<script src="{{ "/js/theme-fx.js" | relURL }}" defer></script>

@@ -1,0 +1,418 @@
+/* artn0art — Personnalités & Easter Eggs par ambiance (theme-fx.css) */
+
+#themeFxLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.catalog-page {
+  position: relative;
+  z-index: 2;
+}
+
+/* ==================== 1. HORREUR (Fond propre + tache localisée + hache) ==================== */
+/* Fond volontairement sobre : pas de vignette lourde ni de rayures VHS */
+
+.fx-blood-spot {
+  position: absolute;
+  top: 0;
+  width: 54px;
+  height: 22px;
+  pointer-events: none;
+  z-index: 9;
+  filter: drop-shadow(0 3px 5px rgba(100, 0, 10, 0.7));
+}
+
+.fx-ooze-drop {
+  position: absolute;
+  top: 12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: radial-gradient(circle at 35% 30%, #ff4d5a, #b91c1c 65%, #450a0a);
+  pointer-events: none;
+  z-index: 9;
+  opacity: 0;
+  transform-origin: top center;
+}
+
+.fx-ooze-drop.is-falling {
+  animation: fxOozeDrip 2.8s cubic-bezier(0.45, 0.02, 0.75, 0.9) forwards;
+}
+
+@keyframes fxOozeDrip {
+  0%   { opacity: 0; transform: translateY(0) scale(0.4, 0.5); }
+  22%  { opacity: 0.95; transform: translateY(4px) scale(1.15, 1.45); }
+  38%  { opacity: 0.95; transform: translateY(8px) scale(0.95, 1.85); }
+  100% { opacity: 0; transform: translateY(155px) scale(0.85, 2.3); }
+}
+
+/* Patine discrète sur les cartes en mode Horreur (plus de coulures uniformes partout) */
+html[data-ambiance="horreur"] .device-card {
+  position: relative;
+  overflow: visible !important;
+  box-shadow: 0 10px 28px rgba(153, 27, 27, 0.24);
+}
+
+.fx-horror-axe {
+  position: absolute;
+  top: -34px;
+  right: -22px;
+  width: 96px;
+  height: 96px;
+  z-index: 8;
+  pointer-events: none;
+  transform: rotate(-10deg);
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.78));
+  transition: transform 180ms ease;
+}
+
+.device-card:hover .fx-horror-axe {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+/* ==================== 2. GEEK (Matrix filigrane, Terminal, Snake, Warp Zone) ==================== */
+#fxMatrixCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.09;
+  z-index: 1;
+}
+
+.fx-geek-console {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 50;
+  width: min(320px, calc(100vw - 32px));
+  background: rgba(5, 15, 9, 0.94);
+  border: 1px solid rgba(34, 255, 136, 0.5);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 16px rgba(34, 255, 136, 0.16);
+  color: #22ff88;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  overflow: hidden;
+}
+
+.fx-geek-console__bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  background: rgba(34, 255, 136, 0.12);
+  border-bottom: 1px solid rgba(34, 255, 136, 0.25);
+  font-weight: 700;
+}
+
+.fx-geek-console__log {
+  max-height: 84px;
+  overflow-y: auto;
+  padding: 6px 10px 4px;
+  line-height: 1.4;
+  color: #86efac;
+}
+
+.fx-geek-console__form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px 8px;
+}
+
+.fx-geek-console__input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: #22ff88;
+  font: inherit;
+}
+
+/* Modales (Snake, Warp Zone, Sexy Polaroid) */
+.fx-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(4, 7, 10, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.fx-modal {
+  position: relative;
+  width: min(440px, 100%);
+  border-radius: 16px;
+  padding: 18px;
+  background: #07140d;
+  color: #d8fce8;
+  border: 1px solid rgba(34, 255, 136, 0.55);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.7);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.fx-modal--sexy {
+  background: linear-gradient(155deg, #21072b 0%, #120418 100%);
+  border-color: #ff2a9d;
+  color: #fff0f8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  box-shadow: 0 0 40px rgba(255, 42, 157, 0.42), 0 22px 60px rgba(0, 0, 0, 0.75);
+  text-align: center;
+}
+
+.fx-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: 8px;
+  padding: 3px 9px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+#fxSnakeCanvas {
+  display: block;
+  margin: 10px auto;
+  background: #030a06;
+  border: 1px solid #22ff88;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+.fx-snake-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.fx-snake-pad button {
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(34, 255, 136, 0.5);
+  background: rgba(34, 255, 136, 0.12);
+  color: #22ff88;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.fx-warp-links {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.fx-warp-links a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(34, 255, 136, 0.45);
+  background: rgba(34, 255, 136, 0.08);
+  color: #22ff88;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.fx-warp-links a:hover {
+  background: #22ff88;
+  color: #05110a;
+}
+
+/* ==================== 3. SEXY FLASHY (Néon, Paillettes, Polaroid caché) ==================== */
+.fx-sexy-sparkle {
+  position: fixed;
+  font-size: 16px;
+  opacity: 0;
+  pointer-events: none;
+  animation: fxFloatUp linear infinite;
+}
+
+@keyframes fxFloatUp {
+  0% { transform: translateY(105vh) rotate(0deg) scale(0.8); opacity: 0; }
+  15% { opacity: 0.32; }
+  85% { opacity: 0.26; }
+  100% { transform: translateY(-10vh) rotate(120deg) scale(1); opacity: 0; }
+}
+
+.fx-sexy-trigger {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  border: 1px solid #ff2a9d;
+  background: linear-gradient(135deg, #ff2a9d, #9333ea);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(255, 42, 157, 0.55);
+  animation: fxPulseSexy 2.2s ease-in-out infinite;
+}
+
+@keyframes fxPulseSexy {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.fx-polaroid {
+  margin: 12px auto 8px;
+  padding: 10px 10px 26px;
+  background: #fff8fc;
+  color: #2e0738;
+  border-radius: 6px;
+  max-width: 300px;
+  transform: rotate(-2deg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+}
+
+.fx-polaroid img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 3px;
+  display: block;
+}
+
+.fx-polaroid__cap {
+  margin-top: 10px;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+/* ==================== 4. SIGNATURES THÉMATIQUES (Forêt, Indigo, Terracotta, Pétrole, Prune) ==================== */
+.fx-theme-pill {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  border: 1px solid color-mix(in srgb, var(--visit-ink, #2d5232) 40%, transparent);
+  background: var(--visit-paper, #f8f7f3);
+  color: var(--visit-ink, #2d5232);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 0.79rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+  transition: transform 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.fx-theme-pill:hover { transform: translateY(-1px); }
+
+.fx-theme-pill.is-on {
+  background: var(--visit-ink, #2d5232);
+  color: var(--visit-paper, #f8f7f3);
+  border-color: var(--visit-ink, #2d5232);
+}
+
+/* Forêt : 3 petites feuilles flottantes très douces */
+.fx-leaf {
+  position: fixed;
+  top: -24px;
+  font-size: 15px;
+  opacity: 0;
+  pointer-events: none;
+  animation: fxLeafDrift linear infinite;
+}
+
+@keyframes fxLeafDrift {
+  0%   { transform: translate(0, -10px) rotate(0deg); opacity: 0; }
+  12%  { opacity: 0.45; }
+  50%  { transform: translate(36px, 50vh) rotate(140deg); opacity: 0.35; }
+  88%  { opacity: 0.3; }
+  100% { transform: translate(-20px, 106vh) rotate(290deg); opacity: 0; }
+}
+
+/* Indigo : étoile filante poétique occasionnelle + constellation au clic */
+.fx-shooting-star {
+  position: fixed;
+  width: 90px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(30, 58, 95, 0), rgba(30, 58, 95, 0.75));
+  border-radius: 999px;
+  pointer-events: none;
+  animation: fxShoot 1.3s ease-out forwards;
+}
+
+@keyframes fxShoot {
+  0%   { transform: translate(0, 0) rotate(22deg); opacity: 0; }
+  20%  { opacity: 0.85; }
+  100% { transform: translate(260px, 105px) rotate(22deg); opacity: 0; }
+}
+
+.fx-star-dot {
+  position: fixed;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #1e3a5f;
+  opacity: 0.45;
+  pointer-events: none;
+  animation: fxTwinkle 2.6s ease-in-out infinite;
+}
+
+@keyframes fxTwinkle {
+  0%, 100% { opacity: 0.18; transform: scale(0.8); }
+  50%      { opacity: 0.7; transform: scale(1.25); }
+}
+
+/* Pétrole : anneau sonar océanique au clic */
+.fx-sonar-ring {
+  position: fixed;
+  right: 48px;
+  bottom: 34px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #164e63;
+  pointer-events: none;
+  animation: fxSonar 1.8s ease-out forwards;
+}
+
+@keyframes fxSonar {
+  0%   { transform: translate(50%, 50%) scale(1); opacity: 0.7; }
+  100% { transform: translate(50%, 50%) scale(18); opacity: 0; }
+}
+
+/* Prune : légère pulsation de bordure au tempo en mode Groove */
+html.fx-groove-pulse .device-card {
+  border-color: rgba(88, 47, 104, 0.48) !important;
+  box-shadow: 0 8px 24px rgba(88, 47, 104, 0.16);
+}
+
+/* Raccourcis ambiances à côté du bouton ↻ Ambiance */
+.home-ambiance-bar {
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.home-ambiance-quick {
+  appearance: none;
+  border: 1px solid color-mix(in srgb, var(--visit-ink, #2d5232) 25%, transparent);
+  background: var(--visit-paper, #f8f7f3);
+  color: var(--visit-ink, #2d5232);
+  border-radius: 999px;
+  padding: 0.38rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-ambiance-quick:hover {
+  border-color: var(--visit-ink, #2d5232);
+}

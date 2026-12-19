@@ -6,7 +6,7 @@ showBreadcrumbs: true
 hideCTA: true
 weight: 10
 icon: "🎛️"
-image: "/images/prod2perf-ipad.png"
+image: "/images/prod2perf-manuel/mixer.webp"
 price: "Dès 9 € (Early Bird · au lieu de 15 €)"
 status: "Accès anticipé · V1.0.7"
 gumroad: "https://artn0art.gumroad.com/l/prod2perf"
@@ -616,7 +616,7 @@ aliases:
 
 <div class="p2l-gallery" id="apercu">
   <div class="p2l-gallery-stage" id="p2l-stage" title="Cliquer pour agrandir">
-    <img id="p2l-main-img" src="/images/prod2perf-ipad.png" alt="Split Screen iPad : Clips en haut, Arrangement en bas" />
+    <img id="p2l-main-img" src="/images/prod2perf-ipad.webp" alt="Split Screen iPad : Clips en haut, Arrangement en bas" />
     <button type="button" class="p2l-gallery-nav p2l-gallery-nav--prev" id="p2l-prev" aria-label="Vue précédente">‹</button>
     <button type="button" class="p2l-gallery-nav p2l-gallery-nav--next" id="p2l-next" aria-label="Vue suivante">›</button>
   </div>
@@ -625,16 +625,16 @@ aliases:
     <span class="p2l-gallery-hint">Clique sur une vignette ou sur l’image pour agrandir</span>
   </div>
   <div class="p2l-gallery-thumbs" id="p2l-thumbs" role="tablist" aria-label="Vues Prod2Perf">
-    <button type="button" class="p2l-thumb is-active" data-src="/images/prod2perf-ipad.png" data-title="Split Screen" data-desc="Clips en haut, Arrangement en bas sur iPad"><img src="/images/prod2perf-ipad.png" alt="Split Screen" loading="lazy" /><span>Split Screen</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clips.png" data-title="Clips" data-desc="Grille Session tactile pour lancer clips et scènes"><img src="/images/prod2perf-manuel/clips.png" alt="Clips" loading="lazy" /><span>Clips</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/arrange.png" data-title="Arrangement" data-desc="Vraie timeline tactile : boucles, zoom et repères Locators"><img src="/images/prod2perf-manuel/arrange.png" alt="Arrangement" loading="lazy" /><span>Arrangement</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/mixer.png" data-title="Mixer" data-desc="Faders absolus/relatifs, Pan, Mute/Solo et Sends A–D"><img src="/images/prod2perf-manuel/mixer.png" alt="Mixer" loading="lazy" /><span>Mixer</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/device.png" data-title="Devices &amp; FX" data-desc="Contrôle tactile des effets et instruments Live"><img src="/images/prod2perf-manuel/device.png" alt="Devices" loading="lazy" /><span>Devices &amp; FX</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/keys.png" data-title="Keys &amp; Pads" data-desc="Clavier, gammes verrouillées et Drum Pads"><img src="/images/prod2perf-manuel/keys.png" alt="Keys" loading="lazy" /><span>Keys &amp; Pads</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/studio-stock-ipad.png" data-title="Studio &amp; XY" data-desc="Surfaces sur mesure et pavé XY 4 balles"><img src="/images/prod2perf-manuel/studio-stock-ipad.png" alt="Studio XY" loading="lazy" /><span>Studio &amp; XY</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/prompt.png" data-title="Prompteur" data-desc="Tops de scène et coms In-Ears en grand format"><img src="/images/prod2perf-manuel/prompt.png" alt="Prompteur" loading="lazy" /><span>Prompteur</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clip-editor-notes.png" data-title="Piano Roll" data-desc="Édition de notes MIDI directement au doigt"><img src="/images/prod2perf-manuel/clip-editor-notes.png" alt="Piano Roll" loading="lazy" /><span>Piano Roll</span></button>
-    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/iphone-perf.png" data-title="Mode Perf" data-desc="Cockpit scène épuré sur iPhone &amp; iPad"><img src="/images/prod2perf-manuel/iphone-perf.png" alt="Mode Perf" loading="lazy" /><span>Mode Perf</span></button>
+    <button type="button" class="p2l-thumb is-active" data-src="/images/prod2perf-ipad.webp" data-title="Split Screen" data-desc="Clips en haut, Arrangement en bas sur iPad"><img src="/images/prod2perf-ipad.webp" alt="Split Screen" loading="lazy" /><span>Split Screen</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clips.webp" data-title="Clips" data-desc="Grille Session tactile pour lancer clips et scènes"><img src="/images/prod2perf-manuel/clips.webp" alt="Clips" loading="lazy" /><span>Clips</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/arrange.webp" data-title="Arrangement" data-desc="Vraie timeline tactile : boucles, zoom et repères Locators"><img src="/images/prod2perf-manuel/arrange.webp" alt="Arrangement" loading="lazy" /><span>Arrangement</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/mixer.webp" data-title="Mixer" data-desc="Faders absolus/relatifs, Pan, Mute/Solo et Sends A–D"><img src="/images/prod2perf-manuel/mixer.webp" alt="Mixer" loading="lazy" /><span>Mixer</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/device.webp" data-title="Devices &amp; FX" data-desc="Contrôle tactile des effets et instruments Live"><img src="/images/prod2perf-manuel/device.webp" alt="Devices" loading="lazy" /><span>Devices &amp; FX</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/keys.webp" data-title="Keys &amp; Pads" data-desc="Clavier, gammes verrouillées et Drum Pads"><img src="/images/prod2perf-manuel/keys.webp" alt="Keys" loading="lazy" /><span>Keys &amp; Pads</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/studio-stock-ipad.webp" data-title="Studio &amp; XY" data-desc="Surfaces sur mesure et pavé XY 4 balles"><img src="/images/prod2perf-manuel/studio-stock-ipad.webp" alt="Studio XY" loading="lazy" /><span>Studio &amp; XY</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/prompt.webp" data-title="Prompteur" data-desc="Tops de scène et coms In-Ears en grand format"><img src="/images/prod2perf-manuel/prompt.webp" alt="Prompteur" loading="lazy" /><span>Prompteur</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/clip-editor-notes.webp" data-title="Piano Roll" data-desc="Édition de notes MIDI directement au doigt"><img src="/images/prod2perf-manuel/clip-editor-notes.webp" alt="Piano Roll" loading="lazy" /><span>Piano Roll</span></button>
+    <button type="button" class="p2l-thumb" data-src="/images/prod2perf-manuel/iphone-perf.webp" data-title="Mode Perf" data-desc="Cockpit scène épuré sur iPhone &amp; iPad"><img src="/images/prod2perf-manuel/iphone-perf.webp" alt="Mode Perf" loading="lazy" /><span>Mode Perf</span></button>
   </div>
 </div>
 
@@ -1043,3 +1043,38 @@ aliases:
     <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Clé Bêta (90 j)</a>
   </div>
 </div>
+
+<div class="p2l-sticky-bar" id="p2lStickyBar" aria-label="Accès rapide Prod2Perf">
+  <div class="p2l-sticky-bar__info">
+    <strong>Prod2Perf V1.0.7</strong> · Dès 9 € <span>(Early Bird · zéro abonnement)</span>
+  </div>
+  <div class="p2l-sticky-bar__actions">
+    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--ghost" href="#demo">Démo live</a>
+    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">Obtenir — 9 €</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var bar = document.getElementById('p2lStickyBar');
+  var hero = document.querySelector('.p2l-hero');
+  var bottom = document.querySelector('.p2l-buy-bottom');
+  if (!bar || !hero) return;
+  var heroVisible = true;
+  var bottomVisible = false;
+  function update() {
+    bar.classList.toggle('is-visible', !heroVisible && !bottomVisible);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.target === hero) heroVisible = e.isIntersecting;
+        if (e.target === bottom) bottomVisible = e.isIntersecting;
+      });
+      update();
+    }, { threshold: 0.1 });
+    io.observe(hero);
+    if (bottom) io.observe(bottom);
+  }
+})();
+</script>

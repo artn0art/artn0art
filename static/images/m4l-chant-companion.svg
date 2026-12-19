@@ -1,36 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161f2c"/>
+      <stop offset="0%" stop-color="#140d15"/>
+      <stop offset="100%" stop-color="#271426"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="vocalWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <rect width="800" height="500" fill="url(#glow)"/>
-  <rect x="24" y="24" width="752" height="452" rx="20" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="2"/>
-  <rect x="48" y="46" width="176" height="30" rx="15" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.45"/>
-  <text x="136" y="66" fill="#a78bfa" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" text-anchor="middle">MAX FOR LIVE · 1 €</text>
-  
-  <g stroke="#a78bfa" stroke-width="10" stroke-linecap="round">
-    <line x1="190" y1="230" x2="190" y2="230"/>
-    <line x1="225" y1="205" x2="225" y2="255"/>
-    <line x1="260" y1="175" x2="260" y2="285"/>
-    <line x1="295" y1="195" x2="295" y2="265"/>
-    <line x1="330" y1="145" x2="330" y2="315"/>
-    <line x1="365" y1="165" x2="365" y2="295"/>
-    <line x1="400" y1="125" x2="400" y2="335" stroke="#c4b5fd"/>
-    <line x1="435" y1="160" x2="435" y2="300"/>
-    <line x1="470" y1="140" x2="470" y2="320"/>
-    <line x1="505" y1="185" x2="505" y2="275"/>
-    <line x1="540" y1="170" x2="540" y2="290"/>
-    <line x1="575" y1="205" x2="575" y2="255"/>
-    <line x1="610" y1="225" x2="610" y2="235"/>
-  </g>
+  <rect x="44" y="42" width="712" height="416" rx="14" fill="#1e1722" stroke="#3f2b45" stroke-width="2"/>
+  <rect x="44" y="42" width="712" height="44" rx="14" fill="#291f2f"/>
+  <rect x="44" y="70" width="712" height="16" fill="#291f2f"/>
+  <circle cx="72" cy="64" r="7" fill="#f472b6"/>
+  <text x="92" y="69" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="700">Chant Companion.amxd</text>
+  <rect x="640" y="53" width="96" height="22" rx="11" fill="#f472b6" fill-opacity="0.18" stroke="#f472b6" stroke-opacity="0.5"/>
+  <text x="688" y="68" fill="#f9a8d4" font-family="-apple-system,sans-serif" font-size="11" font-weight="800" text-anchor="middle">VOIX &amp; ATELIER</text>
 
-  <text x="400" y="408" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="30" font-weight="800" text-anchor="middle">Chant Companion</text>
-  <text x="400" y="440" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="500" text-anchor="middle">Travail vocal, repères &amp; mise en place voix</text>
+  <!-- Pitch & Tessitura Monitor -->
+  <rect x="68" y="108" width="440" height="226" rx="10" fill="#120d15" stroke="#3b2842" stroke-width="1.5"/>
+  <text x="88" y="134" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">PITCH &amp; JUSTESSE EN DIRECT</text>
+  <text x="488" y="134" fill="#22c55e" font-family="ui-monospace,monospace" font-size="12" font-weight="700" text-anchor="end">A4 · 440.2 Hz (+0.8¢)</text>
+  <!-- Reference note lanes -->
+  <line x1="68" y1="184" x2="508" y2="184" stroke="#2d1f33" stroke-width="1"/>
+  <line x1="68" y1="224" x2="508" y2="224" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="68" y1="264" x2="508" y2="264" stroke="#2d1f33" stroke-width="1"/>
+  <text x="82" y="220" fill="#f9a8d4" font-family="ui-monospace,monospace" font-size="11">LA 4</text>
+  <!-- Vocal pitch contour -->
+  <path d="M 118,260 C 156,258 176,226 218,224 C 258,222 276,227 316,224 C 356,221 384,188 430,186 C 456,185 474,218 492,224" fill="none" stroke="url(#vocalWave)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="492" cy="224" r="7" fill="#f472b6"/>
+  <text x="88" y="316" fill="#cbd5e1" font-family="-apple-system,sans-serif" font-size="12">Gamme : <tspan fill="#f9a8d4" font-weight="700">La mineur</tspan> · Tempo : <tspan fill="#f8fafc" font-weight="700">96 BPM</tspan></text>
+
+  <!-- Right Cue / Section Card -->
+  <rect x="526" y="108" width="206" height="226" rx="10" fill="#17111b" stroke="#3b2842" stroke-width="1.5"/>
+  <text x="546" y="136" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">REPÈRES VOCAUX</text>
+  <rect x="546" y="152" width="166" height="36" rx="7" fill="#f472b6"/>
+  <text x="629" y="175" fill="#160a14" font-family="-apple-system,sans-serif" font-size="13" font-weight="800" text-anchor="middle">REFRAIN · MES. 17</text>
+  <rect x="546" y="198" width="166" height="34" rx="7" fill="#271b2d"/>
+  <text x="629" y="220" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12" font-weight="600" text-anchor="middle">Respiration : 2 temps</text>
+  <rect x="546" y="242" width="166" height="34" rx="7" fill="#271b2d"/>
+  <text x="629" y="264" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12" font-weight="600" text-anchor="middle">Bourdon : La 3 (ON)</text>
+  <rect x="546" y="286" width="166" height="34" rx="7" fill="#271b2d"/>
+  <text x="629" y="308" fill="#cbd5e1" font-family="-apple-system,sans-serif" font-size="12" font-weight="600" text-anchor="middle">Boucle travail : 4 mes.</text>
+
+  <!-- Bottom Lyrics / Warmup Bar -->
+  <rect x="68" y="352" width="664" height="82" rx="10" fill="#17111b" stroke="#3b2842" stroke-width="1.5"/>
+  <text x="90" y="384" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">EXERCICE ACTIF</text>
+  <text x="90" y="414" fill="#f8fafc" font-family="-apple-system,sans-serif" font-size="17" font-weight="700">Échauffement tierces + repère harmonique synchronisé à Ableton Live</text>
 </svg>

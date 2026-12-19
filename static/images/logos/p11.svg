@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="148" y="90" width="216" height="268" rx="22" stroke-width="7.5"/>
+      <circle cx="256" cy="158" r="30" stroke-width="6"/><circle cx="256" cy="158" r="9" fill="#2d5232" stroke="none"/>
+      <circle cx="256" cy="268" r="62" stroke-width="7"/><circle cx="256" cy="268" r="22" stroke-width="5"/>
+    </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="52" font-weight="900" letter-spacing="2" text-anchor="middle">PROD</text>
+  
+</svg>

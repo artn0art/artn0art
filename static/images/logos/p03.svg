@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <!-- PROD C : Fenêtre DAW / Arrangement pistes & ondes -->
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="86" y="102" width="340" height="252" rx="20" stroke-width="7.5"/>
+    <!-- Transport bar -->
+    <line x1="86" y1="154" x2="426" y2="154" stroke-width="5"/>
+    <polygon points="114,120 114,140 134,130" fill="#2d5232" stroke="none"/>
+    <rect x="146" y="122" width="16" height="16" rx="3" stroke-width="4"/>
+    <circle cx="182" cy="130" r="8" stroke-width="4"/>
+    <rect x="220" y="118" width="90" height="24" rx="6" stroke-width="4"/>
+    <line x1="240" y1="130" x2="290" y2="130" stroke-width="4"/>
+
+    <!-- 3 Arrangement tracks -->
+    <rect x="110" y="176" width="150" height="40" rx="8" stroke-width="5"/>
+    <path d="M 124,196 L 144,196 L 154,184 L 166,208 L 178,184 L 190,206 L 202,196 L 246,196" stroke-width="4"/>
+    <rect x="278" y="176" width="124" height="40" rx="8" stroke-width="5"/>
+
+    <rect x="148" y="232" width="254" height="40" rx="8" stroke-width="5"/>
+    <line x1="168" y1="246" x2="206" y2="246" stroke-width="5"/>
+    <line x1="224" y1="258" x2="270" y2="258" stroke-width="5"/>
+    <line x1="290" y1="246" x2="344" y2="246" stroke-width="5"/>
+
+    <rect x="110" y="288" width="212" height="40" rx="8" stroke-width="5"/>
+    <path d="M 126,314 Q 176,294 226,314 T 306,302" stroke-width="4.5"/>
+
+    <!-- Playhead line -->
+    <line x1="256" y1="154" x2="256" y2="354" stroke-width="4" stroke-dasharray="6,6"/>
+  </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="56" font-weight="900" letter-spacing="3" text-anchor="middle">PROD</text>
+</svg>
