@@ -6,16 +6,17 @@ showBreadcrumbs: true
 hideCTA: true
 weight: 20
 icon: "🔊"
-image: "/images/tellurack-eq.png"
+image: "/images/tellurack-eq-card.webp"
 price: "2 €"
 status: "Prêt"
+boutiqueTags: "studio live"
 # Remplace par ton URL Gumroad après création du produit :
 gumroad: "https://artn0art.gumroad.com/l/tellurack"
 ---
 
 ## Les basses façon Rumble — sans UVI
 
-![Tellurack — EQ multibande 3 bandes (L · M · H) Ableton Live 13 + Max for Live](/images/tellurack-eq.png)
+![Tellurack — EQ multibande 3 bandes (L · M · H) Ableton Live 13 + Max for Live](/images/tellurack-eq.webp)
 
 **Tellurack** est un Instrument Rack Ableton : trois bandes (Body · Character · Air), crossovers propres, contrôle XY. Tu construis 808, Reese, claviers lourds et UK bass avec les instruments natifs Live 12 & Live 13. *(Pilotable aussi au doigt sur iPad via le module XY de [Prod2Perf](/boutique/prod2perf/).)*
 

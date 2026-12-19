@@ -5,7 +5,13 @@ featured:
   - id: boutique
     href: /boutique/
     title: Boutique
-    image: /images/prod2perf-ipad.png
+    image: /images/prod2perf-manuel/mixer.webp
+    variants:
+      - /images/prod2perf-manuel/mixer.webp
+      - /images/prod2perf-manuel/clips.webp
+      - /images/prod2perf-manuel/device.webp
+      - /images/prod2perf-manuel/keys.webp
+      - /images/prod2perf-manuel/studio-stock-ipad.webp
     status: "Prod2Perf · Tellurack · 6 M4L"
     description: "Outils Ableton Live 12/13 : Prod2Perf, Tellurack et 6 devices Max for Live."
 
@@ -13,7 +19,16 @@ featured:
     href: /projets/jukbike/
     title: Jukbike
     hideTitle: true
-    image: /images/logo_jukbike.webp
+    image: /images/logos/jukbike-studio-6.webp
+    variants:
+      - /images/logos/jukbike-studio-1-mask.png
+      - /images/logos/jukbike-studio-2-mask.png
+      - /images/logos/jukbike-studio-4-mask.png
+      - /images/logos/jukbike-studio-6-mask.png
+      - /images/logos/jukbike-studio-7-mask.png
+      - /images/logos/jukbike-studio-11-mask.png
+      - /images/logos/jukbike-studio-12-mask.png
+      - /images/logos/k001.svg
     status: "Plaquette"
     statusHref: "/documents/jukbike-plaquette-2026.pdf"
     description: "Le vélo disco mobile."
@@ -22,7 +37,16 @@ featured:
     href: /dj/
     title: "DJ"
     hideTitle: true
-    image: /images/logo_dj.webp
+    image: /images/logos/d01.svg
+    variants:
+      - /images/logos/d01.svg
+      - /images/logos/d03.svg
+      - /images/logos/d04.svg
+      - /images/logos/d06.svg
+      - /images/logos/d10.svg
+      - /images/logos/d11.svg
+      - /images/logos/d13.svg
+      - /images/logos/d15.svg
     status: "Plaquette"
     statusHref: "/documents/dj-plaquette-2026.pdf"
     description: "Hip-hop electropical, mais pas que…"
@@ -31,7 +55,19 @@ featured:
     href: /mao/
     title: "Prod"
     hideTitle: true
-    image: /images/logo_production.webp
+    image: /images/logos/p01.svg
+    variants:
+      - /images/logos/p01.svg
+      - /images/logos/p02.svg
+      - /images/logos/p03.svg
+      - /images/logos/p04.svg
+      - /images/logos/p05.svg
+      - /images/logos/p06.svg
+      - /images/logos/p08.svg
+      - /images/logos/p09.svg
+      - /images/logos/p11.svg
+      - /images/logos/p12.svg
+      - /images/logos/p13.svg
     status: "Plaquette"
     statusHref: "/documents/production-plaquette-2026.pdf"
     description: "Production & création sonore cinématique : Ableton Live, Push, Move, Max for Live."
@@ -41,7 +77,13 @@ featured:
     href: /bricodage/
     title: "Bricodage"
     hideTitle: true
-    image: /images/logo_bricodage.webp
+    image: /images/logos/b01.svg
+    variants:
+      - /images/logos/b01.svg
+      - /images/logos/b02.svg
+      - /images/logos/b03.svg
+      - /images/logos/b11.svg
+      - /images/logos/b15.svg
     status: "Plaquette"
     statusHref: "/documents/bricodage-plaquette-2026.pdf"
     description: "Code, électronique et objets sonores : livre musical, vélo disco, interfaces DIY."

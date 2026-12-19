@@ -1,7 +1,7 @@
 {{ $p := . }}
 <div class="device-card" id="device-{{ $p.id }}">
   <a href="{{ $p.href }}" class="device-card-link-overlay" aria-label="Voir le projet : {{ $p.title }}"></a>
-  <div class="device-thumb">
+  <div class="device-thumb"{{ with $p.variants }} data-variants='{{ . | jsonify }}'{{ end }}>
     <img src="{{ $p.image }}" alt="Aperçu visuel : {{ $p.title }} — {{ $p.description }}" loading="lazy" decoding="async" width="800" height="600" />
   </div>
   <div class="device-body">

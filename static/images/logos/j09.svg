@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="174" cy="272" r="54" stroke-width="7.5"/>
+      <circle cx="174" cy="272" r="18" stroke-width="4"/>
+      <circle cx="338" cy="252" r="54" stroke-width="7.5"/>
+      <circle cx="338" cy="252" r="18" stroke-width="4"/>
+      <line x1="228" y1="272" x2="228" y2="132" stroke-width="8"/>
+      <line x1="392" y1="252" x2="392" y2="112" stroke-width="8"/>
+      <line x1="228" y1="132" x2="392" y2="112" stroke-width="11"/>
+      <line x1="228" y1="164" x2="392" y2="144" stroke-width="6"/>
+    </g>
+  <text x="256" y="394" fill="#2d5232" font-family="'Cooper Black','Arial Rounded MT Bold','Trebuchet MS',sans-serif" font-size="54" font-weight="900" letter-spacing="2" text-anchor="middle">Jukbike</text>
+  <text x="256" y="432" fill="#2d5232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="700" text-anchor="middle">vélo disco mobile</text>
+</svg>

@@ -28,16 +28,45 @@
       {{ .Content }}
     </div>
 
-    <nav class="boutique-nav-site" aria-label="Explorer artn0art.com" style="margin-top:40px;padding-top:24px;border-top:1px solid rgba(148,163,184,0.22);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
-      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-        <a href="{{ site.Home.RelPermalink }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:700;text-decoration:none;">← Accueil artn0art</a>
-        <a href="{{ "/boutique/" | relURL }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:600;text-decoration:none;">Toute la boutique</a>
-        <a href="{{ "/mao/" | relURL }}" style="display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:rgba(148,163,184,0.12);font-weight:600;text-decoration:none;">Cours &amp; MAO</a>
+    {{/* Cross-sell automatique sur les fiches Max for Live */}}
+    {{ if eq (.Params.productKind | default "") "m4l" }}
+      {{ $current := .RelPermalink }}
+      <section class="m4l-crosssell" aria-label="Autres outils Ableton artn0art">
+        <div class="m4l-crosssell__head">
+          <h2>Complète ton setup Ableton Live</h2>
+          <a href="{{ "/boutique/" | relURL }}">Voir toute la boutique →</a>
+        </div>
+        <div class="m4l-crosssell__grid">
+          <a class="m4l-crosssell__card m4l-crosssell__card--featured" href="{{ "/boutique/prod2perf/" | relURL }}">
+            <span class="m4l-crosssell__tag">🎛️ Produit phare · Dès 9 €</span>
+            <strong>Prod2Perf</strong>
+            <span>Console tactile 100 % locale pour piloter Ableton Live 12 &amp; 13 sur iPad/iPhone.</span>
+          </a>
+          {{ with site.GetPage "/boutique" }}
+            {{ range .Pages.ByWeight }}
+              {{ if and (eq (.Params.productKind | default "") "m4l") (ne .RelPermalink $current) }}
+                <a class="m4l-crosssell__card" href="{{ .RelPermalink }}">
+                  <span class="m4l-crosssell__tag">{{ with .Params.icon }}{{ . }} {{ end }}{{ .Params.price }}</span>
+                  <strong>{{ .Title }}</strong>
+                  <span>{{ .Params.description }}</span>
+                </a>
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+
+    <nav class="boutique-nav-site" aria-label="Explorer artn0art.com">
+      <div class="boutique-nav-site__group">
+        <a href="{{ site.Home.RelPermalink }}" class="boutique-nav-pill boutique-nav-pill--strong">← Accueil artn0art</a>
+        <a href="{{ "/boutique/" | relURL }}" class="boutique-nav-pill">Toute la boutique</a>
+        <a href="{{ "/mao/" | relURL }}" class="boutique-nav-pill">Cours &amp; MAO</a>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:0.92rem;">
-        <a href="{{ "/boutique/prod2perf/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">Prod2Perf</a>
-        <a href="{{ "/boutique/patchs-max/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">6 Patchs Max</a>
-        <a href="{{ "/boutique/tellurack/" | relURL }}" style="padding:6px 10px;border-radius:8px;text-decoration:none;border:1px solid rgba(148,163,184,0.25);">Tellurack</a>
+      <div class="boutique-nav-site__group">
+        <a href="{{ "/boutique/prod2perf/" | relURL }}" class="boutique-nav-chip">Prod2Perf</a>
+        <a href="{{ "/boutique/tellurack/" | relURL }}" class="boutique-nav-chip">Tellurack</a>
+        <a href="{{ "/boutique/patchs-max/" | relURL }}" class="boutique-nav-chip">Les 6 devices M4L</a>
       </div>
     </nav>
   </article>

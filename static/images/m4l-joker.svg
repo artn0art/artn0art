@@ -1,27 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161f2c"/>
+      <stop offset="0%" stop-color="#110e18"/>
+      <stop offset="100%" stop-color="#22172c"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
-      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
   </defs>
   <rect width="800" height="500" fill="url(#bg)"/>
-  <rect width="800" height="500" fill="url(#glow)"/>
-  <rect x="24" y="24" width="752" height="452" rx="20" fill="none" stroke="#fb7185" stroke-opacity="0.28" stroke-width="2"/>
-  <rect x="48" y="46" width="176" height="30" rx="15" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.45"/>
-  <text x="136" y="66" fill="#fb7185" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" text-anchor="middle">MAX FOR LIVE · 1 €</text>
-  
-  <g transform="translate(400,228)">
-    <rect x="-95" y="-92" width="130" height="168" rx="14" transform="rotate(-12)" fill="#1e293b" stroke="#fb7185" stroke-opacity="0.4" stroke-width="2"/>
-    <rect x="-35" y="-92" width="130" height="168" rx="14" transform="rotate(12)" fill="#1e293b" stroke="#fb7185" stroke-opacity="0.4" stroke-width="2"/>
-    <rect x="-68" y="-96" width="136" height="176" rx="16" fill="#111827" stroke="#fb7185" stroke-width="3"/>
-    <path d="M 0,-42 L 13,-10 L 46,-10 L 19,10 L 29,42 L 0,22 L -29,42 L -19,10 L -46,-10 L -13,-10 Z" fill="#fb7185"/>
-  </g>
+  <rect x="44" y="42" width="712" height="416" rx="14" fill="#1c1926" stroke="#362c47" stroke-width="2"/>
+  <rect x="44" y="42" width="712" height="44" rx="14" fill="#252033"/>
+  <rect x="44" y="70" width="712" height="16" fill="#252033"/>
+  <circle cx="72" cy="64" r="7" fill="#f59e0b"/>
+  <text x="92" y="69" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="700">Joker.amxd — Creative Deck</text>
+  <rect x="632" y="53" width="104" height="22" rx="11" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="684" y="68" fill="#fbbf24" font-family="-apple-system,sans-serif" font-size="11" font-weight="800" text-anchor="middle">LIVE &amp; STUDIO</text>
 
-  <text x="400" y="408" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="30" font-weight="800" text-anchor="middle">Joker</text>
-  <text x="400" y="440" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="17" font-weight="500" text-anchor="middle">Déclencheur créatif &amp; variations instantanées live</text>
+  <!-- Deck of 3 Cards -->
+  <g transform="rotate(-7 240 270)">
+    <rect x="148" y="138" width="190" height="260" rx="14" fill="#14111d" stroke="#473a5e" stroke-width="2"/>
+    <text x="172" y="176" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12" font-weight="700">RHYTHM</text>
+    <text x="243" y="278" fill="#64748b" font-family="-apple-system,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Half-Time</text>
+  </g>
+  <g transform="rotate(7 540 270)">
+    <rect x="458" y="138" width="190" height="260" rx="14" fill="#14111d" stroke="#473a5e" stroke-width="2"/>
+    <text x="482" y="176" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12" font-weight="700">TEXTURE</text>
+    <text x="553" y="278" fill="#64748b" font-family="-apple-system,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Reverse Tail</text>
+  </g>
+  <!-- Active Center Card -->
+  <rect x="285" y="116" width="230" height="292" rx="16" fill="#13101b" stroke="url(#cardGrad)" stroke-width="3"/>
+  <rect x="307" y="138" width="96" height="24" rx="12" fill="#f59e0b" fill-opacity="0.18"/>
+  <text x="355" y="154" fill="#fbbf24" font-family="ui-monospace,monospace" font-size="11" font-weight="800" text-anchor="middle">CARTE #14</text>
+  <text x="400" y="232" fill="#fbbf24" font-family="-apple-system,sans-serif" font-size="48" font-weight="900" text-anchor="middle">★</text>
+  <text x="400" y="282" fill="#ffffff" font-family="-apple-system,sans-serif" font-size="21" font-weight="800" text-anchor="middle">Coupe la basse</text>
+  <text x="400" y="308" fill="#cbd5e1" font-family="-apple-system,sans-serif" font-size="14" text-anchor="middle">pendant 4 mesures +</text>
+  <text x="400" y="328" fill="#cbd5e1" font-family="-apple-system,sans-serif" font-size="14" text-anchor="middle">filtre passe-haut 300 Hz</text>
+  <rect x="322" y="352" width="156" height="36" rx="9" fill="url(#cardGrad)"/>
+  <text x="400" y="375" fill="#110e18" font-family="-apple-system,sans-serif" font-size="13" font-weight="900" text-anchor="middle">TIRER UN JOKER</text>
 </svg>
