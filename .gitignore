@@ -38,3 +38,6 @@ _logs/
 _tmp-hugo-server.log
 _tmp/
 
+
+# Fichiers vendus : jamais dans ce dépôt public (22/12/2026)
+_produits/
