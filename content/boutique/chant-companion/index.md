@@ -7,23 +7,21 @@ hideCTA: true
 weight: 60
 icon: "🎤"
 image: "/images/m4l-chant-companion.svg"
-price: "1 €"
-status: "Max for Live · Disponible"
+price: "Bientôt disponible"
+status: "Max for Live"
 productKind: "m4l"
 boutiqueTags: "live studio"
-gumroad: "https://artn0art.gumroad.com/l/chant-companion"
 ---
 
 <div class="m4l-hero">
   <img class="m4l-hero__img" src="/images/m4l-chant-companion.svg" alt="Chant Companion — Compagnon vocal Max for Live" loading="eager" decoding="async">
   <div>
-    <span class="m4l-hero__badge">1 € · Paiement unique · Live 12 &amp; 13</span>
+    <span class="m4l-hero__badge">Bientôt disponible · Live 12 &amp; 13</span>
     <p class="m4l-hero__lead">Structure tes séances vocales sans quitter Ableton Live : <strong>Chant Companion</strong> affiche tes repères d’arrangement, ta mise en place et tes points d’appui directement dans le projet.</p>
     <div class="m4l-hero__actions">
-      <a class="boutique-btn boutique-btn--primary" href="https://artn0art.gumroad.com/l/chant-companion" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
       <a class="boutique-btn boutique-btn--ghost" href="/boutique/prod2perf/">Voir le prompteur Prod2Perf →</a>
     </div>
-    <p class="m4l-hero__meta">Téléchargement immédiat (.amxd) · macOS / Windows · Idéal ateliers &amp; studio</p>
+    <p class="m4l-hero__meta">Device Max for Live (.amxd) · macOS / Windows · Idéal ateliers &amp; studio</p>
   </div>
 </div>
 
@@ -53,4 +51,4 @@ gumroad: "https://artn0art.gumroad.com/l/chant-companion"
 ### Prérequis
 - Ableton **Live 12 Suite** ou **Live 13 Suite** (ou Standard + Max for Live) · macOS / Windows.
 
-<a class="boutique-cta" href="https://artn0art.gumroad.com/l/chant-companion" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
+<p class="boutique-note"><strong>Bientôt disponible.</strong> Ce device n’est pas en vente pour le moment.</p>

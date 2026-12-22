@@ -933,12 +933,12 @@ aliases:
     <span style="font-size:0.86rem;opacity:0.85">Teste gratuitement l’approche artn0art : lissage fluide d’automations &amp; macros dans Live 12 &amp; 13.</span>
   </a>
   <a class="p2l-cross-card" href="/boutique/tellurack/">
-    <span class="p2l-cross-tag">2 € · Live 12 &amp; 13 · 29 presets</span>
+    <span class="p2l-cross-tag">Bientôt · Live 12 &amp; 13 · 29 presets</span>
     <strong>Tellurack — Basses 3 bandes</strong>
     <span style="font-size:0.86rem;opacity:0.85">Basses façon Rumble 100 % Ableton natif + contrôleur M4L XY, pilotable au doigt depuis Prod2Perf.</span>
   </a>
   <a class="p2l-cross-card" href="/boutique/patchs-max/">
-    <span class="p2l-cross-tag">6 devices · 0 €+ à 1 €</span>
+    <span class="p2l-cross-tag">6 devices · 1 gratuit, 5 bientôt</span>
     <strong>Collection Max for Live</strong>
     <span style="font-size:0.86rem;opacity:0.85">Push 3 Harmonic &amp; Finger Drumming, Mastering Check, Joker, Chant Companion…</span>
   </a>

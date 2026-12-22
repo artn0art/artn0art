@@ -7,23 +7,21 @@ hideCTA: true
 weight: 50
 icon: "🃏"
 image: "/images/m4l-joker.svg"
-price: "1 €"
-status: "Max for Live · Disponible"
+price: "Bientôt disponible"
+status: "Max for Live"
 productKind: "m4l"
 boutiqueTags: "live studio"
-gumroad: "https://artn0art.gumroad.com/l/joker"
 ---
 
 <div class="m4l-hero">
   <img class="m4l-hero__img" src="/images/m4l-joker.svg" alt="Joker — Déclencheur créatif Max for Live" loading="eager" decoding="async">
   <div>
-    <span class="m4l-hero__badge">1 € · Paiement unique · Live 12 &amp; 13</span>
+    <span class="m4l-hero__badge">Bientôt disponible · Live 12 &amp; 13</span>
     <p class="m4l-hero__lead">Bloqué sur une boucle ou envie de surprendre ton public en live ? <strong>Joker</strong> tire des cartes d’inspiration et déclenche des variations instantanées directement dans ton set Ableton Live.</p>
     <div class="m4l-hero__actions">
-      <a class="boutique-btn boutique-btn--primary" href="https://artn0art.gumroad.com/l/joker" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
       <a class="boutique-btn boutique-btn--ghost" href="/boutique/prod2perf/">Découvrir Prod2Perf →</a>
     </div>
-    <p class="m4l-hero__meta">Téléchargement immédiat (.amxd) · macOS / Windows · Zéro plugin tiers</p>
+    <p class="m4l-hero__meta">Device Max for Live (.amxd) · macOS / Windows · Zéro plugin tiers</p>
   </div>
 </div>
 
@@ -53,4 +51,4 @@ gumroad: "https://artn0art.gumroad.com/l/joker"
 ### Prérequis
 - Ableton **Live 12 Suite** ou **Live 13 Suite** (ou Standard + Max for Live) · macOS / Windows.
 
-<a class="boutique-cta" href="https://artn0art.gumroad.com/l/joker" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
+<p class="boutique-note"><strong>Bientôt disponible.</strong> Ce device n’est pas en vente pour le moment.</p>

@@ -189,13 +189,13 @@ aliases:
     <strong>Smooth Automator Pro (M4L)</strong>
     <span style="font-size:0.86rem;opacity:0.85">Stair-step-free automation &amp; macro smoothing for Live 12 &amp; 13 Suite.</span>
   </a>
-  <a class="p2e-cross-card" href="https://artn0art.gumroad.com/l/tellurack" target="_blank" rel="noopener">
-    <span class="p2e-cross-tag">€2 · Live 12 &amp; 13 · 29 Presets</span>
+  <a class="p2e-cross-card" href="/boutique/tellurack/">
+    <span class="p2e-cross-tag">Coming soon · Live 12 &amp; 13 · 29 Presets</span>
     <strong>Tellurack — 3-Band Bass Rack</strong>
     <span style="font-size:0.86rem;opacity:0.85">100% native 3-band bass design + M4L XY controller, playable on iPad with Prod2Perf.</span>
   </a>
   <a class="p2e-cross-card" href="/boutique/patchs-max/">
-    <span class="p2e-cross-tag">6 Devices · €0+ to €1</span>
+    <span class="p2e-cross-tag">6 Devices · 1 free, 5 coming soon</span>
     <strong>Max for Live Collection</strong>
     <span style="font-size:0.86rem;opacity:0.85">Push 3 Harmonic &amp; Finger Drumming, Mastering Check, Joker, Chant Companion.</span>
   </a>

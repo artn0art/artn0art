@@ -7,23 +7,21 @@ hideCTA: true
 weight: 70
 icon: "🎹"
 image: "/images/m4l-push3-harmonic.svg"
-price: "1 €"
+price: "Bientôt disponible"
 status: "Push 3 · Max for Live"
 productKind: "m4l"
 boutiqueTags: "push3 studio live"
-gumroad: "https://artn0art.gumroad.com/l/push3-harmonic-companion"
 ---
 
 <div class="m4l-hero">
   <img class="m4l-hero__img" src="/images/m4l-push3-harmonic.svg" alt="Push 3 Harmonic Companion — Aide harmonique sur grille en quartes" loading="eager" decoding="async">
   <div>
-    <span class="m4l-hero__badge">1 € · Push 3 · Live 12 &amp; 13</span>
+    <span class="m4l-hero__badge">Bientôt disponible · Push 3 · Live 12 &amp; 13</span>
     <p class="m4l-hero__lead">Comprends tes accords par le geste sur les 64 pads : <strong>Push 3 Harmonic Companion</strong> reconnaît tes accords en temps réel, affiche leur degré et éclaire les suites compatibles sur la grille en quartes.</p>
     <div class="m4l-hero__actions">
-      <a class="boutique-btn boutique-btn--primary" href="https://artn0art.gumroad.com/l/push3-harmonic-companion" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
       <a class="boutique-btn boutique-btn--ghost" href="/boutique/push3-finger-drumming/">Voir Push 3 Finger Drumming →</a>
     </div>
-    <p class="m4l-hero__meta">Téléchargement immédiat (.amxd) · Ableton Push 3 · Live 12 &amp; 13 Suite</p>
+    <p class="m4l-hero__meta">Device Max for Live (.amxd) · Ableton Push 3 · Live 12 &amp; 13 Suite</p>
   </div>
 </div>
 
@@ -52,4 +50,4 @@ gumroad: "https://artn0art.gumroad.com/l/push3-harmonic-companion"
 ### Prérequis
 - Ableton **Live 12 Suite** ou **Live 13 Suite** (Max for Live) + Ableton Push 3.
 
-<a class="boutique-cta" href="https://artn0art.gumroad.com/l/push3-harmonic-companion" target="_blank" rel="noopener noreferrer">Obtenir sur Gumroad — 1 €</a>
+<p class="boutique-note"><strong>Bientôt disponible.</strong> Ce device n’est pas en vente pour le moment.</p>

@@ -9,8 +9,8 @@ weight: 30
 icon: "🧩"
 image: "/images/logo_production.webp"
 imageFit: "contain"
-price: "Devices individuels — à partir de 0 €"
-status: "Sortie 18 déc. 2026"
+price: "Smooth Automator Pro gratuit · les autres bientôt"
+status: "Max for Live"
 aliases:
   - /patchs-max/
   - /m4l/
@@ -27,11 +27,11 @@ Chaque device Max for Live (`.amxd`) est proposé **individuellement** pour rép
 | Device (`.amxd`) | Usage principal | Public idéal | Lien Gumroad |
 | :--- | :--- | :--- | :--- |
 | **`Smooth Automator Pro`** | Morphing fluide entre Macro Variations de Racks (jusqu’à 32 macros en Live 13, 4 courbes, sync tempo) | Producteurs, Sound Designers, **Prod2Perf** | [Gratuit (0 €)](https://artn0art.gumroad.com/l/smooth-automator-pro) |
-| **`Mastering Check`** | Contrôle rapide en fin de chaîne (mono/stéréo, écoute critique, repères) | Mixage & Mastering dans Live | [Découvrir (1 €)](https://artn0art.gumroad.com/l/mastering-check) |
-| **`Joker`** | Déclencheur créatif et variations instantanées pour casser la routine en live | Performers, Beatmakers, Improvisateurs | [Découvrir (1 €)](https://artn0art.gumroad.com/l/joker) |
-| **`Chant Companion`** | Compagnon dédié au travail vocal, aux repères et à la mise en place voix | Chanteurs, Formateurs, Ateliers | [Découvrir (1 €)](https://artn0art.gumroad.com/l/chant-companion) |
-| **`Push 3 Harmonic Companion`** | Aide harmonique visuelle, accords, gammes et LED adaptés à la grille en quartes | Utilisateurs Ableton Push 3 | [Découvrir (1 €)](https://artn0art.gumroad.com/l/push3-harmonic-companion) |
-| **`Push 3 Finger Drumming`** | Grille et accompagnement ergonomique pour progresser en finger drumming | Beatmakers & Performers Push 3 | [Découvrir (1 €)](https://artn0art.gumroad.com/l/push3-finger-drumming) |
+| **`Mastering Check`** | Contrôle rapide en fin de chaîne (mono/stéréo, écoute critique, repères) | Mixage & Mastering dans Live | [Bientôt disponible](/boutique/mastering-check/) |
+| **`Joker`** | Déclencheur créatif et variations instantanées pour casser la routine en live | Performers, Beatmakers, Improvisateurs | [Bientôt disponible](/boutique/joker/) |
+| **`Chant Companion`** | Compagnon dédié au travail vocal, aux repères et à la mise en place voix | Chanteurs, Formateurs, Ateliers | [Bientôt disponible](/boutique/chant-companion/) |
+| **`Push 3 Harmonic Companion`** | Aide harmonique visuelle, accords, gammes et LED adaptés à la grille en quartes | Utilisateurs Ableton Push 3 | [Bientôt disponible](/boutique/push3-harmonic-companion/) |
+| **`Push 3 Finger Drumming`** | Grille et accompagnement ergonomique pour progresser en finger drumming | Beatmakers & Performers Push 3 | [Bientôt disponible](/boutique/push3-finger-drumming/) |
 
 *(Et pour la synthèse de basses multibandes avec contrôle XY Max for Live, voir **[Tellurack](/boutique/tellurack/)** qui inclut `in-multiband-ctrl.amxd`.)*
 

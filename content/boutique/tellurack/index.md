@@ -7,11 +7,9 @@ hideCTA: true
 weight: 20
 icon: "🔊"
 image: "/images/tellurack-eq-card.webp"
-price: "2 €"
-status: "Prêt"
+price: "Bientôt disponible"
+status: "Rack Ableton Live"
 boutiqueTags: "studio live"
-# Remplace par ton URL Gumroad après création du produit :
-gumroad: "https://artn0art.gumroad.com/l/tellurack"
 ---
 
 ## Les basses façon Rumble — sans UVI
@@ -176,13 +174,9 @@ gumroad: "https://artn0art.gumroad.com/l/tellurack"
 
 Ableton **Live 12 Suite** ou **Live 13 Suite** (avec Max for Live).
 
-### Prix
+### Disponibilité
 
-**2 €** — une fois, fichiers à toi.
-
-<a class="boutique-cta" href="https://artn0art.gumroad.com/l/tellurack" rel="noopener noreferrer">Acheter sur Gumroad</a>
-
-<p class="boutique-note">Lancement 18 décembre — 2 €.</p>
+**Bientôt disponible.** Tellurack n’est pas en vente pour le moment. Tu peux écouter les extraits plus haut en attendant.
 
 ### Pas affilié
 
