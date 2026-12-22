@@ -1,6 +1,6 @@
 ---
 title: "Prod2Perf — Touch Console for Ableton Live 12 & 13"
-description: "From production to stage: 100% local, zero-subscription touch console for Ableton Live 12 & 13 (beta) on iPad, iPhone, Android (Wi-Fi) and Mac browser."
+description: "From production to stage: 100% local, zero-subscription touch console for Ableton Live 12 & 13 on iPad, iPhone and Mac browser."
 date: 2026-12-18
 showBreadcrumbs: true
 hideCTA: true
@@ -75,15 +75,16 @@ aliases:
 </style>
 
 <div class="p2e-hero">
-  <span class="p2e-badge">Early Access · V1.0.7 · Zero Subscription</span>
+  <span class="p2e-badge">Mac V1 (1.0.8) · Private Rehearsal · Zero Subscription</span>
   <h2>Control Ableton Live by Touch<br>from Studio to Stage.</h2>
   <p>
-    100% local, offline touch console for <strong>Ableton Live 12 &amp; Live 13 (beta)</strong> on iPad, iPhone, Android (Wi‑Fi) and Mac browser. Native C++20 bridge on macOS · No App Store · No cloud · Pay once.<br>
-    <em>macOS 12+ host required · Unsigned installer · Personal offline license key emailed after Gumroad purchase.</em>
+    Turn your <strong>iPad or iPhone</strong> into a musical touch console for <strong>Ableton Live 12 &amp; Live 13</strong>: launch clips, shape faders, play scales &amp; pads, and navigate your Arrangement live without touching a mouse.<br>
+    <strong>100% local (Wi‑Fi or USB‑C)</strong> · macOS 12+ host required · Windows remains a separate project · <strong>Not on sale yet</strong> while we stabilise the Mac version.
   </p>
   <div class="p2e-actions">
-    <a class="p2e-btn p2e-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Early Bird — from €9 (Gumroad)</a>
+    <a class="p2e-btn p2e-btn--primary" href="/boutique/prod2perf-compat/">✓ Check Compatibility</a>
     <a class="p2e-btn p2e-btn--ghost" href="#demo">🎛️ Try Interactive Demo (30s)</a>
+    <a class="p2e-btn p2e-btn--ghost" href="/manuel-prod2perf/">📖 User Manual (FR)</a>
     <a class="p2e-btn p2e-btn--ghost" href="/boutique/prod2perf/">🇫🇷 Version française</a>
   </div>
 </div>
@@ -99,7 +100,7 @@ aliases:
 <div class="p2e-demo-wrap">
   <iframe class="p2e-demo-iframe" src="/prod2perf-demo/?embed=1" title="Prod2Perf Interactive 4-Track Demo" loading="lazy"></iframe>
   <div class="p2e-demo-bar">
-    <span>Runs directly in your browser — zero install required.</span>
+    <span>Runs directly in your browser — zero install required. <a href="/boutique/prod2perf-compat/">Check Mac/Live compatibility →</a></span>
     <a href="/prod2perf-demo/" target="_blank" rel="noopener">Open Fullscreen Demo ↗</a>
   </div>
 </div>
@@ -119,13 +120,13 @@ aliases:
     <tbody>
       <tr>
         <td><strong>Pricing</strong></td>
-        <td class="is-hi">From €9 once (no subscription)</td>
+        <td class="is-hi">One-time purchase planned, no subscription</td>
         <td>€200 – €1,800</td>
-        <td>Subscription or €20–€50</td>
+        <td>One-time purchase or subscription</td>
       </tr>
       <tr>
-        <td><strong>Multi-screen &amp; Reuse</strong></td>
-        <td class="is-hi">Up to 5 screens (iPad, iPhone, Android Wi‑Fi, Mac)</td>
+        <td><strong>Compatible Screens (Mac V1)</strong></td>
+        <td class="is-hi">iPad &amp; iPhone (iOS 15+) + Mac browser</td>
         <td>Single dedicated unit</td>
         <td>Often recent iOS only</td>
       </tr>
@@ -136,14 +137,14 @@ aliases:
         <td>Varies</td>
       </tr>
       <tr>
-        <td><strong>Arrangement + Stage Prompter</strong></td>
-        <td class="is-hi">Yes (touch timeline + live cues / In-Ears)</td>
+        <td><strong>Real Touch Arrangement + Clips</strong></td>
+        <td class="is-hi">Yes (touch timeline + Session clip grid)</td>
         <td>Rare / tiny screen</td>
         <td>Usually Session view only</td>
       </tr>
       <tr>
         <td><strong>Ableton Live 12 &amp; 13</strong></td>
-        <td class="is-hi">Native Remote Script + C++20 bridge</td>
+        <td class="is-hi">Native Remote Script + macOS bridge</td>
         <td>Yes</td>
         <td>Depends on updates</td>
       </tr>
@@ -151,32 +152,32 @@ aliases:
   </table>
 </div>
 
-## 6 Core Capabilities
+## 6 Core Capabilities (Mac V1)
 
 <div class="p2e-grid">
   <div class="p2e-card">
     <h3>🎛️ Prod Mode &amp; ⚡ Perf Mode</h3>
-    <p>Flexible 1–4 pane Split Screen, 3 custom Workspaces, Dark/Light mode, and real-time priority in Perf mode.</p>
+    <p>Flexible 1–4 pane Split Screen, 3 custom Workspaces, Dark/Light mode, and stage-safe Perf lock to prevent accidental edits.</p>
   </div>
   <div class="p2e-card">
     <h3>🎼 Real Touch Arrangement</h3>
-    <p>Move, resize and create clips, pinch-to-zoom, collapsible Group tracks, instant Locators and multi-screen sync.</p>
+    <p>Move, resize and create clips, pinch-to-zoom, collapsible Group tracks and instant Locators directly on your screen.</p>
   </div>
   <div class="p2e-card">
-    <h3>🎚️ Mixer, 32-Macro Racks &amp; Browser</h3>
-    <p>Absolute/relative faders, Sends A–D, 32-macro Rack rotary banks with Variations, and live Browser preview.</p>
+    <h3>🎚️ Mixer, Devices &amp; Browser</h3>
+    <p>Absolute/relative faders, Pan, Sends A–D, direct control of Live effects/instruments, Piano Roll / Drum Pads and full Library Browser.</p>
   </div>
   <div class="p2e-card">
-    <h3>🎹 Dedicated Drift Surface (beta)</h3>
-    <p>Hands-on control of Ableton Drift without Max for Live: Filter XY, ADSR/Cycling envelopes, Oscillators &amp; Mod Matrix.</p>
+    <h3>🎹 Keys, Scales &amp; 4-Ball XY Pad</h3>
+    <p>Scale-locked keyboard, responsive drum pads, 4-ball XY pad and custom Studio surfaces for expressive live playing.</p>
   </div>
   <div class="p2e-card">
-    <h3>🎤 Stage Prompter &amp; Cue Pads</h3>
-    <p>Turn Drum Rack pads into live visual cues or In-Ear voice prompts with a floating stage banner.</p>
+    <h3>🔌 100% Local (Wi‑Fi or USB‑C)</h3>
+    <p>No App Store download and no internet needed on stage — pair your iPad or iPhone by scanning a 30-second QR code from your Mac.</p>
   </div>
   <div class="p2e-card">
-    <h3>🎸 Collective Jam Mode (up to 5 screens)</h3>
-    <p>Offline QR-code pairing for workshops, rehearsals or bands, with per-tablet role permissions and global freeze.</p>
+    <h3>🔑 Zero-Terminal Offline Activation</h3>
+    <p>Import your <code>.txt</code> license file (or paste your <code>P2P1-…</code> key) in one click inside Preferences — works completely offline.</p>
   </div>
 </div>
 
@@ -200,21 +201,23 @@ aliases:
   </a>
 </div>
 
-## Download & Install (macOS 12+)
+## Compatibility, Download & Install (Mac V1 · macOS 12+)
 
-1. Download [Prod2Perf-v1.0.7-Installer.pkg](/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c) (Universal Apple Silicon &amp; Intel, unsigned — see [Apple instructions](https://support.apple.com/en-us/102445) for first open) or read the [PDF Manual](/downloads/Prod2Perf-Manuel-v1.0.7.pdf).
+Before purchasing, please verify your setup with the [4-click Compatibility Checker](/boutique/prod2perf-compat/) (macOS 12+ Apple Silicon/Intel, Ableton Live 12 or 13, iPad/iPhone iOS 15+; Windows is a separate project not included in Mac V1).
+
+1. **Release status:** Mac V1 (`1.0.8`) is currently in private rehearsal and is not on sale or available for download yet (see [`version.json`](/downloads/version.json)).
 2. In Ableton Live (*Settings → Link, Tempo &amp; MIDI → Control Surface*), select **Prod2Perf** in one Live version at a time.
-3. Open Prod2Perf on your Mac, paste your `P2P1-…` license key (offline activation), and scan the QR code on your iPad/tablet.
+3. Open Prod2Perf on your Mac, import your `Prod2Perf-Licence-….txt` file (or paste your `P2P1-…` key) inside **Preferences** for 100% offline activation, and scan the QR code on your iPad/iPhone. Need help finding your key or reading the docs? Check the [License Recovery Guide](/boutique/prod2perf-compat/#recuperer) or the [Online Manual (FR)](/manuel-prod2perf/).
 
 <section class="p2e-feedback" id="feedback">
-  <h3>💡 Suggest a Feature or Feedback for V2 / V3</h3>
-  <p style="margin:0 0 14px;color:#cbd5e1;font-size:0.9rem">Roadmap V2: Meld, Ableton Move, Live 13 &amp; Custom Mode · V3: Windows &amp; Android. Zero trackers, prepares a direct email to <a href="mailto:artn0art@proton.me" style="color:#5eead4">artn0art@proton.me</a>.</p>
+  <h3>💡 Suggest a Feature or Feedback</h3>
+  <p style="margin:0 0 14px;color:#cbd5e1;font-size:0.9rem">Share your studio or stage workflow needs. Zero trackers, prepares a direct email to <a href="mailto:artn0art@proton.me" style="color:#5eead4">artn0art@proton.me</a>.</p>
   <form id="p2eFbForm" novalidate>
     <div class="p2e-fb-grid">
       <div class="p2e-fb-field">
         <label for="p2eType">Topic</label>
         <select id="p2eType">
-          <option value="Feature idea (V2–V3)">✨ Feature idea (V2–V3)</option>
+          <option value="Feature idea">✨ Feature idea</option>
           <option value="Device / Controller request">🎛️ Device / Controller request</option>
           <option value="Live / Studio feedback">🎤 Live / Studio feedback</option>
           <option value="Bug or friction">🐛 Bug or friction</option>
@@ -224,7 +227,7 @@ aliases:
         <label for="p2eLive">Ableton Live</label>
         <select id="p2eLive">
           <option value="Ableton Live 12">Ableton Live 12</option>
-          <option value="Ableton Live 13 (beta)">Ableton Live 13 (beta)</option>
+          <option value="Ableton Live 13">Ableton Live 13</option>
           <option value="Other / Not yet">Other / Not yet</option>
         </select>
       </div>
@@ -233,8 +236,8 @@ aliases:
         <select id="p2eDev">
           <option value="iPad">iPad</option>
           <option value="iPhone">iPhone</option>
-          <option value="Android (Wi-Fi)">Android (Wi-Fi)</option>
           <option value="Mac Browser">Mac Browser</option>
+          <option value="Other">Other</option>
         </select>
       </div>
     </div>

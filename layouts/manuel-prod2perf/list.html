@@ -1,0 +1,74 @@
+{{ define "main" }}
+<link rel="stylesheet" href="/css/manuel-prod2perf.css?v=3">
+
+<div class="p2p-manual-shell" data-page-url="{{ .RelPermalink }}">
+  <div class="p2p-mobile-bar">
+    <button type="button" class="p2p-mobile-bar__btn" id="p2p-sidebar-open" aria-controls="p2p-sidebar" aria-expanded="false">
+      ☰ Sommaire
+    </button>
+    <span class="p2p-mobile-bar__title">{{ .Params.shortTitle | default .Title }}</span>
+    <a class="p2p-mobile-bar__quiz" href="/manuel-prod2perf/10-quiz/">Quiz</a>
+  </div>
+
+  {{ partial "manuel-sidebar.html" . }}
+
+  <article class="p2p-main">
+    <nav class="p2p-breadcrumbs" aria-label="Fil d'Ariane">
+      <a href="/">artn0art</a>
+      <span aria-hidden="true">/</span>
+      <a href="/boutique/prod2perf/">Prod2Perf</a>
+      <span aria-hidden="true">/</span>
+      {{ if eq .RelPermalink "/manuel-prod2perf/" }}
+        <span aria-current="page">Manuel pédagogique</span>
+      {{ else }}
+        <a href="/manuel-prod2perf/">Manuel pédagogique</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{{ .Params.shortTitle | default .Title }}</span>
+      {{ end }}
+    </nav>
+
+    <header class="p2p-header">
+      {{ with .Params.kicker }}<p class="p2p-kicker">{{ . }}</p>{{ end }}
+      <h1 class="p2p-title">{{ .Title }}</h1>
+      {{ with .Params.subtitle }}<p class="p2p-subtitle">{{ . }}</p>{{ end }}
+      {{ with .Params.statusBadge }}
+        <div class="p2p-header__meta">
+          <span class="p2p-badge p2p-badge--{{ . }}">{{ if eq . "v1" }}🟢 Disponible · V1.0.8{{ else if eq . "dev" }}🔵 En développement{{ else }}🟣 Perspective V2 / V3{{ end }}</span>
+          {{ with $.Params.readTime }}<span class="p2p-readtime">⏱ {{ . }}</span>{{ end }}
+        </div>
+      {{ end }}
+    </header>
+
+    <div class="p2p-content">
+      {{ .Content }}
+    </div>
+
+    {{ if .Params.nextURL }}
+      <nav class="p2p-pager" aria-label="Navigation entre chapitres">
+        {{ if .Params.prevURL }}
+          <a class="p2p-pager__link p2p-pager__link--prev" href="{{ .Params.prevURL }}">
+            <small>← Précédent</small>
+            <strong>{{ .Params.prevTitle }}</strong>
+          </a>
+        {{ else }}
+          <span></span>
+        {{ end }}
+        <a class="p2p-pager__link p2p-pager__link--next" href="{{ .Params.nextURL }}">
+          <small>Suivant →</small>
+          <strong>{{ .Params.nextTitle }}</strong>
+        </a>
+      </nav>
+    {{ end }}
+  </article>
+</div>
+
+<div class="p2p-lightbox" id="p2p-lightbox" hidden role="dialog" aria-modal="true" aria-label="Agrandir l'illustration">
+  <button type="button" class="p2p-lightbox__close" id="p2p-lightbox-close" aria-label="Fermer">✕</button>
+  <figure class="p2p-lightbox__fig">
+    <img id="p2p-lightbox-img" src="" alt="" />
+    <figcaption id="p2p-lightbox-cap"></figcaption>
+  </figure>
+</div>
+
+<script defer src="/js/manuel-prod2perf.js?v=3"></script>
+{{ end }}

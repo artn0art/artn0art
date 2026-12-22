@@ -1,6 +1,6 @@
 ---
-title: "Manuel d’utilisation — Prod2Perf V1.0.7"
-description: "Guide complet de prise en main de Prod2Perf (V1.0.7) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
+title: "Manuel d’utilisation — Prod2Perf V1.0.8"
+description: "Guide complet de prise en main de Prod2Perf (V1.0.8) pour Ableton Live 12 & 13 sur iPad, iPhone, Mac et Android Wi-Fi — synchronisé automatiquement avec le logiciel."
 date: 2026-12-16
 showBreadcrumbs: true
 hideCTA: true
@@ -9,22 +9,59 @@ aliases:
   - /prod2live/manuel/
 ---
 
-> **Manuel officiel Prod2Perf V1.0.7** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · [Obtenir `Prod2Perf-v1.0.7-Installer.pkg` sur Gumroad](https://artn0art.gumroad.com/l/prod2perf)
+> **Manuel officiel Prod2Perf V1.0.8** · [← Retour à la page Prod2Perf](/boutique/prod2perf/) · Version en préparation, pas encore en vente
 
-> **Fondateur** : **artn0art** · **Version** : **V1.0.7**
-> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.7-Installer.pkg`.
+> **Fondateur** : **artn0art** · **Version** : **V1.0.8**
+> Pont natif C++20 `prod2perf-bridge` (port `8899`) + Remote Script `Prod2Perf` · Installateur `Prod2Perf-v1.0.8-Installer.pkg`.
 > Un seul manuel pour tout Prod2Perf : les options avancées portent une pastille **`V1`** *(découverte limitée)* / **`V2`** *(illimité)*.
 > Les images ont été prises en direct sur une copie d'essai de Prod2Perf (faux Live, morceau de démonstration), sur iPad et iPhone.
 
 ![L'écran de Prod2Perf sur iPad : la barre du haut, le module Clips au centre, le rail des modules à droite](/images/prod2perf-manuel/clips.png)
 
+<a id="avant-de-commencer"></a>
+
+## Avant de commencer…
+
+Vous n’avez pas besoin de tout connaître pour commencer à jouer.
+
+Prod2Perf a été imaginé pour vous accompagner dans votre manière de faire de la musique, du premier geste de création jusqu’à la scène.
+
+Commencez avec un seul fader, quelques pads, un clavier ou un simple bouton de lecture.
+
+Explorez à votre rythme.
+
+Certaines fonctions vous seront immédiatement utiles. D’autres prendront tout leur sens au fil de vos créations. Certaines ne vous seront peut-être jamais nécessaires.
+
+Et c’est très bien ainsi.
+
+Vous pouvez construire votre environnement, l’enrichir, le transformer, puis revenir à quelque chose d’extrêmement simple.
+
+**La maîtrise d’un outil peut aussi se traduire par la simplicité de son utilisation.**
+
+Gardez à portée de main ce qui compte pour vous.
+
+Et lorsque vous jouez, laissez toute votre attention à la musique.
+
+*Didier — artn0art*
+
 <a id="coup-doeil"></a>
 
-## En un coup d'œil — du Macro au Micro
+## En un coup d'œil — Du studio à la scène, à votre manière
 
-- **Macro (l’écran global)** : Prod2Perf démarre **épuré sur 1 seule vue** (zéro oppression). En haut : la barre de transport personnalisable (chapitre 3) ; sur le côté : le rail des **8 modules** (chapitres 4 à 12) + l’icône **clavier ⌨️** en bas pour la Télécommande Mac/Live.
-- **Micro (chaque élément)** : les **4 mêmes gestes** partout — 1 appui = jouer/sélectionner · glisser = régler · 2 appuis = raccourci direct · appui long = options et personnalisation de l’élément (`Prod` / `Perf`).
-- Le bouton **?** explique chaque bouton sans rien envoyer à Live (chapitre 16).
+Prod2Perf repose sur **4 choix indépendants** :
+- **Vue** — Je décide de ce que je vois *(Prod, Scène, Théâtre ou vue personnalisée : des points de départ libres, jamais enfermants)*.
+- **Disposition** — Je décide où se trouvent mes outils *(1 à 4 zones, rail à gauche ou à droite)*.
+- **Permissions** — Je décide de ce que je peux modifier *(chaque règle est modifiable individuellement, sans perturber les autres vues ; une commande verrouillée explique toujours pourquoi)*.
+- **Conduite** — Je décide quand mon environnement évolue *(manuelle, ou rappels automatiques `[NomDeVue]` depuis clips, repères et pads — toujours respectueux du choix manuel)*.
+
+**Découverte progressive** :
+- 🟢 **Débutant — Je joue** : écran épuré dès la première connexion, commandes essentielles prêtes, aide **?** sans toucher Live.
+- 🔵 **Confirmé — Je personnalise** : affichage/masquage des commandes (toute commande masquée reste retrouvable dans **Vues → Visibilité**), vues sur mesure, permissions fines.
+- 🟣 **Avancé — Je scénarise** : conduite automatique, prompteur synchronisé, multi-appareils avec rôles dédiés.
+
+- **Macro (l’écran global)** : en haut, la barre de transport commune à toutes les vues (chapitre 3) ; sur le côté, le rail des **8 modules** propre à la vue (chapitres 4 à 12) + l’icône **clavier ⌨️** en bas pour la Télécommande Mac/PC & Live.
+- **Micro (chaque élément)** : les **4 mêmes gestes** partout — 1 appui = jouer/sélectionner · glisser = régler · 2 appuis = raccourci direct · appui long = options et personnalisation de l’élément.
+- Le bouton **?** explique chaque bouton et propose un **Guide en 4 étapes** sans rien envoyer à Live (chapitre 16).
 
 ---
 
@@ -130,18 +167,27 @@ Seules ces configurations sont testées et prises en charge en V1 :
 
 ![Prod2Perf sur plusieurs écrans : iPad et disposition multi-vues](/images/prod2perf-manuel/multi-vues.png)
 
-1. Double-cliquer sur **`Prod2Perf-v1.0.7-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
-   - **Si macOS bloque l’ouverture** (« développeur non identifié ») — *une seule fois* :
-     1. Clique sur **OK** (ou **Terminé**).
-     2. Ouvre **Réglages Système → Confidentialité et sécurité**, tout en bas, section **Sécurité**.
-     3. Clique sur **« Ouvrir quand même »** à côté de `Prod2Perf-v1.0.7-Installer.pkg`, puis confirme (mot de passe ou Touch ID).
-     4. *Sur macOS 12 à 14, **clic droit → Ouvrir** sur le `.pkg` marche aussi.*
+1. Double-cliquer sur **`Prod2Perf-v1.0.8-Installer.pkg`** : l’assistant installe l’application **`/Applications/Prod2Perf.app`**, le Remote Script **`Prod2Perf`** dans `~/Music/Ableton/User Library/Remote Scripts/` et le service local `prod2perf-bridge` en arrière-plan (zéro Terminal).
+
+   **Si macOS bloque l’ouverture du paquet parce que le développeur est non identifié**
+
+   Continue uniquement si tu connais la provenance du fichier et si tu as vérifié son intégrité. Si macOS indique que le paquet est endommagé ou malveillant, arrête l’installation.
+
+   1. Ferme l’alerte avec **Terminé** ou **OK**. Garde le fichier dans Téléchargements.
+   2. Clique sur la **pomme ** en haut à gauche de l’écran, puis sur **Réglages Système**.
+   3. Dans la colonne de gauche, clique sur **Confidentialité et sécurité**. Fais défiler le panneau de droite jusqu’à **Sécurité**.
+   4. Repère le message de blocage. Vérifie que le nom affiché correspond exactement au fichier Prod2Perf que tu viens d’ouvrir, puis clique sur **Ouvrir quand même**.
+   5. Si le Mac le demande, utilise Touch ID ou le mot de passe administrateur du Mac. Confirme avec **Ouvrir**, puis suis les étapes de l’assistant d’installation.
+
+   **Le bouton n’apparaît pas ?** Double-clique à nouveau sur le paquet dans le Finder, puis retourne immédiatement dans **Confidentialité et sécurité**. Si le bouton reste absent, consulte [l’aide Apple](https://support.apple.com/fr-fr/102445). Laisse les réglages généraux de sécurité inchangés.
+
 2. Dans **Ableton Live** (12 ou 13) : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Perf`**. *(Si Live était déjà ouvert pendant l’installation, quitte-le puis relance-le une fois.)*
 3. Sur le Mac, ouvre **Prod2Perf** dans Applications puis la console dans Safari à l’adresse **http://127.0.0.1:8899**. Dans Préférences, colle ta clé P2P1 complète ou utilise **Choisir mon fichier de licence (.txt)** si tu as reçu un fichier. Clique ensuite sur **Activer ma licence**.
 4. Sur le Mac, ouvre **Connexion** puis **Afficher PIN et QR · 30 s**. Scanne le QR avec ton iPad ou ton iPhone sur le même réseau, ou ouvre l’adresse indiquée et saisis le PIN. Le QR disparaît si la connexion au pont est perdue.
    - *iPad / iPhone* : dans Safari, **Partager → Sur l’écran d’accueil** donne le vrai plein écran, sans barre d’adresse.
 5. Si Prod2Perf affiche **🔑 Activation**, colle ta clé personnelle (`P2P1-…`). L’activation se fait **100 % hors ligne**, une seule fois sur le Mac, et vaut pour tous tes écrans connectés.
-6. Wi-Fi ou câble USB-C : les deux marchent (priorité automatique USB-C au branchement). Si la liaison coupe, l’appli se reconnecte seule et recale les faders sur Live.
+6. Wi-Fi ou câble USB-C : les deux marchent (priorité USB-C dès que le lien réseau est disponible). Si la liaison coupe, l’appli se reconnecte seule et recale les faders sur Live.
+   Si le voyant reste sur Wi-Fi, garde l’iPad déverrouillé et attends que le Mac attribue une adresse au câble. Cette étape peut prendre plus de 20 secondes. En cas de coupures, essaie un câble de données directement sur un autre port, puis ouvre le diagnostic liaison.
 
 **Leçon guidée dans Live** — Dans l’application Mac Prod2Perf, choisis **Options → Afficher la leçon Live**. Le Finder sélectionne une nouvelle copie de `Prod2Perf Tablette.als` dans Musique/Ableton. Enregistre ton Set en cours avant de l’ouvrir. Garde le dossier `Prod2Perf Tablette Lessons` à côté du Set. La leçon comporte six pages en français ou en anglais. Le Set de démonstration a été préparé à partir de Live 12.4.17.
 
@@ -150,6 +196,26 @@ Seules ces configurations sont testées et prises en charge en V1 :
 ---
 
 <a id="barre"></a>
+
+Dans **Vues**, activez le mode iPhone pour alléger le transport. Le bouton ••• réaffiche les commandes. Dans l’éditeur MIDI, faites glisser la barre horizontalement.
+
+### Conduite des vues
+
+Touchez le **drapeau** près du bouton Vues pour rappeler une vue. Maintenez-le ou choisissez **Réglages** pour sélectionner la source et la piste du prompteur. Choisissez **Manuelle** pour préparer le spectacle. **Arrangement** suit les clips de la piste choisie, **Session** suit ses lancements, **Repères** suit les positions de Live et **Drum Rack** suit les pads. **Automatique** donne la priorité aux pads touchés, puis au clip Session en cours, au clip Arrangement et enfin aux repères. Un repère masqué au passage ne revient pas à la fin du clip.
+
+Le verrou suspend le pilotage automatique. Après un choix manuel, la reprise peut se faire à la prochaine commande ou attendre que vous retiriez le verrou. Les préférences sont propres au navigateur et à l’adresse de connexion. Dans **Sur cet appareil**, choisissez la vue reçue puis la vue à afficher sur cet écran.
+
+En production, maintenez un clip, un repère ou un pad du prompteur et choisissez **Conduite · Vue et couleur**. Le bouton **Éditer un message** des réglages donne aussi accès aux quatre sources. Prévisualisez puis confirmez le renommage. Avec un ancien Remote Script, copiez le nom du clip Arrangement puis collez-le dans Live. Le renommage direct exige le pont et le Remote Script compatibles, sans enregistrement en cours. Exemple de nom complet : `Refrain [Scène] [#FF8800]`. La couleur explicite prime sur celle du clip puis sur celle de la vue. La couleur du transport est indépendante de la couleur du texte du prompteur.
+
+Dans **Prompt**, le bouton Auto-vue permet aussi de passer de la conduite manuelle à la conduite automatique.
+
+**Répétition et MIDI** se trouve dans les réglages du drapeau. Le tableau réunit repères et clips Arrangement. Les positions sont exprimées en noires depuis le début du morceau. Les lignes marquées ⚠ se chevauchent. Modifiez une position pour simuler un déplacement. La simulation disparaît à la fermeture. Un appui sur le nom d’une vue la rappelle réellement sur cet écran. Pour modifier un nom dans Live, utilisez Éditer en mode production.
+
+Pour un contrôleur externe, ouvrez le pont dans Chrome sur le Mac avec localhost, autorisez l’entrée MIDI et choisissez le périphérique. Sélectionnez une vue, touchez Apprendre puis envoyez un Program Change ou un Control Change de valeur 64 à 127. Redescendez sous 64 avant de rappeler la vue avec le même CC. Le canal MIDI fait partie de la commande. Fermer le tableau laisse le contrôleur actif. Le verrou bloque les commandes MIDI. Désactivez l’entrée pour effacer les affectations temporaires.
+
+Les réglages du drapeau proposent la sauvegarde locale et le transfert de profils JSON. La piste et les vues doivent correspondre sur l’appareil cible. Les affectations du contrôleur MIDI restent temporaires. Pour suivre une scène, placez un clip nommé avec la balise de vue sur la piste Coms de cette scène.
+
+Les enveloppes de clip Session permettent de travailler le volume, le panoramique, les envois et les paramètres de périphériques. En Arrangement, si Live ne fournit aucune enveloppe de clip éditable, utilisez les pistes d’automation dans Live. **Ouvrir dans Live** demande l’affichage du clip et du paramètre sélectionné dans la boîte Enveloppes. Le statut du paramètre est lu à l’ouverture. Utilisez **Relire** pour le mettre à jour. Si Live signale une automation suspendue, **Réactiver ce paramètre** ne concerne que la cible sélectionnée. L’action **Réactiver tout le Set** dans l’éditeur Session concerne toutes les automations suspendues.
 
 ## 3. La barre du haut
 
@@ -251,6 +317,8 @@ Menu d'un clip : **Notes MIDI / Courbe Audio** (ouvre l'éditeur) · **Session �
 
 Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂ Recadrer, Gain 0 dB, + Warp Marker.
 
+**Enveloppes de Session**. Choisis un paramètre proposé par Live, dessine la courbe puis touche **Appliquer à Live**. La confirmation remplace la courbe de ce paramètre par 64 pas. Réinitialiser modifie le dessin local. Applique tes changements avant de quitter la vue ou de changer de paramètre. Si le clip ou la courbe a changé dans Live, recharge la vue. Dans l’éditeur d’Arrangement, le dessin reste un aperçu local.
+
 ---
 
 <a id="arrange"></a>
@@ -278,7 +346,8 @@ Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂
 - **Vues** (colonne de droite) : Multi (volume, pan et boutons sur la même tranche) · Volume · Panning · Slots (les devices de chaque piste) · Toggles (M, S, ● en grand) · Send A à D. **Retours** et **Master** les affichent ou les cachent.
 - 2 appuis sur un fader = 0 dB · 2 appuis sur un pan = centre.
 - Vue Slots : 1 appui sur un device = l'ouvrir · 2 appuis = l'allumer ou l'éteindre.
-- **All Trk** : vue compacte ou large · **Double-tap** sur un fader = retour à 0 dB.
+- **All Trk** bascule entre les vues compacte et large.
+- **Supprimer un retour** en mode Production. Arrête Live, affiche les retours du Mixer et maintiens le nom du retour. Vérifie le nom avant de confirmer sous 15 secondes. La suppression retire aussi les effets du retour. En Jam, seul le chef peut confirmer.
 - **Barre d'options** : Toutes / Groupes · Relative (le fader ne saute pas sous le doigt) · 0 dB Limit · Zoom + / −.
 
 ---
@@ -292,7 +361,7 @@ Clip audio : le même menu ouvre la **courbe** — Warp on/off, Loop on/off, ✂
 - **Grid** : les devices de toutes les pistes. Une tuile = un device : 1 appui = l'ouvrir dans son panneau · 2 appuis = l'allumer ou l'éteindre · ⠿ pour le déplacer · ★ pour l'épingler dans le **Combo** (les devices épinglés de toutes les pistes, réunis sur un écran) · **+** pour ajouter un instrument ou un effet · **+ Piste** pour ajouter une piste MIDI ou audio.
 - **Colonne de droite** : Grid · Dev On · 🔓 Auto (suit la piste sélectionnée) / 🔒 Lock (reste sur cette piste) · Combo · Bank + / −.
 - **Barre d'options** : ◀ Track / Track ▶ · Vue (Auto, Faders, Rotatifs) · ★ Pin Combo · Masquer Chaîne · ◀ Dépl. / Dépl. ▶ · 🗑 Suppr.
-- Les Racks gardent leur vue à 32 macros, avec les variations.
+- **Variations de rack**. Affecte les macros dans Live avant de mémoriser une variation. Au rappel, vérifie les valeurs des macros assignées. Une macro libre peut garder sa valeur courante.
 
 ---
 
@@ -305,8 +374,31 @@ Touche une tuile : le device s'ouvre dans un panneau fait pour lui, rangé par o
 - **Drift** : sa surface complète.
 - **Instruments en panneaux** : Analog, Operator, Meld, Wavetable, Simpler, Sampler, Drum Sampler, Electric, Collision, Tension, Impulse, Bass, Poli, Granulator, Tree Tone, Vector FM, Vector Grain, Emit.
 - **Drum Synth** (DS Kick, Snare, Clap, HH, Tom…) : la barre du type de son, la courbe de pitch, le modèle et 4 potards.
+
+<a id="chromatic-2"></a>
+
+> ✦ **Piste d’écoute 2/3 · Instruments** — *« Si ton oscillateur affiche des hertz, essaie 220, 440 puis 880 Hz. Trois hauteurs, un même nom de note. Que fait la fréquence à chaque octave ? »*
+> *(Autres pistes ✦ : [Keys · 1/3](#chromatic-1) · [Effets · 3/3](#chromatic-3))*
+>
+> <details><summary>Après avoir écouté, ouvrir la clé ✦</summary>
+>
+> Avec le La de référence à **440 Hz**, **doubler la fréquence fait monter d’une octave** (220 Hz → 440 Hz → 880 Hz). Un oscillateur produit une hauteur musicale : chaque doublement ramène le même nom de note, une octave plus haut.
+>
+> </details>
+
 - **Effets** : EQ (EQ Eight, Channel EQ, filtres) · compresseurs (Glue, limiteur, gate, multibande…) · saturations (Saturator, Roar, Amp, Cabinet…) · réverbes · delays (Echo, Beat Repeat…) · modulations (Chorus, Phaser, Utility…) · Transient · effets MIDI (Arpeggiator, Chord, Scale…).
 - Les autres devices (VST, AU, Max for Live) ont un panneau visuel simple.
+
+<a id="chromatic-3"></a>
+
+> ✦ **Piste d’écoute 3/3 · Effets** — *« Tiens un La à 220 Hz avec un son riche en harmoniques. Sur un filtre passe-bas, descends doucement de 880 vers 220 Hz. Le son s’assombrit. La note jouée a-t-elle changé ? »*
+> *(Autres pistes ✦ : [Keys · 1/3](#chromatic-1) · [Instruments · 2/3](#chromatic-2))*
+>
+> <details><summary>Après avoir écouté, ouvrir la clé ✦</summary>
+>
+> **Non, la note jouée reste la même.** La fréquence de coupure indique où le filtre commence à atténuer une partie du spectre (les harmoniques). De même, dans un égaliseur, la fréquence centrale situe la bande travaillée : un repère à 440 Hz sur un effet ne signifie donc pas que l’on joue un La.
+>
+> </details>
 
 ![Le panneau d'Operator, par onglets](/images/prod2perf-manuel/device-operator.png)
 
@@ -342,6 +434,17 @@ Touche une tuile : le device s'ouvre dans un panneau fait pour lui, rangé par o
 - **Bandeau supérieur indépendant par surface** : appui long sur **`ISO`**, **`Keys`** ou **`Pads`** pour choisir quels boutons du bandeau s’affichent en **Prod** et en **Perf** (+ `↺ Bandeau d’usine`).
 - **Colonne latérale** : **Canal MIDI** (1 tap = grille `Ch.1` à `Ch.16`) · **Arm** · **Panic**.
 - Les notes sortent sur le port MIDI virtuel **« Prod2Perf MIDI »**.
+
+<a id="chromatic-1"></a>
+
+> ✦ **Piste d’écoute 1/3 · Keys** — *« Joue un La, puis retrouve-le une octave plus haut. Sa hauteur change. Qu’est-ce qui te permet de reconnaître la même note sur le piano et sur le clavier isomorphe ? »*
+> *(Autres pistes ✦ : [Instruments · 2/3](#chromatic-2) · [Effets · 3/3](#chromatic-3))*
+>
+> <details><summary>Après avoir écouté, ouvrir la clé ✦</summary>
+>
+> Sur le piano, le motif des touches noires se répète à l’identique à chaque octave ; sur le clavier isomorphe (ISO), le même écart géométrique ramène la même note une octave plus haut. La hauteur double en fréquence, mais l’identité de la note reste la même — à l’oreille comme sous les doigts.
+>
+> </details>
 
 ---
 
@@ -438,7 +541,7 @@ Un seul concept pour tout organiser : **les Vues** (bouton **Vues** en haut à d
 
 ![Le mode Aide : la fiche du bouton Tempo](/images/prod2perf-manuel/aide.png)
 
-Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et comment s'en servir (**51 fiches intégrées**, synchronisées avec l'interface). Rien n'est envoyé à Live. **Quitter** pour sortir.
+Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et comment s'en servir (**52 fiches intégrées**, synchronisées avec l'interface). Rien n'est envoyé à Live. **Quitter** pour sortir.
 
 ---
 
@@ -449,6 +552,9 @@ Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et commen
 ![Les Préférences : état du pont, Live, adresse réseau, Copier diagnostic](/images/prod2perf-manuel/preferences.png)
 
 1. Touche le bouton **Connexion** (point vert) pour voir l'état Wi-Fi / USB-C et lancer le **Diagnostic liaison**, ou ouvre **Préférences (⚙)** pour **↻ Resynchroniser** et **Copier diagnostic**.
+   La version de Prod2Perf apparaît dans le titre du panneau **Connexion**. Sur Mac, sélectionne Prod2Perf dans Applications et appuie sur **⌘ I**. Le pont technique a son propre numéro de version. **Mac piloté** indique le Mac auquel cet écran est relié. Vérifie son nom avant de modifier un Set lorsque plusieurs ponts sont ouverts.
+
+   **Durée de la liaison** compte le temps depuis la confirmation de la liaison actuelle. Le compteur repart à zéro après reconnexion ou passage du Wi-Fi à l’USB-C. **Aller-retour au pont** indique le délai réseau et de réponse du pont en millisecondes. **Dernière interruption** apparaît après une coupure.
 2. Appui long sur **Métronome** → Resynchroniser Live, ou 🩺 Diagnostic.
 3. Pare-feu macOS : autoriser `prod2perf-bridge`, et vérifier que le Terminal est activé dans *Réglages Système → Confidentialité et sécurité → Réseau local*.
 

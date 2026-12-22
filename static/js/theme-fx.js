@@ -375,7 +375,7 @@
         '<img src="/images/easter-sexy-prod2perf.webp" alt="Prod2Perf — Édition Sexy Flashy Rose sur iPad" style="aspect-ratio:3/4;border-radius:6px;">' +
         '<div class="fx-polaroid__cap" style="color:#f9a8d4;">Console tactile Ableton Live · Mode Club Néon</div>' +
       '</div>' +
-      '<div style="margin-top:12px;"><a href="/boutique/prod2perf/" style="display:inline-block;padding:9px 18px;border-radius:999px;background:linear-gradient(135deg,#ff2a9d,#9333ea);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(255,42,157,0.5);">Découvrir Prod2Perf (dès 9 €) →</a></div>',
+      '<div style="margin-top:12px;"><a href="/boutique/prod2perf/" style="display:inline-block;padding:9px 18px;border-radius:999px;background:linear-gradient(135deg,#ff2a9d,#9333ea);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(255,42,157,0.5);">Découvrir Prod2Perf →</a></div>',
       true
     );
   }

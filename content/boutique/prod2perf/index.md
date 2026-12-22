@@ -1,15 +1,14 @@
 ---
 title: Prod2Perf
-description: "De la production à la scène : console tactile 100 % locale pour Ableton Live 12 et Live 13 (bêta) sur iPad, iPhone et navigateur."
+description: "De la production à la scène : pilote Ableton Live 12 et 13 au doigt sur iPad et iPhone, 100 % local (Wi-Fi ou câble USB-C)."
 date: 2026-12-08
 showBreadcrumbs: true
 hideCTA: true
 weight: 10
 icon: "🎛️"
 image: "/images/prod2perf-manuel/mixer.webp"
-price: "Dès 9 € (Early Bird · au lieu de 15 €)"
-status: "Accès anticipé · V1.0.7"
-gumroad: "https://artn0art.gumroad.com/l/prod2perf"
+price: "Pas encore en vente"
+status: "Mac V1 (1.0.8) · Répétition privée"
 aliases:
   - /prod2perf/
   - /prod2live/
@@ -252,6 +251,32 @@ aliases:
   .p2l-card h3 {
     margin: 0 0 6px !important;
     font-size: 1rem;
+  }
+  .p2l-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .p2l-ico {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #14161b;
+    color: #5eead4;
+    border: 1px solid rgba(94, 234, 212, 0.35);
+    flex-shrink: 0;
+  }
+  .p2l-ico svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
   .p2l-card p {
     margin: 0;
@@ -602,16 +627,20 @@ aliases:
 </style>
 
 <div class="p2l-hero">
-  <span class="p2l-badge">Accès anticipé · V1.0.7</span>
+  <span class="p2l-badge">Mac V1 (1.0.8) · En préparation / Répétition privée</span>
   <h2>Pilote Ableton Live au doigt<br><span class="p2l-h2-sub">de la production à la scène.</span></h2>
   <p>
-    Console tactile 100 % locale pour Ableton Live 12 et Live 13 (bêta) sur iPad, iPhone et Mac.<br>Mac requis · Installateur non signé · Clé envoyée manuellement par e-mail après achat.
+    Transforme ton <strong>iPad ou ton iPhone</strong> en console tactile pour <strong>Ableton Live 12 et Live 13</strong> : lance tes clips, règle tes faders, joue des accords et tiens ton set sur scène sans toucher la souris.<br>
+    <strong>100 % local (Wi-Fi ou câble USB-C)</strong> · Mac requis (macOS 12+) · Zéro abonnement · Windows reste un chantier indépendant.
   </p>
   <div class="p2l-actions">
-    <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Early Bird — dès 9 €</a>
-    <a class="p2l-btn p2l-btn--ghost" href="#demo">🎛️ Essayer la démo (30 s)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/en/">🇬🇧 English</a>
+    <a class="p2l-btn p2l-btn--primary" href="/boutique/prod2perf-compat/">Vérifier ma compatibilité</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/manuel-prod2perf/">Manuel en ligne</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/en/">English</a>
   </div>
+  <p class="p2l-meta">
+    <strong>Vente suspendue</strong> le temps de stabiliser la version Mac V1 (1.0.8), en répétition privée (<a href="/downloads/version.json" style="color:#5eead4">manifeste technique</a>) · Sans ligne de commande pour l’utilisateur · <a href="/boutique/prod2perf-compat/#recuperer" style="color:#cbd5e1;text-decoration:underline">Retrouver ma licence</a>.
+  </p>
 </div>
 
 <div class="p2l-gallery" id="apercu">
@@ -692,24 +721,23 @@ aliases:
 })();
 </script>
 
-## Essaie Prod2Perf en direct (multipiste 4 pistes) {#demo}
+## Essayer la démo interactive dans le navigateur (30 s) {#demo}
 
 <div class="p2l-try-strip">
-  <div class="p2l-try-step"><strong>1. Lance le son (5 s)</strong>Clique sur <em>🔊 Son</em> puis tape un clip Drums ou Bass.</div>
-  <div class="p2l-try-step"><strong>2. Manipule en live (10 s)</strong>Bascule en <em>⚡ Perf</em>, bouge les faders ou le pavé <em>XY 4 balles</em>.</div>
-  <div class="p2l-try-step"><strong>3. Édite au doigt (15 s)</strong>Ouvre un clip (✎) ou allonge un bloc dans la vue <em>Arrangement</em>.</div>
+  <div class="p2l-try-step"><strong>1. Lance un son (5 s)</strong>Touche <em>🔊 Son</em> puis déclenche un clip Batterie ou Basse.</div>
+  <div class="p2l-try-step"><strong>2. Mixe en direct (10 s)</strong>Passe en mode <em>⚡ Perf</em>, glisse les faders ou le pavé <em>XY 4 balles</em>.</div>
+  <div class="p2l-try-step"><strong>3. Compose au doigt (15 s)</strong>Ouvre un clip (✎) ou déplace tes blocs dans la vue <em>Arrangement</em>.</div>
 </div>
 
 <div class="p2l-demo-wrap">
   <div class="p2l-demo-head">
-    <span class="p2l-demo-chip">🎵 4 pistes live · Drums, Bass, Chords, Lead</span>
-    <span class="p2l-demo-chip">🧩 Clips : créer · effacer · éditer les notes</span>
-    <span class="p2l-demo-chip">🎼 Arrangement : créer · déplacer · allonger · effacer</span>
-    <span class="p2l-demo-chip">🎚️ Mixer · EQ Eight · XY 4 balles</span>
+    <span class="p2l-demo-chip">4 pistes audio autonomes</span>
+    <span class="p2l-demo-chip">Aucune installation requise</span>
+    <span class="p2l-demo-chip">Idéal pour découvrir Prod2Perf</span>
   </div>
-  <iframe class="p2l-demo-iframe" src="/prod2perf-demo/?embed=1" title="Démo interactive multipiste 4 pistes Prod2Perf" loading="lazy"></iframe>
+  <iframe class="p2l-demo-iframe" src="/prod2perf-demo/?embed=1" title="Démo interactive Prod2Perf dans le navigateur" loading="lazy"></iframe>
   <div class="p2l-demo-bar">
-    <span>Clique sur <strong>🔊 Son</strong> (ou lance un clip) pour manipuler le multipiste en direct : édite les notes (✎), crée/efface des clips et allonge-les dans l’Arrangement.</span>
+    <span>Tu as un Mac + Live 12/13 ? <a href="/boutique/prod2perf-compat/">Vérifie ta compatibilité en 4 clics →</a></span>
     <a href="/prod2perf-demo/" target="_blank" rel="noopener">Ouvrir la démo en plein écran ↗</a>
   </div>
 </div>
@@ -769,36 +797,32 @@ aliases:
   <a href="https://www.youtube.com/channel/UC4OWp2pg_20HJYxIcX4W64A" target="_blank" rel="noopener">▶ Ouvrir la chaîne YouTube ↗</a>
 </div>
 
-## 7 atouts pensés pour créer et jouer sans toucher la souris
+## Pensé pour créer et jouer sans toucher la souris
 
 <div class="p2l-grid">
   <div class="p2l-card">
-    <h3>🎛️ Mode Prod &amp; Mode ⚡ Perf</h3>
-    <p>Split Screen libre (1 à 4 volets), 3 Workspaces personnalisables avec logos musicaux, Mode Sombre / Mode Clair dans Préférences, et priorité temps réel absolue en mode Perf.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span>Mode Prod &amp; Mode Perf</span></h3>
+    <p>Split Screen libre (1 à 4 volets), 3 Workspaces personnalisables, Mode Sombre / Clair et verrouillage scène en mode Perf pour limiter les fausses manipulations.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎹 Surface dédiée Drift (bêta)</h3>
-    <p>Les paramètres d’Ableton Drift accessibles au doigt sans Max for Live : Filter XY, Enveloppes ADSR/Cycling, Oscillateurs, LFO et Mod Matrix en 8 onglets <em>(en cours de validation terrain V1)</em>.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8l6 4-6 4Z" fill="currentColor"/></svg></span><span>Grille Clips &amp; Barre de progression</span></h3>
+    <p>Lance tes clips et scènes du bout du doigt. Une fine barre sous chaque piste suit la lecture en temps réel sans gêner la lisibilité des noms.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎤 Prompteur &amp; Coms Drum Rack (bêta)</h3>
-    <p>Chaque pad d’un Drum Rack Live devient une com ou un top activable (texte seul muet ou texte + voix routée dans les In-Ears), avec bandeau scène flottant <em>(en cours de validation terrain V1)</em>.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3v18M3 6h3m6 0h9M3 12h3m6 0h5M12 18h8" stroke-width="2.4"/></svg></span><span>Vraie vue Arrangement</span></h3>
+    <p>Timeline tactile fluide : déplacer et étirer des clips, zoom 2 doigts, pistes Groupes pliables et repères instantanés.</p>
   </div>
   <div class="p2l-card">
-    <h3>Progression des clips en vue Session</h3>
-    <p>Une fine barre sous le nom de chaque piste indique où en est le clip en lecture. Les cases restent libres pour lire les noms et lancer les clips. Tu peux masquer la barre dans les Préférences.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3v3m0 4v11M12 3v11m0 4v3M19 3v5m0 4v9M2.5 8h5m2 8h5m2-6h5" stroke-width="2.2"/></svg></span><span>Mixer, Devices &amp; Browser</span></h3>
+    <p>Faders absolus/relatifs, Pan, Sends A–D, contrôle des effets Live, Piano Roll / Drum Pad et parcours complet de ta bibliothèque Ableton Live.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎼 Vraie vue Arrangement</h3>
-    <p>Timeline tactile fluide : déplacer/étirer/créer des clips, zoom 2 doigts + 2-tap zoom sur la boucle, pistes Groupes pliables, repères instantanés et synchro multi-écrans.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19a10 10 0 1 1 16 0M12 12l4-5"/><circle cx="12" cy="12" r="5.6"/></svg></span><span>Keys, Pads &amp; Studio XY</span></h3>
+    <p>Clavier à gammes verrouillées, pads de batterie, pavé XY 4 balles et surfaces de contrôle sur mesure pour tes synthés et racks.</p>
   </div>
   <div class="p2l-card">
-    <h3>🎚️ Mixer, Clip Editor &amp; Browser</h3>
-    <p>Faders absolus/relatifs, Pan, Sends A–D, Piano Roll &amp; Drum Pad, et parcours complet de ta bibliothèque &amp; Collections Ableton Live.</p>
-  </div>
-  <div class="p2l-card">
-    <h3>🎸 Mode Jam Collectif (jusqu’à 5 écrans)</h3>
-    <p>Idéal en atelier, répétition ou petit collectif (jusqu’à 5 appareils en bêta) : connexion par QR Code hors-ligne, droits par pupitre (Clips, Mix, Keys, FX) et Gel global.</p>
+    <h3><span class="p2l-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1.875" y="2.625" width="20.25" height="14.25" rx="2.25" stroke-width="2.25"/><path d="M6.75 7.5h10.5M6.75 12h6.75M12 17.25V21M7.5 21h9" stroke-width="2.25"/></svg></span><span>100 % local &amp; sans Terminal</span></h3>
+    <p>Aucune app sur l’App Store, aucun cloud : ton Mac héberge l’interface sur ton Wi-Fi local ou ton câble USB-C, avec activation hors-ligne en 1 clic.</p>
   </div>
 </div>
 
@@ -806,17 +830,17 @@ aliases:
 
 <div class="p2l-steps">
   <div class="p2l-step">
-    <strong>1. Installe Prod2Perf sur ton Mac</strong>
-    <p>Télécharge et ouvre <a href="/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c" download><code>Prod2Perf-v1.0.7-Installer.pkg</code></a>. Cet installateur non signé installe l’app, la surface de contrôle et le pont local. Ouvre Prod2Perf dans Applications. Le menu <strong>Options</strong> permet de choisir ta bibliothèque Live, de réparer le pont et de copier le diagnostic. Si Live était ouvert, redémarre-le après installation.</p>
+    <strong>1. Vérifie ton Mac et installe Prod2Perf</strong>
+    <p>Prod2Perf n’est pas encore en vente. En attendant, utilise l’<a href="/boutique/prod2perf-compat/">assistant de compatibilité en 4 clics</a> (macOS 12+ et Live 12/13 requis). La nouvelle version Mac V1 (<code>1.0.8</code>) est en répétition privée avant mise en ligne publique (voir <a href="/downloads/version.json"><code>version.json</code></a>).</p>
   </div>
   <div class="p2l-step">
     <strong>2. Active la surface dans Ableton Live</strong>
-    <p>Ouvre Ableton Live → <em>Réglages → Link, Tempo &amp; MIDI → Surface de contrôle</em> → sélectionne <strong>Prod2Perf</strong> dans une seule version de Live à la fois.</p>
+    <p>Ouvre Ableton Live 12 ou 13 → <em>Réglages → Link, Tempo &amp; MIDI → Surface de contrôle</em> → sélectionne <strong>Prod2Perf</strong> dans une seule version de Live à la fois.</p>
   </div>
   <div class="p2l-step">
-    <strong>3. Active la licence sur le Mac et connecte ta tablette</strong>
-    <p>Sur le Mac, ouvre Prod2Perf et colle ta clé <code>P2P1-…</code> ou importe ton fichier .txt dans Préférences. Clique sur <strong>Activer ma licence</strong> puis choisis <strong>Connexion → Afficher PIN et QR · 30 s</strong>. Scanne le QR depuis la tablette sur le même réseau. Pour invalider un ancien lien, régénère le PIN puis reconnecte les tablettes. L’activation fonctionne hors ligne. Garde le QR code privé.</p>
-    <p>Pour suivre la leçon dans Live, choisis <strong>Options → Afficher la leçon Live</strong> dans l’application Mac. Enregistre ton Set avant d’ouvrir la copie sélectionnée dans le Finder. Six pages sont disponibles en français et en anglais.</p>
+    <strong>3. Importe ta licence en 1 clic et scanne le QR</strong>
+    <p>Dans Prod2Perf sur ton Mac, importe le fichier <code>Prod2Perf-Licence-….txt</code> reçu par e-mail (ou colle ta clé <code>P2P1-…</code>) et clique sur <strong>Activer ma licence</strong>. Ensuite, choisis <strong>Connexion → Afficher PIN et QR · 30 s</strong> et scanne le QR code depuis ton iPad ou iPhone sur le même réseau (ou en USB-C).</p>
+    <p>Pour suivre la leçon guidée dans Live, choisis <strong>Options → Afficher la leçon Live</strong> dans l’application Mac (disponible en français et en anglais).</p>
   </div>
 </div>
 
@@ -825,31 +849,31 @@ aliases:
 <div class="p2l-faq">
   <details>
     <summary>Quels Mac, tablettes et versions d’Ableton Live sont compatibles ?</summary>
-    <p><strong>Mac :</strong> macOS 12 ou plus récent, binaire natif Universal (Intel et Apple Silicon M1/M2/M3/M4).<br><strong>Ableton Live :</strong> Live 12 et Live 13 (bêta) <em>(Live 11 non pris en charge en V1)</em>.<br><strong>Écrans recommandés (V1) :</strong> iPad / iPhone <strong>iPadOS / iOS 15+</strong> (Safari plein écran, Wi‑Fi &amp; USB‑C), navigateur Mac, et <strong>Android 10+ en Wi‑Fi via QR Code</strong> <em>(Best Effort V1 ; anciens iPads iOS 10–14 non garantis en temps réel ; Android USB hors V1 ; Windows prévu en V3)</em>.</p>
+    <p><strong>Périmètre prévu pour la V1 Mac (en cours de qualification) :</strong><br>• <strong>Ordinateur hôte :</strong> Mac sous <strong>macOS 12 ou plus récent</strong> (Apple Silicon M1–M4 et Intel). <em>Windows reste un chantier indépendant, non inclus dans la V1 Mac.</em><br>• <strong>Ableton Live :</strong> <strong>Live 12 et Live 13</strong> <em>(Live 11 et versions antérieures non supportés)</em>.<br>• <strong>Écrans :</strong> <strong>iPad et iPhone (iOS / iPadOS 15+)</strong> via Safari en Wi‑Fi local ou câble USB‑C, et navigateur du Mac.<br><a href="/boutique/prod2perf-compat/">→ Tester ma configuration en 4 clics</a></p>
   </details>
   <details>
     <summary>Que faire si macOS bloque l’installation ?</summary>
-    <p>Le paquet V1.0.7 est non signé et non notarisé. Télécharge-le ici ou depuis ton achat Gumroad. Après une tentative d’ouverture, si tu as vérifié la provenance du fichier, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour « Ouvrir quand même » dans Réglages Système → Confidentialité et sécurité. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
+    <p>L’installateur V1 actuel n’est pas encore signé Apple Developer. Si tu as vérifié sa provenance sur ton espace d’achat ou sur <code>artn0art.com</code>, consulte les <a href="https://support.apple.com/fr-fr/102445">instructions d’Apple</a> pour autoriser « Ouvrir quand même » dans <em>Réglages Système → Confidentialité et sécurité</em>. Si macOS indique que le fichier est endommagé ou malveillant, arrête l’installation et contacte le support.<br>Si tu utilises la <strong>Télécommande Mac</strong> (<code>⌘S</code>, raccourcis clavier), macOS demandera aussi l’autorisation <em>Accessibilité / Automatisation</em> (optionnel, inutile pour piloter Ableton Live).</p>
   </details>
   <details>
-    <summary>Où est ma clé après le paiement ?</summary>
-    <p>Le téléchargement de l’installateur est libre. L’achat sur Gumroad donne droit à une clé personnelle envoyée manuellement, séparément du reçu, à l’adresse de ta commande. Vérifie les indésirables. Si la clé manque, écris à <a href="mailto:artn0art@proton.me">artn0art@proton.me</a> avec ta référence de commande, sans envoyer de clé ni de PIN.</p>
+    <summary>Où retrouver ma clé de licence ou mon téléchargement ?</summary>
+    <p>Si tu as acheté Prod2Perf avant la suspension de la vente, tu as reçu deux éléments distincts : le reçu Gumroad (avec ton accès au téléchargement) et ta licence nominative <code>P2P1-…</code> accompagnée d’un fichier <code>.txt</code> importable sans Terminal. Vérifie d’abord tes indésirables (expéditeur <code>licence@artn0art.com</code>) puis consulte notre <a href="/boutique/prod2perf-compat/#recuperer">guide pas à pas de récupération</a> ou écris à <a href="mailto:artn0art@proton.me">artn0art@proton.me</a> avec ton e-mail d’achat (sans jamais envoyer ta clé ni ton PIN).</p>
   </details>
   <details>
     <summary>La tablette ou Live ne répond pas. Que vérifier ?</summary>
-    <p>Sur le Mac, ouvre Prod2Perf et vérifie que Live est connecté. Si le port 9877 est occupé, désactive la surface Prod2Perf dans l’autre version de Live et réactive-la dans celle que tu utilises. Si seul l’écran distant est déconnecté, rejoins le même Wi-Fi que le Mac et scanne à nouveau son QR code. Sur Android, utilise le Wi-Fi.</p>
+    <p>Sur le Mac, ouvre Prod2Perf et vérifie que Live est connecté. Si plusieurs versions de Live sont installées, désactive la surface Prod2Perf dans l’autre version et ne la garde active que dans celle utilisée. Si seul l’iPad/iPhone est déconnecté, vérifie qu’il est sur le même Wi‑Fi que le Mac (ou relié en USB‑C) et scanne à nouveau le QR code. Consulte le <a href="/manuel-prod2perf/09-depannage/">chapitre Dépannage du manuel</a>.</p>
   </details>
   <details>
     <summary>Est-ce que Prod2Perf a besoin d’Internet sur scène ?</summary>
-    <p><strong>Jamais.</strong> Ta clé nominative <code>P2P1-…</code> est envoyée par email après achat sur Gumroad. Une fois collée sur ton Mac, tout est vérifié localement. Tous tes iPads/iPhones/tablettes Wi‑Fi connectés à ce Mac héritent automatiquement de la licence, même en mode avion sur un routeur Wi‑Fi local ou en USB‑C.</p>
+    <p><strong>Jamais.</strong> Une fois ta licence activée sur ton Mac, la vérification est 100 % locale. Tous tes iPads/iPhones connectés à ce Mac en Wi‑Fi local (même sans Internet, en Mode Avion + Wi‑Fi ON) ou par câble USB‑C fonctionnent hors ligne.</p>
   </details>
   <details>
-    <summary>Comment signaler un bug pendant la bêta ?</summary>
-    <p>Touche le voyant Wi‑Fi en haut à droite (<strong>Préférences</strong>) → <strong>Copier diagnostic</strong> (la Boîte Noire intègre automatiquement les dernières erreurs techniques) et retire toute donnée personnelle, clé ou adresse privée avant de l’envoyer par mail à <a href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Retour%20B%C3%AAta">artn0art@proton.me</a>.</p>
+    <summary>Comment signaler un bug ou consulter le manuel complet ?</summary>
+    <p>Le manuel unifié est disponible en ligne sur <a href="/manuel-prod2perf/">/manuel-prod2perf/</a>. Pour signaler un souci : touche le voyant <strong>Connexion</strong> → <strong>Diagnostic liaison / Copier diagnostic</strong> et écris à <a href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Support">artn0art@proton.me</a> sans joindre ta clé de licence ni ton PIN.</p>
   </details>
   <details>
-    <summary>Et la suite (Roadmap V2 &amp; V3) ?</summary>
-    <p><strong>V2 :</strong> Synthé <strong>Meld 100 %</strong>, instruments de l’<strong>Ableton Move</strong>, nouveautés complètes Live 13, <strong>Studio multi-destinations &amp; courbes</strong>, et <strong>Mode Custom</strong> (identité visuelle personnalisable &amp; packs d’icônes).<br><strong>Futurs modules issus de la boutique M4L :</strong> une fois mûris individuellement, les 6 devices Max for Live (<a href="/boutique/push3-harmonic-companion/">Push 3 Harmonic</a>, <a href="/boutique/push3-finger-drumming/">Push 3 Finger Drumming</a>, <a href="/boutique/chant-companion/">Chant Companion</a>, <a href="/boutique/smooth-automator-pro/">Smooth Automator Pro</a>, <a href="/boutique/mastering-check/">Mastering Check</a> et <a href="/boutique/joker/">Joker</a>) ont vocation à rejoindre l’écosystème <strong>Prod2Perf</strong>.<br><strong>V3 :</strong> Portage <strong>Windows (PC) &amp; Android</strong> et partage communautaire.</p>
+    <summary>Et la suite après la V1 Mac ?</summary>
+    <p>Les retours de la qualification Mac V1 (1.0.8) préparent les évolutions futures (instruments additionnels Live 13, personnalisation avancée). Le portage Windows reste un chantier technique séparé, sans calendrier annoncé ni inclus dans la licence V1 Mac.</p>
   </details>
 </div>
 
@@ -868,13 +892,13 @@ aliases:
     <tbody>
       <tr>
         <td><strong>Prix</strong></td>
-        <td class="is-hi">Dès 9 € (une fois, sans abo)</td>
+        <td class="is-hi">Paiement unique prévu, sans abonnement</td>
         <td>200 € – 1 800 €</td>
-        <td>Abonnement ou 20–50 €</td>
+        <td>Achat unique ou abonnement</td>
       </tr>
       <tr>
-        <td><strong>Écrans &amp; recyclage</strong></td>
-        <td class="is-hi">iPad, iPhone, Mac, Android Wi‑Fi (jusqu’à 5 écrans)</td>
+        <td><strong>Écrans compatibles (Mac V1)</strong></td>
+        <td class="is-hi">iPad &amp; iPhone (iOS 15+) + navigateur Mac</td>
         <td>1 seul matériel dédié</td>
         <td>Souvent iOS récent seul</td>
       </tr>
@@ -885,14 +909,14 @@ aliases:
         <td>Variable</td>
       </tr>
       <tr>
-        <td><strong>Vraie vue Arrangement + Prompteur</strong></td>
-        <td class="is-hi">Oui (timeline tactile + coms scène)</td>
+        <td><strong>Vraie vue Arrangement + Clips</strong></td>
+        <td class="is-hi">Oui (timeline tactile + grille Session)</td>
         <td>Rare / écran étroit</td>
         <td>Souvent Session uniquement</td>
       </tr>
       <tr>
         <td><strong>Ableton Live 12 &amp; 13</strong></td>
-        <td class="is-hi">Natif (Remote Script + pont C++20)</td>
+        <td class="is-hi">Natif (Remote Script + pont macOS dédié)</td>
         <td>Oui</td>
         <td>Dépend des mises à jour</td>
       </tr>
@@ -921,14 +945,14 @@ aliases:
 </div>
 
 <section class="p2l-feedback" id="retours-v2" aria-labelledby="p2l-fb-title">
-  <h3 id="p2l-fb-title">💡 Proposer une idée ou un retour pour les prochaines versions</h3>
-  <p class="p2l-feedback-lead">Prod2Perf évolue avec tes besoins sur scène et en studio (V2 : Meld, Move, Live 13, Mode Custom · V3 : Windows / Android). Envoie une suggestion, un besoin de contrôleur ou un retour d’usage en 30 secondes.</p>
+  <h3 id="p2l-fb-title">💡 Proposer une idée ou un retour d’usage</h3>
+  <p class="p2l-feedback-lead">Prod2Perf évolue avec tes besoins sur scène et en studio. Envoie une suggestion, un besoin de contrôleur ou un retour d’usage en 30 secondes.</p>
   <form id="p2lFeedbackForm" novalidate>
     <div class="p2l-fb-grid">
       <div class="p2l-fb-field">
         <label for="p2lFbType">Type de retour</label>
         <select id="p2lFbType">
-          <option value="Idée / fonctionnalité (V2–V3)">✨ Idée / fonctionnalité (V2–V3)</option>
+          <option value="Idée / fonctionnalité">✨ Idée / fonctionnalité</option>
           <option value="Instrument ou contrôleur souhaité">🎛️ Instrument / contrôleur souhaité</option>
           <option value="Retour d’usage scène / studio">🎤 Retour d’usage scène / studio</option>
           <option value="Bug ou friction">🐛 Bug ou friction</option>
@@ -938,7 +962,7 @@ aliases:
         <label for="p2lFbLive">Ableton Live</label>
         <select id="p2lFbLive">
           <option value="Ableton Live 12">Ableton Live 12</option>
-          <option value="Ableton Live 13 (bêta)">Ableton Live 13 (bêta)</option>
+          <option value="Ableton Live 13">Ableton Live 13</option>
           <option value="Live 11 ou autre">Live 11 ou autre</option>
           <option value="Pas encore installé">Pas encore installé</option>
         </select>
@@ -948,9 +972,8 @@ aliases:
         <select id="p2lFbDevice">
           <option value="iPad">iPad</option>
           <option value="iPhone">iPhone</option>
-          <option value="Android (Wi-Fi)">Android (Wi-Fi)</option>
           <option value="Navigateur Mac">Navigateur Mac</option>
-          <option value="Plusieurs écrans">Plusieurs écrans</option>
+          <option value="Autre">Autre</option>
         </select>
       </div>
     </div>
@@ -1033,24 +1056,23 @@ aliases:
 <div class="p2l-buy-bottom">
   <div>
     <h3>Prêt à passer au tactile ?</h3>
-    <p>Offre Early Bird <strong>dès 9 €</strong> <s>15 €</s> · Sans abonnement.</p>
+    <p>Mac V1 (1.0.8) en préparation · <strong>Pas encore en vente</strong> · La démo est ouverte à tous.</p>
   </div>
   <div class="p2l-actions">
-    <a class="p2l-btn p2l-btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">🛒 Acheter Early Bird — dès 9 € (Gumroad)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-v1.0.7-Installer.pkg?v=60d5590c" download>⬇ Installeur macOS (.pkg)</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/prod2perf/manuel/">📖 Manuel</a>
-    <a class="p2l-btn p2l-btn--ghost" href="/downloads/Prod2Perf-Manuel-v1.0.7.pdf" download>⬇ Manuel PDF</a>
-    <a class="p2l-btn p2l-btn--ghost" href="mailto:artn0art@proton.me?subject=Prod2Perf%20—%20Demande%20de%20cl%C3%A9%20B%C3%AAta&body=Salut%20artn0art%2C%0A%0AJe%20souhaite%20tester%20Prod2Perf%20en%20b%C3%AAta%20!%0A-%20Pr%C3%A9nom%20%2F%20Collectif%20%3A%20%0A-%20M%C3%A9tier%20%2F%20Usage%20(sc%C3%A8ne%2C%20studio%2C%20r%C3%A9gie%2C%20formation...)%20%3A%20%0A-%20Mac%20(Intel%20%2F%20M1-M4%20%2B%20macOS)%20%3A%20%0A-%20Version%20Ableton%20Live%20%3A%20%0A-%20Tablette%20%2F%20iPad%20%2F%20iPhone%20%3A%20">🔑 Clé Bêta (90 j)</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/boutique/prod2perf-compat/">✓ Compatibilité &amp; Licence</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/manuel-prod2perf/">📖 Manuel en ligne</a>
+    <a class="p2l-btn p2l-btn--primary" href="/prod2perf-demo/" target="_blank" rel="noopener">🎛️ Démo navigateur</a>
+    <a class="p2l-btn p2l-btn--ghost" href="/downloads/version.json">📋 Version V1 (1.0.8)</a>
   </div>
 </div>
 
 <div class="p2l-sticky-bar" id="p2lStickyBar" aria-label="Accès rapide Prod2Perf">
   <div class="p2l-sticky-bar__info">
-    <strong>Prod2Perf V1.0.7</strong> · Dès 9 € <span>(Early Bird · zéro abonnement)</span>
+    <strong>Prod2Perf Mac V1 (1.0.8)</strong> · <span>Pas encore en vente</span>
   </div>
   <div class="p2l-sticky-bar__actions">
-    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--ghost" href="#demo">Démo live</a>
-    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--primary" href="https://artn0art.gumroad.com/l/prod2perf" target="_blank" rel="noopener">Obtenir — 9 €</a>
+    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--ghost" href="/boutique/prod2perf-compat/">Compatibilité</a>
+    <a class="p2l-sticky-bar__btn p2l-sticky-bar__btn--primary" href="/prod2perf-demo/" target="_blank" rel="noopener">Essayer la démo</a>
   </div>
 </div>
 

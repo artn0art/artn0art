@@ -1,0 +1,160 @@
+{{ $currentURL := .RelPermalink }}
+{{ $section := site.GetPage "/manuel-prod2perf" }}
+{{ $chapters := (where (where site.RegularPages "Section" "manuel-prod2perf") "Params.chapter" "ne" nil).ByWeight }}
+{{ $modulesSection := site.GetPage "/manuel-prod2perf/05-modules" }}
+{{ $modules := slice }}
+{{ if $modulesSection }}
+  {{ $modules = $modulesSection.RegularPages.ByWeight }}
+{{ end }}
+
+<aside class="p2p-sidebar" id="p2p-sidebar" aria-label="Sommaire du manuel Prod2Perf">
+  <div class="p2p-sidebar__head">
+    <a class="p2p-sidebar__brand" href="/manuel-prod2perf/">
+      <span class="p2p-sidebar__logo" aria-hidden="true">◉</span>
+      <span>
+        <strong>Manuel Prod2Perf</strong>
+        <small>V1.0.8 · Guide pédagogique</small>
+      </span>
+    </a>
+    <button type="button" class="p2p-sidebar__close" id="p2p-sidebar-close" aria-label="Fermer le sommaire">✕</button>
+  </div>
+
+  <div class="p2p-search-box">
+    <label class="sr-only" for="p2p-search-input">Rechercher dans le manuel</label>
+    <input
+      type="search"
+      id="p2p-search-input"
+      class="p2p-search-input"
+      placeholder="🔍 Rechercher un module, geste…"
+      autocomplete="off"
+    />
+    <div id="p2p-search-results" class="p2p-search-results" hidden></div>
+  </div>
+
+  <div class="p2p-parcours-mini" aria-label="Choisir mon parcours">
+    <span class="p2p-parcours-mini__label">Mon parcours :</span>
+    <div class="p2p-parcours-mini__pills">
+      <button type="button" class="p2p-pill-btn" data-parcours="decouvre" title="Je veux jouer tout de suite">🎹 Découvrir</button>
+      <button type="button" class="p2p-pill-btn" data-parcours="apprends" title="Je veux construire un morceau">🎼 Apprendre</button>
+      <button type="button" class="p2p-pill-btn" data-parcours="recherche" title="Je cherche une fonction précise">🔍 Chercher</button>
+    </div>
+  </div>
+
+  <nav class="p2p-nav" aria-label="Chapitres du manuel">
+    <a class="p2p-nav__home {{ if eq $currentURL "/manuel-prod2perf/" }}is-active{{ end }}" href="/manuel-prod2perf/">
+      <span>🏠 Accueil &amp; Note aux musiciens</span>
+    </a>
+
+    <ol class="p2p-nav__list">
+      {{ range $chapters }}
+        {{ if lt (int .Params.chapter) 5 }}
+          {{ $isAct := eq $currentURL .RelPermalink }}
+          <li class="p2p-nav__item" data-parcours-tags="{{ delimit (.Params.parcours | default (slice "decouvre" "apprends" "recherche")) "," }}">
+            <a class="p2p-nav__link {{ if $isAct }}is-active{{ end }}" href="{{ .RelPermalink }}" data-page-id="{{ .RelPermalink }}">
+              <span class="p2p-nav__num">{{ .Params.chapter }}</span>
+              <span class="p2p-nav__title">{{ .Params.shortTitle | default .Title }}</span>
+              <span class="p2p-nav__check" aria-hidden="true"></span>
+            </a>
+          </li>
+        {{ end }}
+      {{ end }}
+
+      {{ if $modulesSection }}
+        {{ $inModules := hasPrefix $currentURL "/manuel-prod2perf/05-modules/" }}
+        <li class="p2p-nav__item p2p-nav__item--group" data-parcours-tags="decouvre,apprends,recherche">
+          <div class="p2p-nav__group-row">
+            <a class="p2p-nav__link {{ if eq $currentURL $modulesSection.RelPermalink }}is-active{{ end }}" href="{{ $modulesSection.RelPermalink }}" data-page-id="{{ $modulesSection.RelPermalink }}">
+              <span class="p2p-nav__num">5</span>
+              <span class="p2p-nav__title">{{ $modulesSection.Params.shortTitle | default "Les 9 modules" }}</span>
+              <span class="p2p-nav__check" aria-hidden="true"></span>
+            </a>
+            <button type="button" class="p2p-nav__toggle" aria-expanded="{{ if $inModules }}true{{ else }}false{{ end }}" aria-controls="p2p-modules-sub" title="Afficher les 9 modules">▾</button>
+          </div>
+          <ul class="p2p-nav__sub" id="p2p-modules-sub" {{ if not $inModules }}hidden{{ end }}>
+            {{ range $modules }}
+              <li>
+                <a class="p2p-nav__sublink {{ if eq $currentURL .RelPermalink }}is-active{{ end }}" href="{{ .RelPermalink }}" data-page-id="{{ .RelPermalink }}">
+                  <span class="p2p-nav__subicon" aria-hidden="true">{{ .Params.icon | default "•" }}</span>
+                  <span>{{ .Params.shortTitle | default .Title }}</span>
+                  <span class="p2p-nav__check" aria-hidden="true"></span>
+                </a>
+              </li>
+            {{ end }}
+          </ul>
+        </li>
+      {{ end }}
+
+      {{ range $chapters }}
+        {{ if gt (int .Params.chapter) 5 }}
+          {{ $isAct := eq $currentURL .RelPermalink }}
+          <li class="p2p-nav__item" data-parcours-tags="{{ delimit (.Params.parcours | default (slice "decouvre" "apprends" "recherche")) "," }}">
+            <a class="p2p-nav__link {{ if $isAct }}is-active{{ end }}" href="{{ .RelPermalink }}" data-page-id="{{ .RelPermalink }}">
+              <span class="p2p-nav__num">{{ .Params.chapter }}</span>
+              <span class="p2p-nav__title">{{ .Params.shortTitle | default .Title }}</span>
+              <span class="p2p-nav__check" aria-hidden="true"></span>
+            </a>
+          </li>
+        {{ end }}
+      {{ end }}
+    </ol>
+  </nav>
+
+  <div class="p2p-sidebar__foot">
+    <div class="p2p-progress-mini" id="p2p-progress-mini">
+      <div class="p2p-progress-mini__top">
+        <span>Progression locale</span>
+        <strong id="p2p-progress-pct">0 %</strong>
+      </div>
+      <div class="p2p-progress-bar"><span id="p2p-progress-fill" style="width:0%"></span></div>
+      <small>Privée sur cet appareil · <button type="button" id="p2p-progress-reset" class="p2p-link-btn">Réinitialiser</button></small>
+    </div>
+    <div class="p2p-sidebar__links">
+      <a href="/boutique/prod2perf/">← Page Prod2Perf</a>
+      <a href="/prod2perf-demo/">Essayer la démo</a>
+    </div>
+  </div>
+</aside>
+
+<div class="p2p-backdrop" id="p2p-backdrop" hidden></div>
+
+{{/* Index de recherche embarqué généré par Hugo */}}
+<script>
+window.P2P_MANUEL_INDEX = [
+  {{ with $section }}
+  {
+    title: {{ .Title | jsonify | safeJS }},
+    url: {{ .RelPermalink | jsonify | safeJS }},
+    section: "Accueil",
+    keywords: {{ (.Params.keywords | default "") | jsonify | safeJS }},
+    summary: {{ (.Params.description | default "") | jsonify | safeJS }}
+  },
+  {{ end }}
+  {{ range $chapters }}
+  {
+    title: {{ .Title | jsonify | safeJS }},
+    url: {{ .RelPermalink | jsonify | safeJS }},
+    section: "Chapitre {{ .Params.chapter }}",
+    keywords: {{ (.Params.keywords | default "") | jsonify | safeJS }},
+    summary: {{ (.Params.description | default "") | jsonify | safeJS }}
+  },
+  {{ end }}
+  {{ with $modulesSection }}
+  {
+    title: {{ .Title | jsonify | safeJS }},
+    url: {{ .RelPermalink | jsonify | safeJS }},
+    section: "Chapitre 5",
+    keywords: {{ (.Params.keywords | default "") | jsonify | safeJS }},
+    summary: {{ (.Params.description | default "") | jsonify | safeJS }}
+  },
+  {{ end }}
+  {{ range $modules }}
+  {
+    title: {{ .Title | jsonify | safeJS }},
+    url: {{ .RelPermalink | jsonify | safeJS }},
+    section: "Module · {{ .Params.shortTitle | default .Title }}",
+    keywords: {{ (.Params.keywords | default "") | jsonify | safeJS }},
+    summary: {{ (.Params.description | default "") | jsonify | safeJS }}
+  },
+  {{ end }}
+];
+</script>

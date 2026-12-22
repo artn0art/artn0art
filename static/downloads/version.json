@@ -1,0 +1,30 @@
+{
+  "product": "Prod2Perf",
+  "platform": "macOS",
+  "version": "1.0.8",
+  "reference": "F01",
+  "status": "private-rehearsal",
+  "installer": "Prod2Perf-v1.0.8-Installer.pkg",
+  "sha256": "55bd4081422d4abdd85150a6df8000fa8051b458e59ce7ac0daa4e414c864cc5",
+  "requirements": {
+    "os": "macOS 12+",
+    "arch": [
+      "arm64",
+      "x86_64"
+    ],
+    "ableton_live": [
+      "12",
+      "13"
+    ],
+    "screens": [
+      "iPadOS 15+",
+      "iOS 15+",
+      "Mac browser"
+    ],
+    "windows_included": false
+  },
+  "channel_107_preserved": false,
+  "manual_url": "/manuel-prod2perf/",
+  "compat_url": "/boutique/prod2perf-compat/",
+  "demo_url": "/prod2perf-demo/"
+}
