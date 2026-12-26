@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <!-- Option B : Carte électronique / Microcontrôleur audio DIY (style Push 3 précis) -->
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <!-- PCB outline -->
+    <rect x="96" y="106" width="320" height="252" rx="22" stroke-width="7.5"/>
+    <!-- Mounting holes -->
+    <circle cx="122" cy="132" r="7" stroke-width="4"/>
+    <circle cx="390" cy="132" r="7" stroke-width="4"/>
+    <circle cx="122" cy="332" r="7" stroke-width="4"/>
+    <circle cx="390" cy="332" r="7" stroke-width="4"/>
+
+    <!-- Central MCU chip with </> -->
+    <rect x="190" y="166" width="132" height="132" rx="14" stroke-width="6.5"/>
+    <!-- Chip pins (top/bottom/left/right) -->
+    <g stroke-width="5">
+      <line x1="216" y1="146" x2="216" y2="166"/><line x1="242" y1="146" x2="242" y2="166"/>
+      <line x1="268" y1="146" x2="268" y2="166"/><line x1="294" y1="146" x2="294" y2="166"/>
+      <line x1="216" y1="298" x2="216" y2="318"/><line x1="242" y1="298" x2="242" y2="318"/>
+      <line x1="268" y1="298" x2="268" y2="318"/><line x1="294" y1="298" x2="294" y2="318"/>
+      <line x1="170" y1="194" x2="190" y2="194"/><line x1="170" y1="220" x2="190" y2="220"/>
+      <line x1="170" y1="246" x2="190" y2="246"/><line x1="170" y1="272" x2="190" y2="272"/>
+      <line x1="322" y1="194" x2="342" y2="194"/><line x1="322" y1="220" x2="342" y2="220"/>
+      <line x1="322" y1="246" x2="342" y2="246"/><line x1="322" y1="272" x2="342" y2="272"/>
+    </g>
+    <!-- Code symbol inside chip -->
+    <polyline points="232,214 212,232 232,250" stroke-width="6"/>
+    <line x1="262" y1="208" x2="250" y2="256" stroke-width="6"/>
+    <polyline points="280,214 300,232 280,250" stroke-width="6"/>
+
+    <!-- Left PCB traces -> audio waveform pad -->
+    <path d="M 170,194 L 144,194 L 130,208 L 130,256" stroke-width="4.5"/>
+    <circle cx="130" cy="272" r="14" stroke-width="5"/>
+    <circle cx="130" cy="272" r="4" fill="#2d5232" stroke="none"/>
+
+    <!-- Right PCB traces -> rotary knob & jack -->
+    <path d="M 342,194 L 368,194 L 382,208" stroke-width="4.5"/>
+    <circle cx="382" cy="232" r="20" stroke-width="5"/>
+    <line x1="382" y1="232" x2="392" y2="218" stroke-width="5"/>
+    <path d="M 342,272 L 366,272" stroke-width="4.5"/>
+    <circle cx="382" cy="272" r="12" stroke-width="4.5"/>
+  </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="48" font-weight="900" letter-spacing="2" text-anchor="middle">BRICODAGE</text>
+</svg>

@@ -10,7 +10,7 @@ Cette politique décrit comment le site **artn0art.com** traite vos données per
 
 ## Responsable du traitement
 
-Arnaud Bannais (artn0art) — Entrepreneur individuel (Auto-entreprise) · SIRET : 849 803 325 00018 · Nantes (Loire-Atlantique), France (adresse complète communiquée sur demande) — contact : artn0art@proton.me
+Arnaud Bannais (artn0art) — Entrepreneur individuel (Auto-entreprise) · SIRET : 849 803 325 00018 · [À COMPLÉTER PAR DIDIER : adresse postale professionnelle complète] (Nantes, Loire-Atlantique, France) — contact : artn0art@proton.me
 
 ## Données collectées
 
@@ -27,7 +27,13 @@ Ces données servent **uniquement à répondre à votre demande** (prise de cont
 
 ## Durée de conservation
 
-Les échanges sont conservés le temps nécessaire au traitement de votre demande, puis archivés ou supprimés. Vous pouvez demander leur suppression à tout moment.
+- **Échanges par email (contact, support, devis)** : **3 ans** maximum à compter du dernier échange actif.
+- **Données techniques de livraison et récupération de licence (`LICENSES_KV`)** *(e-mail d'achat, identifiant de commande Gumroad, statut actif/révoqué pour permettre le renvoi de clé)* : **3 ans en base active** (expiration automatique TTL côté serveur), puis suppression automatique ; l'activation hors-ligne sur votre Mac reste ensuite valable sans serveur.
+- **Journaux techniques anti-abus (`/recover`)** *(compteur temporaire par adresse IP)* : **15 minutes** maximum (expiration automatique).
+- **Pièces comptables et justificatifs de vente** : **10 ans** en archive comptable séparée conformément aux obligations légales françaises.
+- **Données bancaires** : jamais collectées ni conservées par artn0art (traitement exclusif par Gumroad).
+
+Vous pouvez demander l’accès, la rectification ou la suppression de vos données à tout moment via `artn0art@proton.me`.
 
 ## Cookies et mesure d'audience
 
@@ -35,13 +41,19 @@ Les échanges sont conservés le temps nécessaire au traitement de votre demand
 
 > *(Si un outil d'analyse — Plausible, Matomo, Google Analytics… — est ajouté, cette section devra être mise à jour et un bandeau de consentement ajouté si requis.)*
 
-## Services tiers
+## Services tiers, sous-traitants et transferts hors UE
 
-Le site s'appuie sur ou renvoie vers des services externes :
+Le site et la chaîne de livraison de licences s'appuient sur les prestataires suivants :
 
-- **Gumroad** ([gumroad.com](https://gumroad.com)) : assure le paiement sécurisé, la facturation et la livraison des produits numériques achetés dans la boutique. Vos données de paiement sont traitées directement par Gumroad (artn0art n'a jamais accès à vos coordonnées bancaires).
+- **Gumroad, Inc.** ([gumroad.com](https://gumroad.com), États-Unis) : Merchant of Record assurant le paiement sécurisé, la facturation, la collecte TVA et le téléchargement des produits. artn0art n'a jamais accès à vos coordonnées bancaires.
+- **Cloudflare, Inc.** ([cloudflare.com](https://cloudflare.com), États-Unis / réseau mondial) : exécution du Worker de livraison/récupération de licences et stockage temporaire `LICENSES_KV` (TTL borné).
+- **Resend** ([resend.com](https://resend.com), États-Unis) : acheminement transactionnel de l'e-mail contenant votre clé nominative (`licence@artn0art.com`).
+- **Proton AG** ([proton.me](https://proton.me), Suisse — pays reconnu adéquat par la Commission européenne) : messagerie de support (`artn0art@proton.me`) et copie de suivi support.
+- **GitHub, Inc.** ([github.com](https://github.com), États-Unis) : hébergement du site vitrine statique.
 - **YouTube (`youtube-nocookie.com`)** : les vidéos de démonstration sont intégrées via le domaine à confidentialité renforcée `youtube-nocookie.com` (aucun cookie publicitaire déposé tant que vous ne lancez pas la lecture).
-- **Réseaux et plateformes** (Instagram, SoundCloud, GitHub) : en suivant ces liens, vous êtes soumis aux politiques de confidentialité respectives de ces services.
+- **Réseaux et plateformes** (Instagram, SoundCloud) : en suivant ces liens externes, vous êtes soumis à leurs politiques de confidentialité respectives.
+
+Les transferts de données vers des prestataires situés aux États-Unis sont encadrés par leurs mécanismes contractuels de conformité (Clauses Contractuelles Types / EU-US Data Privacy Framework selon les prestataires).
 
 ## Vos droits
 

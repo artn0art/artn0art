@@ -826,21 +826,25 @@ aliases:
   </div>
 </div>
 
-## Installation en 3 étapes (zéro Terminal)
+## Installation en 4 étapes (zéro Terminal)
 
 <div class="p2l-steps">
   <div class="p2l-step">
     <strong>1. Vérifie ton Mac et installe Prod2Perf</strong>
-    <p>Prod2Perf n’est pas encore en vente. En attendant, utilise l’<a href="/boutique/prod2perf-compat/">assistant de compatibilité en 4 clics</a> (macOS 12+ et Live 12/13 requis). La nouvelle version Mac V1 (<code>1.0.8</code>) est en répétition privée avant mise en ligne publique (voir <a href="/downloads/version.json"><code>version.json</code></a>).</p>
+    <p>Prod2Perf n’est pas encore en vente. En attendant, utilise l’<a href="/boutique/prod2perf-compat/">assistant de compatibilité en 4 clics</a> (macOS 12+ et Live 12/13 requis). La nouvelle version Mac V1 (<code>1.0.8</code>) est en répétition privée avant mise en ligne publique (voir <a href="/downloads/version.json"><code>version.json</code></a>). Le paquet s’appelle <code>Prod2Perf-v1.0.8-Installer.pkg</code>.</p>
   </div>
   <div class="p2l-step">
     <strong>2. Active la surface dans Ableton Live</strong>
-    <p>Ouvre Ableton Live 12 ou 13 → <em>Réglages → Link, Tempo &amp; MIDI → Surface de contrôle</em> → sélectionne <strong>Prod2Perf</strong> dans une seule version de Live à la fois.</p>
+    <p>Ouvre Ableton Live 12 ou 13 → <em>Réglages → Link, Tempo &amp; MIDI → Surface de contrôle</em> → sélectionne <strong>Prod2Perf</strong> dans une seule version de Live à la fois. Si Live est ouvert et que Play ne répond pas, c’est souvent cette étape.</p>
   </div>
   <div class="p2l-step">
-    <strong>3. Importe ta licence en 1 clic et scanne le QR</strong>
-    <p>Dans Prod2Perf sur ton Mac, importe le fichier <code>Prod2Perf-Licence-….txt</code> reçu par e-mail (ou colle ta clé <code>P2P1-…</code>) et clique sur <strong>Activer ma licence</strong>. Ensuite, choisis <strong>Connexion → Afficher PIN et QR · 30 s</strong> et scanne le QR code depuis ton iPad ou iPhone sur le même réseau (ou en USB-C).</p>
-    <p>Pour suivre la leçon guidée dans Live, choisis <strong>Options → Afficher la leçon Live</strong> dans l’application Mac (disponible en français et en anglais).</p>
+    <strong>3. Active ta licence, puis joue sur le Mac</strong>
+    <p>Dans Prod2Perf sur ton Mac, importe le fichier <code>Prod2Perf-Licence-….txt</code> reçu par e-mail séparé (ou colle ta clé <code>P2P1-…</code>) et clique sur <strong>Activer ma licence</strong>. N’invente jamais de clé. Ensuite : <strong>Play</strong>, puis un fader si le Set n’a pas de clip. Live d’essai peut jouer, pas enregistrer.</p>
+    <p>Pour la leçon, choisis <strong>Options → Afficher la leçon Live</strong> dans l’application Mac. Si Live peut enregistrer, enregistre d’abord ; avec Live d’essai, ouvre quand même la copie.</p>
+  </div>
+  <div class="p2l-step">
+    <strong>4. Connecte ensuite la tablette</strong>
+    <p>Choisis <strong>Connexion → Afficher PIN et QR · 30 s</strong> et scanne le QR code depuis ton iPad ou iPhone sur le même réseau (ou en USB-C). Le manuel pas à pas est sur <a href="/manuel-prod2perf/02-installer/">Installer et réussir sa première connexion</a>.</p>
   </div>
 </div>
 
@@ -849,7 +853,7 @@ aliases:
 <div class="p2l-faq">
   <details>
     <summary>Quels Mac, tablettes et versions d’Ableton Live sont compatibles ?</summary>
-    <p><strong>Périmètre prévu pour la V1 Mac (en cours de qualification) :</strong><br>• <strong>Ordinateur hôte :</strong> Mac sous <strong>macOS 12 ou plus récent</strong> (Apple Silicon M1–M4 et Intel). <em>Windows reste un chantier indépendant, non inclus dans la V1 Mac.</em><br>• <strong>Ableton Live :</strong> <strong>Live 12 et Live 13</strong> <em>(Live 11 et versions antérieures non supportés)</em>.<br>• <strong>Écrans :</strong> <strong>iPad et iPhone (iOS / iPadOS 15+)</strong> via Safari en Wi‑Fi local ou câble USB‑C, et navigateur du Mac.<br><a href="/boutique/prod2perf-compat/">→ Tester ma configuration en 4 clics</a></p>
+    <p><strong>Périmètre prévu pour la V1 Mac (en cours de qualification) :</strong><br>• <strong>Ordinateur hôte :</strong> Mac sous <strong>macOS 12 ou plus récent</strong> (Apple Silicon M1–M4 et Intel). <em>Windows reste un chantier indépendant, non inclus dans la V1 Mac.</em><br>• <strong>Ableton Live :</strong> <strong>Live 12</strong> et <strong>Live 13 Beta (expérimental)</strong>, une seule version ouverte à la fois <em>(Live 11 et versions antérieures non supportés)</em>. <em>Note : les 2 Sets de leçons d’exemple (<code>.als</code>, facultatifs) exigent Live 12.4.17+ ; le pilotage de tes propres Sets fonctionne dès Live 12.0.</em><br>• <strong>Écrans :</strong> <strong>iPad et iPhone (iOS / iPadOS 15+)</strong> via Safari en Wi‑Fi local ou câble USB‑C, et navigateur du Mac.<br><a href="/boutique/prod2perf-compat/">→ Tester ma configuration en 4 clics</a></p>
   </details>
   <details>
     <summary>Que faire si macOS bloque l’installation ?</summary>

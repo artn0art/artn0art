@@ -59,7 +59,7 @@ Rien n’est à installer sur votre iPad ou iPhone : votre écran affiche une in
 
 ---
 
-## Installation en 5 étapes
+## Installation en 6 étapes
 
 <figure class="p2p-figure">
   <img src="/images/prod2perf-manuel/multi-vues.png" alt="Prod2Perf connecté sur plusieurs écrans iPad en disposition multi-vues" />
@@ -92,15 +92,28 @@ Double-cliquez sur **`Prod2Perf-v1.0.8-Installer.pkg`**. L’assistant installe 
 
 ### Étape 3 — Activer votre licence sans Terminal (100 % hors-ligne)
 1. Ouvrez **Prod2Perf** depuis votre dossier Applications, puis ouvrez la console dans Safari sur votre Mac à l’adresse `http://127.0.0.1:8899`.
-2. Ouvrez **Préférences (⚙)**, puis cliquez sur **Choisir mon fichier de licence (.txt)** et sélectionnez le fichier `Prod2Perf-Licence-….txt` reçu par e-mail (ou collez directement la clé `P2P1-…`). **Aucune commande Terminal n’est requise.**
+2. Si la fenêtre **Activation** s’affiche, ou dans **Préférences (⚙)**, cliquez sur **Choisir mon fichier de licence (.txt)** et sélectionnez le fichier `Prod2Perf-Licence-….txt` reçu par e-mail (ou collez directement la clé `P2P1-…`). **Aucune commande Terminal n’est requise.**
 3. Cliquez sur **Activer ma licence**. L’activation est **100 % hors-ligne**, se fait une seule fois sur le Mac et couvre tous vos écrans connectés.
 
 <div class="p2p-callout p2p-callout--tip">
   <p class="p2p-callout__title">🔑 Vous ne retrouvez pas votre clé ou votre fichier .txt ?</p>
-  <p>Le reçu Gumroad sert au téléchargement de l’installateur, tandis que la licence (<code>P2P1-…</code> + fichier <code>.txt</code>) arrive dans un e-mail séparé (<code>licence@artn0art.com</code>). Vérifiez vos indésirables/spams et l’adresse e-mail d’achat, ou suivez le <a href="/boutique/prod2perf-compat/#recuperer">guide de récupération de licence</a>.</p>
+  <p>Le reçu Gumroad ne contient pas la licence. Le fichier s’appelle <code>Prod2Perf-Licence-….txt</code> et arrive avec la clé <code>P2P1-…</code> dans un e-mail séparé (<code>licence@artn0art.com</code>). Si vous n’avez que la clé dans le message, collez-la. N’inventez jamais de clé. Vérifiez vos indésirables, ou suivez le <a href="/boutique/prod2perf-compat/#recuperer">guide de récupération de licence</a>.</p>
 </div>
 
-### Étape 4 — Connecter votre iPad ou iPhone
+### Étape 4 — Premier geste sur le Mac
+1. Vérifiez que le point de **Connexion** est **vert**. Si Live est ouvert et que Play ne répond pas, choisissez encore **`Prod2Perf`** dans Live.
+2. Touchez **▶ Play** : Live démarre.
+3. Si le Set est vide, ouvrez **Mixer** et glissez un fader. Un clip ne se lance que s’il existe déjà.
+
+<div class="p2p-callout p2p-callout--tip">
+  <p class="p2p-callout__title">Live d’essai</p>
+  <p>Live d’essai peut jouer, mais ne peut pas enregistrer. Vous pouvez quand même faire ce premier geste, puis ouvrir la copie de leçon.</p>
+</div>
+
+### Étape 5 — Essayer la leçon guidée intégrée dans Live
+Dans l’application Mac **Prod2Perf**, choisissez **Options → Afficher la leçon Live**. Le Finder sélectionne une copie toute prête de `Prod2Perf Tablette.als` (avec sa leçon en 6 pages FR/EN dans le dossier `Prod2Perf Tablette Lessons`). Si Live peut enregistrer, enregistrez votre Set en cours avant de l’ouvrir. Avec Live d’essai, ouvrez la copie sans enregistrer, puis jouez directement dessus.
+
+### Étape 6 — Connecter votre iPad ou iPhone
 1. Sur le Mac, cliquez sur le bouton **● Connexion** puis sur **Afficher PIN et QR · 30 s**.
 2. Scannez le QR code avec votre tablette ou votre téléphone sur le même Wi-Fi (ou saisissez l’adresse et le PIN affichés).
 3. **Astuce plein écran Apple** : dans Safari sur iPad/iPhone, touchez **Partager → Sur l’écran d’accueil** pour obtenir un vrai plein écran sans barre d’adresse.
@@ -109,9 +122,6 @@ Double-cliquez sur **`Prod2Perf-v1.0.8-Installer.pkg`**. L’assistant installe 
   <p class="p2p-callout__title">🔌 Wi-Fi ou câble USB-C ?</p>
   <p>Les deux fonctionnent ! Dès qu’un câble USB-C relie votre Mac à votre iPad/iPhone et que le lien réseau est prêt, Prod2Perf donne la priorité au câble. Si le voyant reste sur Wi-Fi, gardez l’iPad déverrouillé une vingtaine de secondes le temps que le Mac attribue une adresse au câble. <strong>Bon à savoir :</strong> régénérer le PIN déconnecte les appareils déjà reliés et invalide les anciens liens (le masquage automatique au bout de 30 s ne change pas le PIN).</p>
 </div>
-
-### Étape 5 — Essayer la leçon guidée intégrée dans Live
-Dans l’application Mac **Prod2Perf**, choisissez **Options → Afficher la leçon Live**. Le Finder sélectionne une copie toute prête de `Prod2Perf Tablette.als` (avec sa leçon en 6 pages FR/EN dans le dossier `Prod2Perf Tablette Lessons`). Enregistrez votre Set en cours avant de l’ouvrir, puis jouez directement dessus !
 
 ---
 
@@ -126,9 +136,9 @@ Dans l’application Mac **Prod2Perf**, choisissez **Options → Afficher la le�
   <ol>
     <li>Vérifiez que le point de <strong>Connexion</strong> en haut à droite est <strong>vert</strong>.</li>
     <li>Touchez <strong>▶ Play</strong> dans la barre du haut : Live démarre.</li>
-    <li>Touchez un clip dans <strong>Clips</strong> ou glissez un fader dans <strong>Mixer</strong> : observez Live réagir instantanément.</li>
+    <li>Si le Set est vide, glissez un fader dans <strong>Mixer</strong>. S’il y a déjà un clip, touchez-le dans <strong>Clips</strong> : observez Live réagir.</li>
   </ol>
-  <div class="p2p-exercise__jam"><strong>🎧 Clé de voûte :</strong> lancez et coupez deux clips en rythme pendant 30 secondes pour sentir la réactivité sous le doigt.</div>
+  <div class="p2p-exercise__jam"><strong>🎧 Clé de voûte :</strong> si le Set a des clips, lancez-en et coupez-en deux en rythme. Sinon, montez et baissez un fader pendant 30 secondes.</div>
 </div>
 
 ---

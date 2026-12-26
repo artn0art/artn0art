@@ -73,10 +73,28 @@ nextTitle: "10. Vérifier ses acquis avec des quiz ludiques"
       <td>Ouvrir <strong>Prod2Perf.app → Options → Réparer le pont</strong> · activer la surface dans une seule version de Live</td>
     </tr>
     <tr>
+      <td><strong>Mac (Live)</strong></td>
+      <td>Live est ouvert, Play ne répond pas</td>
+      <td><strong>Prod2Perf</strong> n’est pas choisi comme surface, ou il l’est dans une autre version de Live</td>
+      <td><em>Réglages → Link, Tempo &amp; MIDI → Surface de contrôle</em> → <strong>Prod2Perf</strong>, dans une seule version de Live</td>
+    </tr>
+    <tr>
+      <td><strong>Mac (Set vide)</strong></td>
+      <td>Aucun clip à lancer</td>
+      <td>Set neuf sans clip</td>
+      <td>Après <strong>Play</strong>, glisser un fader dans <strong>Mixer</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Live d’essai</strong></td>
+      <td>Impossible d’enregistrer avant la leçon</td>
+      <td>Live d’essai peut jouer, pas enregistrer</td>
+      <td>Ouvrir quand même la copie via <strong>Options → Afficher la leçon Live</strong></td>
+    </tr>
+    <tr>
       <td><strong>Licence (.txt / P2P1)</strong></td>
       <td>Clé refusée ou introuvable</td>
-      <td>Numéro de commande Gumroad saisi à la place de la clé, ou espace en trop</td>
-      <td>Importer le fichier <code>Prod2Perf-Licence-….txt</code> en 1 clic (sans Terminal) · voir <a href="/boutique/prod2perf-compat/#recuperer">Récupérer ma licence</a></td>
+      <td>Numéro de commande Gumroad saisi à la place de la clé, fichier <code>.txt</code> non trouvé, ou espace en trop</td>
+      <td>Chercher <code>Prod2Perf-Licence-….txt</code> dans l’e-mail <code>licence@artn0art.com</code>, ou coller la clé · voir <a href="/boutique/prod2perf-compat/#recuperer">Récupérer ma licence</a></td>
     </tr>
   </tbody>
 </table>

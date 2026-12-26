@@ -211,7 +211,7 @@ def verifier_produit(spec: dict[str, Any]) -> dict[str, Any]:
         btxt = boutique_md.read_text(encoding="utf-8")
         if re.search(r"^draft\s*[:=]\s*true\b", btxt, re.M):
             errs.append(f"Fiche boutique en draft=true : {boutique_md.name}")
-        if "artn0art.gumroad.com/l/" not in btxt:
+        if "artn0art.gumroad.com/l/" not in btxt and "bientôt disponible" not in btxt.lower():
             errs.append(f"Lien Gumroad absent de la fiche boutique : {boutique_md}")
 
     return {

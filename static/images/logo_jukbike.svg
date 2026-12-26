@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer tire arch -->
+    <path d="M 108,296 A 148,148 0 0,1 404,296" stroke-width="10"/>
+    <!-- Inner rim arch -->
+    <path d="M 136,296 A 120,120 0 0,1 376,296" stroke-width="6.5"/>
+    <!-- Inner track line -->
+    <path d="M 150,296 A 106,106 0 0,1 362,296" stroke-width="2.5"/>
+    <!-- 9 radial spokes from hub (256, 296) to inner rim (r=106) -->
+    <g stroke-width="3">
+      <line x1="256" y1="262" x2="256" y2="190"/>
+      <line x1="244" y1="264" x2="220" y2="196"/>
+      <line x1="268" y1="264" x2="292" y2="196"/>
+      <line x1="234" y1="270" x2="188" y2="215"/>
+      <line x1="278" y1="270" x2="324" y2="215"/>
+      <line x1="227" y1="280" x2="164" y2="243"/>
+      <line x1="285" y1="280" x2="348" y2="243"/>
+      <line x1="223" y1="291" x2="152" y2="278"/>
+      <line x1="289" y1="291" x2="360" y2="278"/>
+    </g>
+    <!-- Hub semicircle -->
+    <path d="M 222,296 A 34,34 0 0,1 290,296" fill="#f8f7f3" stroke-width="4.5"/>
+    <path d="M 244,296 A 12,12 0 0,1 268,296" stroke-width="3.5"/>
+
+    <!-- Left & Right handlebar wing tabs -->
+    <rect x="66" y="314" width="44" height="12" rx="6" fill="#f8f7f3" stroke-width="4"/>
+    <rect x="66" y="336" width="44" height="12" rx="6" fill="#f8f7f3" stroke-width="4"/>
+    <rect x="402" y="314" width="44" height="12" rx="6" fill="#f8f7f3" stroke-width="4"/>
+    <rect x="402" y="336" width="44" height="12" rx="6" fill="#f8f7f3" stroke-width="4"/>
+
+    <!-- Main Jukbike banner -->
+    <rect x="102" y="296" width="308" height="82" rx="14" fill="#f8f7f3" stroke-width="8"/>
+
+    <!-- Bottom subtitle frame -->
+    <rect x="116" y="390" width="280" height="46" rx="4" fill="#f8f7f3" stroke-width="4"/>
+    <!-- Small vertical struts connecting banner and subtitle box -->
+    <line x1="138" y1="378" x2="138" y2="390" stroke-width="4"/>
+    <line x1="374" y1="378" x2="374" y2="390" stroke-width="4"/>
+  </g>
+
+  <!-- Crisp typography -->
+  <text x="256" y="355" fill="#2d5232" font-family="'Cooper Black','Arial Rounded MT Bold','Trebuchet MS',sans-serif" font-size="56" font-weight="900" letter-spacing="1.5" text-anchor="middle">Jukbike</text>
+  <text x="256" y="421" fill="#2d5232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="0.4" text-anchor="middle">vélo disco mobile</text>
+</svg>

@@ -293,7 +293,7 @@ aliases:
 
     verdict.classList.add('is-ok');
     titleEl.textContent = '🟢 Compatible — Ton matériel correspond au périmètre prévu';
-    descEl.textContent = 'Mac (macOS 12+) + Ableton Live 12/13 + ' + (state.screen === 'ios15' ? 'iPad / iPhone (iOS 15+)' : 'Navigateur Mac') + ' : tout est dans le périmètre prévu pour la V1 Mac, en cours de qualification. En attendant la sortie, essaie la démo interactive.';
+    descEl.textContent = 'Mac (macOS 12+) + Ableton Live 12 / Live 13 Beta (expérimental) + ' + (state.screen === 'ios15' ? 'iPad / iPhone (iOS 15+)' : 'Navigateur Mac') + ' : tout est dans le périmètre prévu pour la V1 Mac (en cours de qualification). Note : les 2 leçons d’exemple (.als, facultatives) demandent Live 12.4.17+, mais le pilotage de tes propres Sets fonctionne dès Live 12.0.';
     actionsEl.innerHTML = '<a class="p2c-btn p2c-btn--primary" href="/prod2perf-demo/" target="_blank" rel="noopener">🎛️ Essayer la démo (30 s)</a> <a class="p2c-btn p2c-btn--ghost" href="/manuel-prod2perf/02-installer/">📖 Étapes d’installation</a>';
   }
 

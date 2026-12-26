@@ -12,7 +12,7 @@ Le présent site **artn0art.com** est édité par :
 
 - **Nom / Raison sociale** : Arnaud Bannais (artn0art)
 - **Statut** : Entrepreneur individuel (Auto-entreprise) · SIRET : 849 803 325 00018 · TVA non applicable (art. 293 B du CGI)
-- **Adresse** : Nantes (Loire-Atlantique), France — communiquée sur demande
+- **Adresse professionnelle** : [À COMPLÉTER PAR DIDIER : adresse postale professionnelle complète] — Nantes (Loire-Atlantique), France
 - **Email** : artn0art@proton.me
 
 **Directeur de la publication** : Arnaud Bannais

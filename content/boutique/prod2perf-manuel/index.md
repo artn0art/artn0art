@@ -182,14 +182,15 @@ Seules ces configurations sont testées et prises en charge en V1 :
    **Le bouton n’apparaît pas ?** Double-clique à nouveau sur le paquet dans le Finder, puis retourne immédiatement dans **Confidentialité et sécurité**. Si le bouton reste absent, consulte [l’aide Apple](https://support.apple.com/fr-fr/102445). Laisse les réglages généraux de sécurité inchangés.
 
 2. Dans **Ableton Live** (12 ou 13) : *Réglages → Link, Tempo & MIDI → Surface de contrôle* → choisir **`Prod2Perf`**. *(Si Live était déjà ouvert pendant l’installation, quitte-le puis relance-le une fois.)*
-3. Sur le Mac, ouvre **Prod2Perf** dans Applications puis la console dans Safari à l’adresse **http://127.0.0.1:8899**. Dans Préférences, colle ta clé P2P1 complète ou utilise **Choisir mon fichier de licence (.txt)** si tu as reçu un fichier. Clique ensuite sur **Activer ma licence**.
-4. Sur le Mac, ouvre **Connexion** puis **Afficher PIN et QR · 30 s**. Scanne le QR avec ton iPad ou ton iPhone sur le même réseau, ou ouvre l’adresse indiquée et saisis le PIN. Le QR disparaît si la connexion au pont est perdue.
+3. Sur le Mac, ouvre **Prod2Perf** dans Applications puis la console dans Safari à l’adresse **http://127.0.0.1:8899**. Si la fenêtre **🔑 Activation** s’affiche, ou dans Préférences, importe le fichier **`Prod2Perf-Licence-….txt`** reçu dans l’e-mail séparé (`licence@artn0art.com`), ou colle la clé `P2P1-…` de ce même e-mail. N’invente jamais de clé. Clique ensuite sur **Activer ma licence**. L’activation se fait **100 % hors ligne**, une seule fois sur le Mac, et vaut pour tous tes écrans connectés.
+4. Vérifie que le voyant **Connexion** est vert. Si Live est ouvert et que Play ne répond pas, choisis encore **`Prod2Perf`** dans Live.
+5. Premier geste, sur le Mac : touche **▶ Play**. Si le Set est vide, glisse un fader dans **Mixer**. Un clip ne se lance que s’il existe déjà.
+6. Ensuite seulement, sur le Mac, ouvre **Connexion** puis **Afficher PIN et QR · 30 s**. Scanne le QR avec ton iPad ou ton iPhone sur le même réseau, ou ouvre l’adresse indiquée et saisis le PIN. Le QR disparaît si la connexion au pont est perdue.
    - *iPad / iPhone* : dans Safari, **Partager → Sur l’écran d’accueil** donne le vrai plein écran, sans barre d’adresse.
-5. Si Prod2Perf affiche **🔑 Activation**, colle ta clé personnelle (`P2P1-…`). L’activation se fait **100 % hors ligne**, une seule fois sur le Mac, et vaut pour tous tes écrans connectés.
-6. Wi-Fi ou câble USB-C : les deux marchent (priorité USB-C dès que le lien réseau est disponible). Si la liaison coupe, l’appli se reconnecte seule et recale les faders sur Live.
+7. Wi-Fi ou câble USB-C : les deux marchent (priorité USB-C dès que le lien réseau est disponible). Si la liaison coupe, l’appli se reconnecte seule et recale les faders sur Live.
    Si le voyant reste sur Wi-Fi, garde l’iPad déverrouillé et attends que le Mac attribue une adresse au câble. Cette étape peut prendre plus de 20 secondes. En cas de coupures, essaie un câble de données directement sur un autre port, puis ouvre le diagnostic liaison.
 
-**Leçon guidée dans Live** — Dans l’application Mac Prod2Perf, choisis **Options → Afficher la leçon Live**. Le Finder sélectionne une nouvelle copie de `Prod2Perf Tablette.als` dans Musique/Ableton. Enregistre ton Set en cours avant de l’ouvrir. Garde le dossier `Prod2Perf Tablette Lessons` à côté du Set. La leçon comporte six pages en français ou en anglais. Le Set de démonstration a été préparé à partir de Live 12.4.17.
+**Leçon guidée dans Live** — Dans l’application Mac Prod2Perf, choisis **Options → Afficher la leçon Live**. Le Finder sélectionne une nouvelle copie de `Prod2Perf Tablette.als` dans Musique/Ableton. Si Live peut enregistrer, enregistre ton Set en cours avant de l’ouvrir. Live d’essai peut jouer, mais ne peut pas enregistrer : ouvre quand même la copie. Garde le dossier `Prod2Perf Tablette Lessons` à côté du Set. La leçon comporte six pages en français ou en anglais. Le Set de démonstration a été préparé à partir de Live 12.4.17.
 
 **Régénérer le PIN** déconnecte les tablettes et invalide les anciens liens. Reconnecte chaque appareil avec le nouveau QR. Le masquage après 30 secondes ne change pas le PIN.
 
@@ -562,6 +563,8 @@ Touche **?** puis n'importe quel bouton : sa fiche dit à quoi il sert et commen
 
 | Appareil | Symptôme fréquent | Cause | Solution rapide |
 |---|---|---|---|
+| **Mac** | Live ouvert, Play ne répond pas | Surface **Prod2Perf** pas choisie, ou choisie dans une autre version de Live | *Réglages → Link, Tempo & MIDI → Surface de contrôle* → **Prod2Perf**, dans une seule version de Live |
+| **Mac** | Set vide, aucun clip à lancer | Set neuf sans clip | Glisser un fader dans **Mixer** après **Play** |
 | **Apple (iPad / iPhone)** | Page inaccessible en Wi-Fi | Permission *Réseau local* refusée ou VPN actif | *Réglages → Confidentialité → Réseau local* → autoriser Safari · couper le VPN |
 | **Apple (iPad / iPhone)** | Coupure sur scène sans internet | Bascule auto vers la 4G/5G | Activer **Mode Avion + Wi-Fi ON** (ou brancher le **câble USB-C** direct) |
 | **Apple (iPad / iPhone)** | `<nom-du-mac>.local` ne répond pas | Box filtrant Bonjour / mDNS | Utiliser l’**IP directe** `http://192.168.x.x:8899` (ou le QR code) |

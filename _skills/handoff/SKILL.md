@@ -27,7 +27,7 @@ ls -t _archives/handoffs/handoff-*.md 2>/dev/null | head -3
 
 Si le dernier est `handoff-2026-04-08-S116.md` et qu'on est le même jour avec du travail supplémentaire, la nouvelle session est **S116b** (puis S116c, etc.). Si c'est un autre jour, incrémenter le numéro principal.
 
-En cas de doute, demander à Didier.
+En cas de doute, prendre le numéro suivant et le signaler.
 
 ### 2. Détecter le projet courant
 

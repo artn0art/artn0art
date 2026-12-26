@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#f8f7f3"/>
+  <!-- Option D : Objet sonore hybride — Clé / engrenage + balise code + onde -->
+  <g fill="none" stroke="#2d5232" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer round badge / speaker ring -->
+    <circle cx="256" cy="228" r="126" stroke-width="7.5"/>
+    <circle cx="256" cy="228" r="102" stroke-width="3.5" stroke-dasharray="10,10"/>
+
+    <!-- Top waveform crown -->
+    <path d="M 176,184 L 204,184 L 216,158 L 232,208 L 248,144 L 264,210 L 280,162 L 294,184 L 336,184" stroke-width="6.5"/>
+
+    <!-- Center code brackets -->
+    <polyline points="214,242 188,266 214,290" stroke-width="7"/>
+    <line x1="264" y1="234" x2="246" y2="298" stroke-width="7"/>
+    <polyline points="298,242 324,266 298,290" stroke-width="7"/>
+
+    <!-- Bottom soldering / wrench accent dots -->
+    <circle cx="176" cy="266" r="6" fill="#2d5232" stroke="none"/>
+    <circle cx="336" cy="266" r="6" fill="#2d5232" stroke="none"/>
+  </g>
+  <text x="256" y="424" fill="#2d5232" font-family="'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="48" font-weight="900" letter-spacing="2" text-anchor="middle">BRICODAGE</text>
+</svg>

@@ -205,9 +205,11 @@ aliases:
 
 Before purchasing, please verify your setup with the [4-click Compatibility Checker](/boutique/prod2perf-compat/) (macOS 12+ Apple Silicon/Intel, Ableton Live 12 or 13, iPad/iPhone iOS 15+; Windows is a separate project not included in Mac V1).
 
-1. **Release status:** Mac V1 (`1.0.8`) is currently in private rehearsal and is not on sale or available for download yet (see [`version.json`](/downloads/version.json)).
-2. In Ableton Live (*Settings → Link, Tempo &amp; MIDI → Control Surface*), select **Prod2Perf** in one Live version at a time.
-3. Open Prod2Perf on your Mac, import your `Prod2Perf-Licence-….txt` file (or paste your `P2P1-…` key) inside **Preferences** for 100% offline activation, and scan the QR code on your iPad/iPhone. Need help finding your key or reading the docs? Check the [License Recovery Guide](/boutique/prod2perf-compat/#recuperer) or the [Online Manual (FR)](/manuel-prod2perf/).
+1. **Release status:** Mac V1 (`1.0.8`) is currently in private rehearsal and is not on sale or available for download yet (see [`version.json`](/downloads/version.json)). The installer name is `Prod2Perf-v1.0.8-Installer.pkg`.
+2. In Ableton Live (*Settings → Link, Tempo &amp; MIDI → Control Surface*), select **Prod2Perf** in one Live version at a time. If Live is open and Play does nothing, this is usually the missing step.
+3. Open Prod2Perf on your Mac, import `Prod2Perf-Licence-….txt` from the separate license email (or paste your `P2P1-…` key), and click **Activer ma licence**. Never invent a key. Then tap **Play**, and drag a fader if the Set has no clip. Live Trial can play, but cannot save.
+4. Open the lesson from the Mac app: **Options → Afficher la leçon Live**. If Live can save, save first; with Live Trial, open the copy anyway.
+5. Then choose **Connexion → Afficher PIN et QR · 30 s** and scan the QR code on your iPad or iPhone. Need help finding your key or reading the docs? Check the [License Recovery Guide](/boutique/prod2perf-compat/#recuperer) or the [Online Manual (FR)](/manuel-prod2perf/).
 
 <section class="p2e-feedback" id="feedback">
   <h3>💡 Suggest a Feature or Feedback</h3>

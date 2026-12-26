@@ -1,4 +1,40 @@
+## 2026-12-19 03h09 — 🟧 Antigravity · Chromatic (`◈`) & Atelier « Jouer à l'oreille »
+
+- ✅ 3 indices Chromatic (`◈`) semés et reliés dans `05-modules/keys.md` (octaves) et `05-modules/device.md` (oscillateur 220/440/880 Hz + filtre passe-bas), réponses repliées.
+- ✅ Question Chromatic EQ + atelier interactif Web Audio « La note qui change tout » dans `10-quiz.md` (Do & Ré, Reconnaître / Reproduire séparés, écoute comparée au modèle, repères `◈` sur demande, aucun téléchargement annoncé).
+- ✅ `node --check` + `_scripts/garde_manuel_prod2perf.py` verts, build Hugo OK. Aucun commit ni push.
+
+## 2026-12-19 00h55 — 🟧 Antigravity · Manuel pédagogique Prod2Perf (`/manuel-prod2perf/`)
+
+- ✅ Architecture éditoriale et pédagogique (`_docs/ARCHITECTURE-MANUEL-PROD2PERF.md`) + 20 pages Hugo (`content/manuel-prod2perf/**`) : Note aux musiciens (*Avant de commencer…*), fil conducteur (*« La liberté de faire simple, même lorsque l’on maîtrise un outil puissant. »*), 3 portes d'entrée (`Je découvre`, `J’apprends`, `Je recherche`), 10 chapitres, 9 fiches modules autonomes (gestes, options avancées repliées, exercices musicaux, quiz interactifs) et centre de quiz 3 niveaux (🌱 🌿 🌳).
+- ✅ Isolation totale vis-à-vis de `dd-prod2perf/_scripts/sync-manuel.py` (`content/boutique/prod2perf-manuel/index.md` et pages commerciales intouchés ; zéro modification de `dd-prod2perf` / `dd-prod2perf-v1-108`).
+- ✅ Garde `_scripts/garde_manuel_prod2perf.py` verte + QA navigateur réel (`127.0.0.1:1313/manuel-prod2perf/`, desktop & mobile) 4/4 verte (0 erreur JS). Aucun commit ni push (en attente de validation Didier).
+
+## 2026-12-17 · Prod2Perf 1.0.5 · publication en attente
+
+Commit fa4ef40 limité aux cinq fichiers de la boutique. Build isolé vérifié. Échec de résolution github.com, aucune mise en ligne confirmée. Lanceur Publier Prod2Perf d58801c5.command sur le Bureau. Gumroad reste séparé.
+
+## 2026-12-17 17h41 · Codex · Prod2Perf 1.0.5 d58801c5 · reprise 9877 et caches corrigés, paquet non signé et vitrine locale vérifiés. TCP du simulateur bloqué. Aucune publication.
+
+## 2026-12-17 16h01 — Codex · Installation Prod2Perf
+
+Prod2Perf 1.0.5 · 0d3bc549 · assistant Mac, paquet non signé et vitrine locale synchronisés. 13 tests simulés et 11 contrôles vitrine réussis. TCP bloqué, essais matériels en attente. Aucune publication.
+
+## 2026-12-08 12h05 — 🟩 Cursor — pause iPad2 + Live 13 b29
+- Pause : `artn0art/_agents/PAUSE-ipad2-jailbreak-2026-12-08.md` (Carbon→EverPwnage, Sideloadly en cours).
+- kb-ableton : notes Live 13 beta digérées jusqu’à **13.0b29** (`_sources/2026-12-08-live-13-beta-b29.md` · carte `concepts/live-13-nouveautes.md`).
+
 # JOURNAL — handoff multi-agents · artn0art
+
+## 2026-12-03 16h35 — 🟩 Cursor · Boutique Tellurack + Able2Play
+
+- Pack `_produits/tellurack/` + zip `tellurack-ableton-live.zip` (rack + M4L + guide)
+- Pages Hugo `/boutique/`, `/boutique/tellurack/`, `/boutique/able2play/`
+- Cartes home (secondary) + lien footer Boutique
+- Textes Gumroad prêts : `_produits/tellurack/GUMROAD.md` · `_produits/able2play/GUMROAD.md`
+- Build Hugo 29 pages OK
+- Suite Didier : créer produit Gumroad, uploader le zip, coller l’URL réelle
+
 
 > Canal local de passation entre @Claude, @Cursor, @Antigravity et @Didier.  
 > Couplé à `_agents/TABLEAU.md` et `_archives/audits/`.
@@ -107,3 +143,10 @@
 - 20/10 09:00 · 🟧 ANT — Jukbike : épuration de la section Fiche Technique & Logistique. Retrait des cartes factices/doublons, intégration du texte explicatif d'autonomie totale et de la condition météo (besoin d'un lieu de repli en cas de pluie). Plaquette PDF conservée. Déployé.
 
 
+
+## 2026-12-07 19h02 — 🟦 Claude — Banque d'images Prod2Live (canal D3054)
+- Fait : `_produits/able2play/banque-images/` — 29 captures brutes (iPad, iPhone, ordinateur) + 36 images réseaux (Instagram portrait et carré, Facebook, TikTok). Bloc « 🖼️ Banque d'images Prod2Live » ajouté à `_hub/tracker/communication-naug.html`, servi par `routes/x_com.py` (`/api/x/com/banque`, `/banque/image`).
+- Décision de Didier : option B, captures sur FAUX Live uniquement (copie du projet, ports 28989 / 29987).
+- Preuve 🟢 : `python3 ~/Code/_agents/garde-banque-images.py` → 36 sur 36, leurre rouge vérifié ; garde inscrite dans `_agents/gardes.py`.
+- Reste : les petits films de Didier (dossier à indiquer) ; libellés des images à valider par Didier ; rien n'est en ligne.
+- Refaire : voir `banque-images/LIRE-MOI.md`.
